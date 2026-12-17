@@ -6,7 +6,7 @@
     <atom:link href="https://hajimearis.github.io/daily-learning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天三個領域的最新訊息與跨領域思考，加上英文詞塊與跟讀練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 29 Oct 2026 23:32:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:37:45 +0000</lastBuildDate>
     <itunes:author>陳俊源</itunes:author>
     <itunes:summary>每天三個領域的最新訊息與跨領域思考，加上英文詞塊與跟讀練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</itunes:summary>
     <itunes:image href="https://hajimearis.github.io/daily-learning-podcast/cover.png"/>
@@ -14,203 +14,23 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026-10-30 英文軌：詞塊與跟讀</title>
-      <description>間隔複習、短文、5 個詞塊（leave the door open to、pay off weeks later 等）、1 個句型、輸出練習與本週口說挑戰。英文為美式發音。</description>
+      <title>2026-12-17 知識軌：科技與 AI、教育與學習科學、財經與投資市場</title>
+      <description>科技與 AI：6,000 萬筆對話紀錄：大家用 AI，多半不是為了工作；教育與學習科學：手機整天鎖起來：成績有進步，幅度很小；財經與投資市場：美股反彈：晶片股領漲，但不是每一檔都漲</description>
       <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-30-english</guid>
-      <pubDate>Fri, 30 Oct 2026 07:01:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-30-english.mp3" length="5779479" type="audio/mpeg"/>
-      <itunes:duration>00:08:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-30 知識軌：三個主題</title>
-      <description>財經：Fed 十月會議維持利率不變，兩位官員主張升息。行銷：品牌經營與成效廣告應並行。運動科學：挪威研究顯示放學後去向影響下午活動量。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-30-knowledge</guid>
-      <pubDate>Fri, 30 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-30-knowledge.mp3" length="5891074" type="audio/mpeg"/>
-      <itunes:duration>00:08:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-29 英文軌：詞塊與跟讀</title>
-      <description>間隔複習、短文、5 個詞塊（ride the wave of demand、rule out other explanations 等）、1 個句型與輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-29-english</guid>
-      <pubDate>Thu, 29 Oct 2026 07:01:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-29-english.mp3" length="5055678" type="audio/mpeg"/>
-      <itunes:duration>00:07:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-29 知識軌：三個主題</title>
-      <description>總經：台灣 9 月外銷訂單創新高，年增率從 71% 降到 62%，關鍵在基期。教育：186 項研究顯示教師福祉與學生學習有關聯，但不是因果。科學：跳蛛可能有兩階段睡眠。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-29-knowledge</guid>
-      <pubDate>Thu, 29 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-29-knowledge.mp3" length="5177304" type="audio/mpeg"/>
-      <itunes:duration>00:07:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-28 英文軌：詞塊與跟讀</title>
-      <description>間隔複習、短文、5 個詞塊（signal a policy shift、cut back on ad spending 等）、1 個句型與輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-28-english</guid>
-      <pubDate>Wed, 28 Oct 2026 07:01:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-28-english.mp3" length="4780138" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-17-knowledge</guid>
+      <pubDate>Thu, 17 Dec 2026 07:01:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-17-knowledge.mp3" length="4782019" type="audio/mpeg"/>
       <itunes:duration>00:06:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>2026-10-28 知識軌：三個主題</title>
-      <description>財經：聯準會決議日，市場先把答案算進價格。行銷：大品牌廣告占營收比例變小。心理：滑手機的問題不只是時數。僅為知識整理，非投資建議。</description>
+      <title>2026-12-17 英文軌：詞塊與跟讀</title>
+      <description>間隔複習、短文、5 個詞塊（例句附中文並停頓跟讀）、句型與輸出練習。英文為美式發音。</description>
       <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-28-knowledge</guid>
-      <pubDate>Wed, 28 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-28-knowledge.mp3" length="5715844" type="audio/mpeg"/>
-      <itunes:duration>00:07:56</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-27 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（push yields higher、shed light on 等）、1 個句型與輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-27-english</guid>
-      <pubDate>Tue, 27 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-27-english.mp3" length="4756001" type="audio/mpeg"/>
-      <itunes:duration>00:06:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-27 知識軌：三個主題</title>
-      <description>財經：十年期美債殖利率逼近 5%，市場等聯準會。運動科學：運動讓心臟旁神經左右變化不同（大鼠研究）。歷史：祕魯一千兩百年前的木乃伊無毛犬。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-27-knowledge</guid>
-      <pubDate>Tue, 27 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-27-knowledge.mp3" length="5870071" type="audio/mpeg"/>
-      <itunes:duration>00:08:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-26 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（drag on growth、run a trade surplus 等）、1 個句型與輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-26-english</guid>
-      <pubDate>Mon, 26 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-26-english.mp3" length="4808037" type="audio/mpeg"/>
-      <itunes:duration>00:06:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-26 知識軌：三個主題</title>
-      <description>總經：中國第三季成長 4.5%，出口撐、房地產拖。行銷：萬豪 Bonvoy 與創作者合作的廣告活動。語言：詞義新模型，力量、危險、結構。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-26-knowledge</guid>
-      <pubDate>Mon, 26 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-26-knowledge.mp3" length="5645314" type="audio/mpeg"/>
-      <itunes:duration>00:07:50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-25 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（keep a tightening bias 等，例句附中文並停頓跟讀）、1 個句型、輸出練習與週日本週測驗。美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-25-english</guid>
-      <pubDate>Sun, 25 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-25-english.mp3" length="6223039" type="audio/mpeg"/>
-      <itunes:duration>00:08:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-25 知識軌：三個主題</title>
-      <description>財經：聯準會會議前瞻與市場定價。心理學：很多人只看單一決定性特徵。永續：UNEP 排放差距報告。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-25-knowledge</guid>
-      <pubDate>Sun, 25 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-25-knowledge.mp3" length="5965367" type="audio/mpeg"/>
-      <itunes:duration>00:08:17</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-24 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（weigh on stocks 等，例句附中文並停頓跟讀）、1 個句型與一句輸出練習。美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-24-english</guid>
-      <pubDate>Sat, 24 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-24-english.mp3" length="4677948" type="audio/mpeg"/>
-      <itunes:duration>00:06:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-24 知識軌：三個主題</title>
-      <description>財經：油價漲到每桶約 116 美元，如何牽動通膨預期、利率與股市。教育：高期待要搭配具體回饋。科技與 AI：AI 診斷準確率的比較對象。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-24-knowledge</guid>
-      <pubDate>Sat, 24 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-24-knowledge.mp3" length="5095489" type="audio/mpeg"/>
-      <itunes:duration>00:07:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-23 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（例句附中文意思並停頓跟讀）、1 個句型、一句輸出練習，以及週五的本週口說挑戰。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-23-english</guid>
-      <pubDate>Fri, 23 Oct 2026 07:05:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-23-english.mp3" length="5569455" type="audio/mpeg"/>
-      <itunes:duration>00:07:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-23 知識軌：三個主題</title>
-      <description>總經：台灣 9 月外銷訂單創單月新高，八成來自兩類產品。行銷：美國節慶消費調查，想買也怕付不起。運動科學：小鼠研究畫出運動的全身地圖。僅為知識整理，非投資建議。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-23-knowledge</guid>
-      <pubDate>Fri, 23 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-23-knowledge.mp3" length="5091101" type="audio/mpeg"/>
-      <itunes:duration>00:07:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-22 英文軌：詞塊與跟讀</title>
-      <description>昨日回顧、短文、5 個詞塊（例句附中文意思並停頓跟讀）、1 個句型與一句輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-22-english</guid>
-      <pubDate>Thu, 22 Oct 2026 07:05:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-22-english.mp3" length="4734686" type="audio/mpeg"/>
-      <itunes:duration>00:06:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-22 知識軌：三個主題</title>
-      <description>財經：美國 9 月通膨升到 3.7%，整體與核心的差別。行銷：七成消費者認為品牌應揭露使用 AI。心理腦科學：起點推理較高的孩子，額葉皮質縮減較快（觀察性研究）。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-22-knowledge</guid>
-      <pubDate>Thu, 22 Oct 2026 07:00:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-22-knowledge.mp3" length="4881076" type="audio/mpeg"/>
-      <itunes:duration>00:06:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-21 英文軌：詞塊與跟讀（中低男聲樣品）</title>
-      <description>昨日回顧、短文、5 個詞塊（例句附中文意思並停頓跟讀）、1 個句型與一句輸出練習。英文為美式發音。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-21-english-mid</guid>
-      <pubDate>Wed, 21 Oct 2026 16:42:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-21-english-mid.mp3" length="4623091" type="audio/mpeg"/>
-      <itunes:duration>00:06:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-10-21 知識軌：IMF 預測、AI 搜尋、動作學習（中低男聲樣品）</title>
-      <description>經濟：IMF 把 2026 年全球成長預測上調到 3.1%。行銷：AI 搜尋能見度調查。腦神經：只刺激約 20 個神經元就能喚起學會的動作（小鼠研究）。</description>
-      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
-      <guid isPermaLink="false">2026-10-21-knowledge-mid</guid>
-      <pubDate>Wed, 21 Oct 2026 16:41:00 +0800</pubDate>
-      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-10-21-knowledge-mid.mp3" length="4077968" type="audio/mpeg"/>
-      <itunes:duration>00:05:39</itunes:duration>
+      <guid isPermaLink="false">2026-12-17-english</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-17-english.mp3" length="3680801" type="audio/mpeg"/>
+      <itunes:duration>00:05:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
