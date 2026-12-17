@@ -1,0 +1,342 @@
+{
+ "title": "2026-12-17 英文軌：詞塊與跟讀",
+ "description": "間隔複習、短文、5 個詞塊（例句附中文並停頓跟讀）、句型與輸出練習。英文為美式發音。",
+ "pub": "2026-12-17T07:00:00+08:00",
+ "queue": [
+  [
+   "zh",
+   "這裡是今天的英文練習，請開口跟著念。"
+  ],
+  [
+   "pause",
+   1000
+  ],
+  [
+   "zh",
+   "第一段，間隔複習。我先說中文，停四秒，請你說出英文，再念答案。"
+  ],
+  [
+   "zh",
+   "揭露使用了 AI"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "disclose AI use"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "侵蝕信任"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "erode trust"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "助長通膨"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "fuel inflation"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "引發通膨憂慮"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "stoke inflation fears"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "（市場）提前反映升息"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "price in a rate hike"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "第二段，今天的短文。"
+  ],
+  [
+   "en",
+   "Stocks bounced back on Wednesday as chip makers led the rally, although airlines fell. AI tools are gaining traction around the world, mostly for everyday questions. In schools, a large study found that putting phones out of reach brought small gains in test scores. Real change can take a while to show, so look beyond a single number and give new habits enough time."
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "中文意思。週三股市反彈，晶片公司領漲，航空股卻下跌。AI 工具在全球逐漸普及，多半用來問日常問題。在學校方面，一項大型研究發現，把手機收到拿不到的地方，測驗成績有小幅進步。真正的改變可能要過一陣子才看得出來，所以別只看一個數字，也要給新習慣足夠的時間。"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "第三段，今天的五個詞塊。"
+  ],
+  [
+   "zh",
+   "第1個詞塊。"
+  ],
+  [
+   "en",
+   "gain traction"
+  ],
+  [
+   "zh",
+   "意思是，逐漸普及、站穩腳步。"
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "en",
+   "Short movement breaks are gaining traction in our school."
+  ],
+  [
+   "zh",
+   "短暫的動作休息在我們學校逐漸普及。"
+  ],
+  [
+   "en-slow",
+   "Short movement breaks are gaining traction in our school."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第2個詞塊。"
+  ],
+  [
+   "en",
+   "take a while to show"
+  ],
+  [
+   "zh",
+   "意思是，要過一陣子才看得出來。"
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "en",
+   "Changes in posture may take a while to show."
+  ],
+  [
+   "zh",
+   "姿勢的改變可能要過一陣子才看得出來。"
+  ],
+  [
+   "en-slow",
+   "Changes in posture may take a while to show."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第3個詞塊。"
+  ],
+  [
+   "en",
+   "put phones out of reach"
+  ],
+  [
+   "zh",
+   "意思是，把手機放到拿不到的地方。"
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "en",
+   "We put phones out of reach before the warm-up."
+  ],
+  [
+   "zh",
+   "暖身前我們先把手機放到拿不到的地方。"
+  ],
+  [
+   "en-slow",
+   "We put phones out of reach before the warm-up."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第4個詞塊。"
+  ],
+  [
+   "en",
+   "snap a losing streak"
+  ],
+  [
+   "zh",
+   "意思是，終止連跌（或連敗）。"
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "en",
+   "The team finally snapped a losing streak on Friday."
+  ],
+  [
+   "zh",
+   "球隊星期五終於終止了連敗。"
+  ],
+  [
+   "en-slow",
+   "The team finally snapped a losing streak on Friday."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第5個詞塊。"
+  ],
+  [
+   "en",
+   "lead the rally"
+  ],
+  [
+   "zh",
+   "意思是，領漲、帶頭反彈。"
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "en",
+   "Chip makers led the rally as buyers returned."
+  ],
+  [
+   "zh",
+   "買盤回來時，晶片公司帶頭上漲。"
+  ],
+  [
+   "en-slow",
+   "Chip makers led the rally as buyers returned."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第四段，今天的句型。"
+  ],
+  [
+   "en",
+   "A rose, but not everything rose with it."
+  ],
+  [
+   "zh",
+   "A 上升了，但不是所有東西都跟著上升。"
+  ],
+  [
+   "en",
+   "The index rose, but not every stock rose with it."
+  ],
+  [
+   "zh",
+   "指數漲了，但不是每檔股票都跟著漲。"
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "zh",
+   "第五段，輪到你。請用這個句型，在心裡說一句關於你教學的英文。停八秒。"
+  ],
+  [
+   "pause",
+   8000
+  ],
+  [
+   "zh",
+   "我的示範是這樣。"
+  ],
+  [
+   "en",
+   "Our class average improved, but not everything improved with it."
+  ],
+  [
+   "zh",
+   "全班平均進步了，但不是每件事都跟著進步。"
+  ]
+ ],
+ "voices": {
+  "zh": "zh-TW-YunJheNeural",
+  "en": "en-US-ChristopherNeural"
+ },
+ "pitch": {
+  "zh": "-13Hz",
+  "en": "-5Hz"
+ },
+ "rate": {
+  "zh": "+5%",
+  "en": "+3%",
+  "en-slow": "-22%"
+ },
+ "fx": "warm",
+ "rev": 1
+}
