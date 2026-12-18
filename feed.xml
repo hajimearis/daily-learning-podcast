@@ -6,13 +6,33 @@
     <atom:link href="https://hajimearis.github.io/daily-learning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:24:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:16:24 +0000</lastBuildDate>
     <itunes:author>陳俊源</itunes:author>
     <itunes:summary>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</itunes:summary>
     <itunes:image href="https://hajimearis.github.io/daily-learning-podcast/cover.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>2026-12-19 知識軌：教育與學習科學、總體經濟、科學與腦神經</title>
+      <description>教育與學習科學：孩子的數學卡關，常常是語言和邏輯先卡住；總體經濟：聯準會升息一碼，重點在「小步調整、看反應」；科學與腦神經：同一個刺激，效果差很多，因為大腦「當下的狀態」不同</description>
+      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
+      <guid isPermaLink="false">2026-12-19-knowledge</guid>
+      <pubDate>Sat, 19 Dec 2026 07:01:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-19-knowledge.mp3" length="5127776" type="audio/mpeg"/>
+      <itunes:duration>00:07:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-19 英文課：同樣的做法，結果看對象當下的狀態</title>
+      <description>通勤英文課。用英文說出：這件事要先有前提，才行得通。 今日詞塊：be a strong predictor of、raise rates by a quarter point、keep pace with、reduce variability、get the timing right。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。英文為美式發音，聽到停頓請出聲練習。</description>
+      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
+      <guid isPermaLink="false">2026-12-19-english</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-19-english.mp3" length="12634741" type="audio/mpeg"/>
+      <itunes:duration>00:17:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-18 知識軌：藝術與設計、行銷與品牌策略、運動科學與身體健康</title>
       <description>藝術與設計：青少女展：從被畫的繆思，變成開口的人；行銷與品牌策略：打折有用，但可能打到「本來就會來的人」；運動科學與身體健康：肌酸讓體重多出來的部分，是肌肉還是水？</description>

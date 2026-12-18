@@ -11,9 +11,22 @@ skipping stale script 2026-10-26-english
 skipping stale script 2026-10-25-knowledge
 skipping stale script 2026-10-25-english
 skipping stale script 2026-10-24-knowledge
-building 2026-12-18-knowledge
-building 2026-12-18-english
-episodes: 4 dropped: 7
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+building 2026-12-19-knowledge
+retry 1/6: zh-TW-YunJheNeural '早安，陳老師。今天是十二月十九日，這是你': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '是預測數學表現最穩的兩種認知能力。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '白話說：孩子不是只缺算術，有時是題目的意': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '戰術遊戲裡，請學生說說「為什麼這樣站位」': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '像煮湯的火力：湯快滾過頭，就把火轉小一格': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '觀察下一輪的反應再決定。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+building 2026-12-19-english
+episodes: 6 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
