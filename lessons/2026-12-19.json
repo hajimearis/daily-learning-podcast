@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-19",
+ "theme_zh": "同樣的做法，結果看對象當下的狀態",
+ "goal_zh": "用英文說出：這件事要先有前提，才行得通。",
+ "gist_question_zh": "兩個人聊到三件事，共同的想法是什麼？",
+ "gist_answer_zh": "同樣的做法，效果要看對象當下的狀態，也要抓對時機。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you see that the Fed raised rates by a quarter point earlier this month?",
+   "zh": "你有看到嗎？美國聯準會這個月稍早升息了一碼。"
+  },
+  {
+   "spk": "B",
+   "en": "I did. They said hiring is strong enough to keep pace with the workforce.",
+   "zh": "有。他們說，就業成長的力道，足以跟上勞動人口的增加。"
+  },
+  {
+   "spk": "A",
+   "en": "Interesting. In education news, a study says vocabulary is a strong predictor of math success.",
+   "zh": "有意思。教育方面有一項研究說，語言能力是數學表現的強力預測因子。"
+  },
+  {
+   "spk": "B",
+   "en": "Really? I would have guessed number skills matter most.",
+   "zh": "真的嗎？我還以為數字能力最重要。"
+  },
+  {
+   "spk": "A",
+   "en": "They matter too. But before math can work, language has to be in place.",
+   "zh": "也很重要。不過，數學要行得通，語言得先到位。"
+  },
+  {
+   "spk": "B",
+   "en": "That reminds me of a brain study. The same stimulation can give very different results.",
+   "zh": "這讓我想到一項腦研究。同樣的刺激，結果可能差很多。"
+  },
+  {
+   "spk": "A",
+   "en": "So you have to get the timing right?",
+   "zh": "所以得抓對時機？"
+  },
+  {
+   "spk": "B",
+   "en": "Yes. Matching the timing to brain activity could reduce variability in the results.",
+   "zh": "對。讓時機配合大腦的活動，可以讓結果更穩定。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "be a strong predictor of",
+   "zh": "是…的強力預測因子",
+   "note_zh": "後面接要預測的結果。只表示有關聯、能預測，不等於是原因。",
+   "examples": [
+    {
+     "en": "Sleep can be a strong predictor of how well players recover.",
+     "zh": "睡眠可以強力預測球員恢復得好不好。"
+    },
+    {
+     "en": "Attendance is often a strong predictor of class success.",
+     "zh": "出席率常常是課堂成功的強力預測因子。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：練習的頻率，是進步的強力預測因子。",
+    "answer_en": "Practice frequency is a strong predictor of progress."
+   }
+  },
+  {
+   "en": "raise rates by a quarter point",
+   "zh": "升息一碼",
+   "note_zh": "央行常用的說法，調幅放在最後面；降息的話，把動詞換成降低就行。",
+   "examples": [
+    {
+     "en": "The central bank raised rates by a quarter point to cool prices.",
+     "zh": "央行升息一碼，為物價降溫。"
+    },
+    {
+     "en": "Some analysts expect them to raise rates by a quarter point again.",
+     "zh": "有些分析師預期他們會再升息一碼。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：央行決定升息一碼。",
+    "answer_en": "The central bank decided to raise rates by a quarter point."
+   }
+  },
+  {
+   "en": "keep pace with",
+   "zh": "跟上…的腳步",
+   "note_zh": "後面接被追趕的對象。常用在薪水、需求、變化的速度。",
+   "examples": [
+    {
+     "en": "It is hard for teachers to keep pace with every new app.",
+     "zh": "老師很難跟上每一個新的應用程式。"
+    },
+    {
+     "en": "Our wages need to keep pace with rent.",
+     "zh": "我們的薪水需要跟上房租的漲幅。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我想跟上班上的進度。",
+    "answer_en": "I want to keep pace with the class."
+   }
+  },
+  {
+   "en": "reduce variability",
+   "zh": "讓結果更穩定、減少變異",
+   "note_zh": "指的是結果的變動幅度，常見在研究、品管與訓練的說明。",
+   "examples": [
+    {
+     "en": "A clear warm-up routine can reduce variability in student performance.",
+     "zh": "清楚的暖身流程，可以讓學生的表現更穩定。"
+    },
+    {
+     "en": "Using the same scale helps reduce variability in the results.",
+     "zh": "使用同一個量表，有助於減少結果的變動。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：固定的流程可以讓結果更穩定。",
+    "answer_en": "A fixed routine can reduce variability in the results."
+   }
+  },
+  {
+   "en": "get the timing right",
+   "zh": "抓對時機",
+   "note_zh": "動詞用「抓」的那個字。時機不對，同樣的努力效果會打折。",
+   "examples": [
+    {
+     "en": "In a throw, you have to get the timing right.",
+     "zh": "投擲的時候，你必須抓對時機。"
+    },
+    {
+     "en": "If you get the timing right, a small push goes a long way.",
+     "zh": "如果抓對時機，小小一推就很有效。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：給回饋要抓對時機。",
+    "answer_en": "You have to get the timing right when you give feedback."
+   }
+  }
+ ],
+ "review": [
+  {
+   "zh": "推升通膨",
+   "en": "fuel inflation"
+  },
+  {
+   "zh": "引發通膨擔憂",
+   "en": "stoke inflation fears"
+  },
+  {
+   "zh": "給予具體回饋",
+   "en": "give specific feedback"
+  },
+  {
+   "zh": "在真實世界站得住腳",
+   "en": "hold up in the real world"
+  },
+  {
+   "zh": "設定高期待",
+   "en": "set high expectations"
+  }
+ ],
+ "pattern": {
+  "frame_en": "Before A can work, B has to be in place.",
+  "explain_zh": "這個句型用來說明前提：A 要行得通，B 得先到位。講規則、流程和教學順序的時候特別好用。",
+  "examples": [
+   {
+    "en": "Before math can work, language has to be in place.",
+    "zh": "數學要行得通，語言得先到位。"
+   },
+   {
+    "en": "Before feedback can work, trust has to be in place.",
+    "zh": "回饋要發揮作用，信任得先到位。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "遊戲要進行得下去，規則得先清楚。",
+    "answer_en": "Before the game can work, the rules have to be in place."
+   },
+   {
+    "cue_zh": "這個練習要有效，暖身得先做好。",
+    "answer_en": "Before the drill can work, the warm-up has to be in place."
+   },
+   {
+    "cue_zh": "這個工作坊要成功，安全的環境得先到位。",
+    "answer_en": "Before the workshop can work, a safe space has to be in place."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "你想跟外籍老師說：在我的體育課，我先讓學生複述規則，再開始遊戲。",
+   "model_en": "In my PE class, I ask students to repeat the rules before we start the game.",
+   "model_zh": "在我的體育課，我請學生先複述規則，再開始遊戲。"
+  },
+  {
+   "situation_zh": "你想跟外國朋友說：在空間動力工作坊，抓對時機很重要。",
+   "model_en": "In a Spatial Dynamics workshop, you have to get the timing right.",
+   "model_zh": "在空間動力工作坊，你必須抓對時機。"
+  },
+  {
+   "situation_zh": "你想說：我的品牌要慢慢來，要先讓信任到位。",
+   "model_en": "Before my brand can grow, trust has to be in place.",
+   "model_zh": "我的品牌要成長，信任得先到位。"
+  }
+ ],
+ "closing_zh": "今天的小任務：今天教課時，先觀察一位學生的狀態，再決定怎麼開口，並在心裡用今天的句型說一次。今天的五個詞塊，明天和三天後會再回來複習。明天是週日，會有本週測驗。"
+}
