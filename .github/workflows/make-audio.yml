@@ -74,8 +74,13 @@ jobs:
             echo "nothing to commit"
           else
             git commit -m "Generate audio and update feed"
-            for i in 1 2 3; do
-              git pull --rebase && git push && break
-              sleep 5
+            ok=0
+            for i in 1 2 3 4; do
+              # generated files are owned by this workflow: on a conflict, this run's version wins;
+              # anything lost that way is simply rebuilt (from the segment cache) by the next run
+              if git pull --rebase -X theirs && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 8
             done
+            if [ "$ok" != "1" ]; then echo "push failed after retries"; exit 1; fi
           fi
