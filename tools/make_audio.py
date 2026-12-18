@@ -124,7 +124,7 @@ def main():
     os.makedirs("episodes", exist_ok=True)
     changed = 0
     failed = []
-    for path in sorted(glob.glob("scripts/*.json")):
+    for path in sorted(glob.glob("scripts/*.json"), reverse=True):
         stem = os.path.splitext(os.path.basename(path))[0]
         raw = open(path, "rb").read()
         digest = hashlib.sha256(raw).hexdigest()
