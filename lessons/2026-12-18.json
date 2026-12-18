@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-18",
+ "theme_zh": "改變裡有多少是真的新增",
+ "goal_zh": "用英文追問：這些進步裡，有多少本來就會發生？",
+ "gist_question_zh": "兩個人聊到三件事，共同的問題是什麼？",
+ "gist_answer_zh": "共同的問題是：這些變化裡，有多少是真正新增的，有多少本來就會發生。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "I read about a girlhood exhibition in Paris this week.",
+   "zh": "我這週讀到巴黎一檔談青少女的展覽。"
+  },
+  {
+   "spk": "B",
+   "en": "Oh? What made it special?",
+   "zh": "哦？它特別在哪裡？"
+  },
+  {
+   "spk": "A",
+   "en": "It gives voice to the girls themselves, instead of treating them as muses.",
+   "zh": "它讓女孩們自己發聲，而不是把她們當成繆思。"
+  },
+  {
+   "spk": "B",
+   "en": "I like that. It shifts the focus from the artist to the people in the pictures.",
+   "zh": "我喜歡。它把焦點從藝術家轉到畫面裡的人。"
+  },
+  {
+   "spk": "A",
+   "en": "Marketing has a similar question. One survey says many shoppers would buy at full price anyway.",
+   "zh": "行銷也有類似的問題。有一項調查說，許多消費者本來就會照原價買。"
+  },
+  {
+   "spk": "B",
+   "en": "Really? I always delay a purchase until there is a sale.",
+   "zh": "真的嗎？我總是延後購買，等到特價。"
+  },
+  {
+   "spk": "A",
+   "en": "Some people do. So the real question is, how much of the sales lift would have happened anyway?",
+   "zh": "有些人是這樣。所以真正的問題是：業績成長裡，有多少本來就會發生？"
+  },
+  {
+   "spk": "B",
+   "en": "Good question. Same with fitness. A small study says adults gain lean mass with creatine, but some of it may be water.",
+   "zh": "好問題。健身也一樣。一項小型研究說，成人補充肌酸會增加瘦體重，不過其中一部分可能是水。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "give voice to",
+   "zh": "讓某人發聲、讓想法被聽見",
+   "note_zh": "後面接人或想法。表達擔憂、不滿的時候也能用，意思是把它說出口。",
+   "examples": [
+    {
+     "en": "A good exhibition can give voice to people who were rarely heard.",
+     "zh": "好的展覽能讓那些很少被聽見的人發聲。"
+    },
+    {
+     "en": "Our class circle gives voice to the quiet students.",
+     "zh": "我們班的圍圈讓安靜的學生也有機會發聲。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這個活動讓學生發聲。",
+    "answer_en": "This activity gives voice to the students."
+   }
+  },
+  {
+   "en": "shift the focus from A to B",
+   "zh": "把焦點從 A 轉到 B",
+   "note_zh": "用在比較兩件事：前面是要放下的，後面是要轉向的，兩個介系詞都不能省。",
+   "examples": [
+    {
+     "en": "Good coaching shifts the focus from the result to the process.",
+     "zh": "好的指導會把焦點從結果轉到過程。"
+    },
+    {
+     "en": "Let's shift the focus from winning to learning.",
+     "zh": "我們把焦點從輸贏轉到學習吧。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我想把焦點從分數轉到進步。",
+    "answer_en": "I want to shift the focus from scores to progress."
+   }
+  },
+  {
+   "en": "buy at full price",
+   "zh": "照原價購買",
+   "note_zh": "相反的情況，是等到特價才買。",
+   "examples": [
+    {
+     "en": "Many loyal customers would buy at full price anyway.",
+     "zh": "許多忠實顧客本來就會照原價購買。"
+    },
+    {
+     "en": "I rarely buy shoes at full price.",
+     "zh": "我很少照原價買鞋。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我不想照原價買。",
+    "answer_en": "I don't want to buy it at full price."
+   }
+  },
+  {
+   "en": "delay a purchase",
+   "zh": "延後購買",
+   "note_zh": "後面直接接名詞，也可以接動名詞。",
+   "examples": [
+    {
+     "en": "Some shoppers delay a purchase while they wait for a sale.",
+     "zh": "有些消費者會延後購買，等待特價。"
+    },
+    {
+     "en": "We decided to delay the purchase until next month.",
+     "zh": "我們決定把購買延到下個月。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：他們延後了購買。",
+    "answer_en": "They delayed the purchase."
+   }
+  },
+  {
+   "en": "gain lean mass",
+   "zh": "增加瘦體重",
+   "note_zh": "瘦體重是去掉脂肪後的體重，不只肌肉，也包含水分和骨骼，所以研究結果要小心解讀。",
+   "examples": [
+    {
+     "en": "Adults can gain lean mass with regular strength training.",
+     "zh": "成年人規律做肌力訓練，可以增加瘦體重。"
+    },
+    {
+     "en": "He gained lean mass over the winter.",
+     "zh": "他整個冬天都在增加瘦體重。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：她正在增加瘦體重。",
+    "answer_en": "She is gaining lean mass."
+   }
+  }
+ ],
+ "review": [
+  {
+   "zh": "揭露使用了 AI",
+   "en": "disclose AI use"
+  },
+  {
+   "zh": "侵蝕信任",
+   "en": "erode trust"
+  },
+  {
+   "zh": "助長通膨",
+   "en": "fuel inflation"
+  },
+  {
+   "zh": "引發通膨憂慮",
+   "en": "stoke inflation fears"
+  },
+  {
+   "zh": "市場提前反映升息",
+   "en": "price in a rate hike"
+  }
+ ],
+ "pattern": {
+  "frame_en": "How much of A would have happened anyway?",
+  "explain_zh": "這個句型用來追問：A 裡面，有多少本來就會發生。評估成效的時候特別好用。",
+  "examples": [
+   {
+    "en": "How much of the sales lift would have happened anyway?",
+    "zh": "業績成長裡，有多少本來就會發生？"
+   },
+   {
+    "en": "How much of our class progress would have happened anyway?",
+    "zh": "我們班的進步裡，有多少本來就會發生？"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "這個課程的成效，有多少本來就會發生？",
+    "answer_en": "How much of the program's success would have happened anyway?"
+   },
+   {
+    "cue_zh": "學生的進步呢？",
+    "answer_en": "How much of the students' progress would have happened anyway?"
+   },
+   {
+    "cue_zh": "這次的人數成長呢？",
+    "answer_en": "How much of the growth in numbers would have happened anyway?"
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "你想跟外籍老師說：在我的體育課，我想把焦點從輸贏轉到努力。",
+   "model_en": "In my PE class, I want to shift the focus from winning to effort.",
+   "model_zh": "在我的體育課，我想把焦點從輸贏轉到努力。"
+  },
+  {
+   "situation_zh": "你想說：好的體育課，應該讓安靜的學生也能發聲。",
+   "model_en": "A good PE class should give voice to the quiet students.",
+   "model_zh": "好的體育課，應該讓安靜的學生也能發聲。"
+  }
+ ],
+ "closing_zh": "今天的小任務：下次看到「進步」兩個字，用今天的句型，在心裡問自己一次。今天的五個詞塊，明天和三天後會再回來複習。"
+}

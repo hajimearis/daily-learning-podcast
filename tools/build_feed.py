@@ -21,7 +21,7 @@ import sys
 BASE = "https://hajimearis.github.io/daily-learning-podcast/"
 TITLE = "每日跨領域學習"
 AUTHOR = "陳俊源"
-DESC = ("每天三個領域的最新訊息與跨領域思考，加上英文詞塊與跟讀練習。"
+DESC = ("每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。"
         "內容為學習用的資訊整理，不構成投資或其他專業建議。")
 KEEP_DAYS = 30
 

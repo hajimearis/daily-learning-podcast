@@ -4,6 +4,10 @@ on:
   push:
     paths:
       - "scripts/*.json"
+  schedule:
+    # Safety net: between 06:35 and 11:35 Taipei, every 30 minutes, finish any episode whose audio is
+    # still missing (the voice service is sometimes flaky). Runs with nothing pending end in seconds.
+    - cron: "5,35 22,23,0,1,2,3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,23 +20,52 @@ concurrency:
 jobs:
   audio:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+
+      - name: Anything to build?
+        id: chk
+        run: python3 tools/make_audio.py --pending
+
       - uses: actions/setup-python@v5
+        if: steps.chk.outputs.pending != '0'
         with:
           python-version: "3.12"
+
       - name: Install ffmpeg and Python packages
+        if: steps.chk.outputs.pending != '0'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           pip install edge-tts numpy
+
+      - name: Restore segment cache
+        if: steps.chk.outputs.pending != '0'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/ttscache
+          key: tts-none
+          restore-keys: tts-
+
       - name: Build audio and feed
+        if: steps.chk.outputs.pending != '0'
+        env:
+          MAX_MINUTES: "30"
         run: |
           set -o pipefail
-          python -u tools/make_audio.py 2>&1 | tee build.log
+          mkdir -p "$RUNNER_TEMP/ttscache"
+          TTS_CACHE_DIR="$RUNNER_TEMP/ttscache" python -u tools/make_audio.py 2>&1 | tee build.log
+
+      - name: Save segment cache
+        if: always() && steps.chk.outputs.pending != '0'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/ttscache
+          key: tts-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Commit results
-        if: always()
+        if: always() && steps.chk.outputs.pending != '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -41,6 +74,8 @@ jobs:
             echo "nothing to commit"
           else
             git commit -m "Generate audio and update feed"
-            git pull --rebase
-            git push
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 5
+            done
           fi

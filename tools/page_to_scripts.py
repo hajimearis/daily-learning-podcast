@@ -2,6 +2,7 @@
 """Turn the daily page (HTML) into the two audio scripts the make-audio workflow builds.
 
 Usage:  python3 tools/page_to_scripts.py page.html [--pub HH:MM]
+If lessons/YYYY-MM-DD.json exists, the English episode comes from that lesson (see lesson_to_script.py).
 Reads the page's date (header .date, "YYYY.MM.DD"), the read-aloud queues in `data-q`
 (sections #sec-d1..#sec-d3 and #english), the 共通思考 and the reflection question,
 and writes scripts/YYYY-MM-DD-knowledge.json and scripts/YYYY-MM-DD-english.json.
@@ -57,6 +58,12 @@ def build(date, queues, wrap, question, outdir):
             description="間隔複習、短文、5 個詞塊（例句附中文並停頓跟讀）、句型與輸出練習。英文為美式發音。",
             pub=pub("07:00"), queue=queues["english"], **VOICE),
     }
+    lesson = os.path.join(root, "lessons", f"{date}.json")
+    if os.path.exists(lesson):  # the English-lesson format replaces the page's read-aloud queue
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import lesson_to_script
+        scripts[f"{date}-english"] = lesson_to_script.build_script(json.load(open(lesson, encoding="utf-8")))
+        print("english episode built from", lesson)
     os.makedirs(outdir, exist_ok=True)
     for k, v in scripts.items():
         json.dump(v, open(os.path.join(outdir, k + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -1,12 +1,20 @@
 # 每日學習 Podcast：每日作業手冊（給排程任務讀）
 
 ## 流程
-1. 推 `scripts/YYYY-MM-DD-knowledge.json` 與 `scripts/YYYY-MM-DD-english.json`（日期為台北時間）。
-2. GitHub Actions（make-audio）自動合成 mp3、更新 feed.xml；約 8–15 分鐘完成。若合成失敗（edge-tts 偶爾回 "No audio was received"），
-   build.log 會留下原因；同一份 scripts 只需用 REST 重跑：
+1. 排程任務先寫英文課 `lessons/YYYY-MM-DD.json`（格式見下方「英文課 lesson」，範例 `lessons/2026-12-18.json`），
+   再執行 `python3 tools/page_to_scripts.py <page.html>`：知識軌腳本由頁面的 data-q 產生；英文軌腳本在 lessons 檔存在時
+   改由 lesson 產生（也可單獨執行 `python3 tools/lesson_to_script.py lessons/YYYY-MM-DD.json`）。
+2. 把 `lessons/`、`scripts/` 的新檔 commit 並 push 到 main。push 會自動觸發 GitHub Actions（make-audio）合成 mp3。
+3. **合成會自己做完，不需要人工，也不需要排程任務等它**：
+   - 每個語音片段都有快取，中斷、被取消或服務暫時拒絕都不會白做；
+   - 台北 06:35–11:35 每 30 分鐘有排程補跑，直到缺的 mp3 都出現；
+   - 只處理最近 3 天的腳本，舊腳本不會卡住今天的；
+   - 工作本身有 30 分鐘預算，用完會乾淨結束，由下一次補跑接手。
+4. 不要取消正在跑的 make-audio，也不要為了「重跑」而改 scripts 內容。若想立刻再補一次：
    `gh api -X POST repos/hajimearis/daily-learning-podcast/actions/workflows/make-audio.yml/dispatches -f ref=main`
-   （不要用 `gh workflow run`，GraphQL 被擋）。不要為了重跑而改 scripts 內容；若要強制重建才把 `rev` 加 1。
-3. 推送後確認 origin/main 出現 `episodes/YYYY-MM-DD-*.mp3`（最多等 20 分鐘，每 15 秒查一次），失敗就重跑一次。
+   （不要用 `gh workflow run`，GraphQL 被擋）。要強制重建才把 script 的 `rev` 加 1。
+5. 排程任務最後可以查一次 `origin/main` 有沒有 `episodes/YYYY-MM-DD-*.mp3`，沒有就在訊息裡說「音檔由自動補跑完成，稍後可聽」即可。
+   本機（排程沙盒）連不到語音服務，合成只能在 GitHub Actions 上進行。
 
 ## scripts JSON 格式
 ```
@@ -26,3 +34,14 @@ zh 片段每句不超過約 40 字，句末用全形標點；數字寫成口語�
 執行 `python3 build_page.py out.html page_template.html scriptsdir/` 即可同時產出頁面與兩份 scripts JSON，
 頁面與音檔使用同一份 queue。頁面發佈到既有 artifact（網址見排程提示，更新前先 read），capabilities 維持 `db`，
 卡片進度存在 db 的 `cards` 集合（文件 id = 詞塊 slug；欄位 streak, n, last, due, status）。
+
+## 英文課 lesson（英文軌的唯一內容來源）
+英文軌是「通勤線上英文課」，約 16–18 分鐘，結構每天固定（參考 ESLPod、EnglishPod、BBC 6 Minute English、Pimsleur 的做法）：
+暖身複習（中文提示、停頓、答案）→ 先聽一遍對話只抓大意 → 拆解 4–6 個詞塊（意思、用法、兩個例句、跟讀、立刻試說）
+→ 回到對話逐句跟讀並講中文意思 → 詞塊回想第二輪 → 句型與替換練習 → 開口練習（情境，停八秒）→ 正常速度再聽一遍對話 → 收尾與小任務。
+lesson 的欄位與限制寫在 `tools/lesson_to_script.py` 開頭，範例見 `lessons/2026-12-18.json`。寫作原則：
+- 對話 6–10 行，A、B 兩人（兩個美式英文聲音），自然口語，必須含今天所有詞塊與句型；內容取材當天三個領域的新聞，但說法要像人在聊天；
+- 詞塊 4–6 個，來自今天對話；每個附 `note_zh`（用法、搭配或常見錯誤，一兩句）、兩個例句、一個 `drill`；
+- 中文旁白（zh）裡盡量不要夾英文單字或片語，英文留給英文聲音念；中文每段不超過約 90 字；
+- `review` 放間隔複習到期的舊詞塊（最多 5 個），`speak` 的情境要貼近陳老師的教學與生活；
+- 頁面的英文區塊用同一份 lesson 的內容，頁面與音檔才一致。

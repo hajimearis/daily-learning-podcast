@@ -1,11 +1,23 @@
 {
- "title": "2026-12-18 英文軌：詞塊與跟讀",
- "description": "間隔複習、短文、5 個詞塊（例句附中文並停頓跟讀）、句型與輸出練習。英文為美式發音。",
+ "title": "2026-12-18 英文課：改變裡有多少是真的新增",
+ "description": "通勤英文課。用英文追問：這些進步裡，有多少本來就會發生？ 今日詞塊：give voice to、shift the focus from A to B、buy at full price、delay a purchase、gain lean mass。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。英文為美式發音，聽到停頓請出聲練習。",
  "pub": "2026-12-18T07:00:00+08:00",
  "queue": [
   [
    "zh",
-   "這裡是今天的英文練習，請開口跟著念。"
+   "早安，陳老師。這裡是通勤英文課，今天是十二月十八日。"
+  ],
+  [
+   "zh",
+   "今天的主題：改變裡有多少是真的新增。"
+  ],
+  [
+   "zh",
+   "這堂課結束的時候，你會說：用英文追問：這些進步裡，有多少本來就會發生？"
+  ],
+  [
+   "zh",
+   "流程每天一樣：先暖身複習，聽一遍對話，拆解詞塊，跟著念，最後換你開口。聽到停頓，就出聲說，不用看任何東西。"
   ],
   [
    "pause",
@@ -13,7 +25,7 @@
   ],
   [
    "zh",
-   "第一段，間隔複習。我先說中文，停四秒，請你說出英文，再念答案。"
+   "第一段，暖身複習。我說中文，停四秒，你先試著說英文，然後聽答案。"
   ],
   [
    "zh",
@@ -81,7 +93,7 @@
   ],
   [
    "zh",
-   "（市場）提前反映升息"
+   "市場提前反映升息"
   ],
   [
    "pause",
@@ -96,12 +108,84 @@
    1200
   ],
   [
-   "zh",
-   "第二段，今天的短文。"
+   "pause",
+   600
   ],
   [
-   "en",
-   "This month, a Paris exhibition on girlhood gives voice to the girls themselves, instead of treating them as muses. In marketing, one survey suggests that many shoppers would buy at full price anyway, while others delay a purchase and wait for a sale. And in sports science, a small study found that adults taking creatine gained lean mass, though some of it may be water. All three ask the same question: how much of the change is new?"
+   "zh",
+   "第二段，先聽一遍對話，不用全懂。"
+  ],
+  [
+   "zh",
+   "帶著這個問題聽：兩個人聊到三件事，共同的問題是什麼？"
+  ],
+  [
+   "pause",
+   800
+  ],
+  [
+   "en-slow",
+   "I read about a girlhood exhibition in Paris this week."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2-slow",
+   "Oh? What made it special?"
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en-slow",
+   "It gives voice to the girls themselves, instead of treating them as muses."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2-slow",
+   "I like that. It shifts the focus from the artist to the people in the pictures."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en-slow",
+   "Marketing has a similar question. One survey says many shoppers would buy at full price anyway."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2-slow",
+   "Really? I always delay a purchase until there is a sale."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en-slow",
+   "Some people do. So the real question is, how much of the sales lift would have happened anyway?"
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2-slow",
+   "Good question. Same with fitness. A small study says adults gain lean mass with creatine, but some of it may be water."
+  ],
+  [
+   "pause",
+   450
   ],
   [
    "pause",
@@ -109,39 +193,15 @@
   ],
   [
    "zh",
-   "中文意思。"
-  ],
-  [
-   "zh",
-   "這個月，巴黎有一檔談青少女的展覽，讓女孩們自己發聲，而不是把她們當成繆思。"
-  ],
-  [
-   "zh",
-   "在行銷領域，一項調查顯示，許多消費者本來就會照原價購買，另一些人則延後購買，"
-  ],
-  [
-   "zh",
-   "等待特價。"
-  ],
-  [
-   "zh",
-   "在運動科學領域，一項小型研究發現，補充肌酸的成人增加了瘦體重，"
-  ],
-  [
-   "zh",
-   "不過其中有一部分可能是水。"
-  ],
-  [
-   "zh",
-   "三件事問的是同一個問題：改變的部分，有多少是真正新增的？"
+   "你抓到了嗎？答案是：共同的問題是：這些變化裡，有多少是真正新增的，有多少本來就會發生。沒聽懂的地方不要緊，等一下一句一句拆開。"
   ],
   [
    "pause",
-   1200
+   800
   ],
   [
    "zh",
-   "第三段，今天的五個詞塊。"
+   "第三段，拆解五個詞塊。每個我會說意思、用法、兩個例句，然後請你跟著念。"
   ],
   [
    "zh",
@@ -152,28 +212,80 @@
    "give voice to"
   ],
   [
-   "zh",
-   "意思是，讓某人發聲。"
+   "pause",
+   900
   ],
   [
-   "pause",
-   600
+   "zh",
+   "意思是，讓某人發聲、讓想法被聽見。後面接人或想法。表達擔憂、不滿的時候也能用，意思是把它說出口。"
   ],
   [
    "en",
    "A good exhibition can give voice to people who were rarely heard."
   ],
   [
+   "pause",
+   600
+  ],
+  [
    "zh",
    "好的展覽能讓那些很少被聽見的人發聲。"
   ],
   [
-   "en-slow",
-   "A good exhibition can give voice to people who were rarely heard."
+   "pause",
+   400
+  ],
+  [
+   "en",
+   "Our class circle gives voice to the quiet students."
   ],
   [
    "pause",
-   3500
+   600
+  ],
+  [
+   "zh",
+   "我們班的圍圈讓安靜的學生也有機會發聲。"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "give voice to"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "en",
+   "give voice to"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "zh",
+   "現在換你：請說：這個活動讓學生發聲。"
+  ],
+  [
+   "pause",
+   5000
+  ],
+  [
+   "en-slow",
+   "This activity gives voice to the students."
+  ],
+  [
+   "pause",
+   1300
   ],
   [
    "zh",
@@ -184,28 +296,80 @@
    "shift the focus from A to B"
   ],
   [
-   "zh",
-   "意思是，把焦點從這個轉到那個。"
+   "pause",
+   900
   ],
   [
-   "pause",
-   600
+   "zh",
+   "意思是，把焦點從 A 轉到 B。用在比較兩件事：前面是要放下的，後面是要轉向的，兩個介系詞都不能省。"
   ],
   [
    "en",
    "Good coaching shifts the focus from the result to the process."
   ],
   [
+   "pause",
+   600
+  ],
+  [
    "zh",
    "好的指導會把焦點從結果轉到過程。"
   ],
   [
-   "en-slow",
-   "Good coaching shifts the focus from the result to the process."
+   "pause",
+   400
+  ],
+  [
+   "en",
+   "Let's shift the focus from winning to learning."
   ],
   [
    "pause",
-   3500
+   600
+  ],
+  [
+   "zh",
+   "我們把焦點從輸贏轉到學習吧。"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "shift the focus from A to B"
+  ],
+  [
+   "pause",
+   4410
+  ],
+  [
+   "en",
+   "shift the focus from A to B"
+  ],
+  [
+   "pause",
+   4410
+  ],
+  [
+   "zh",
+   "現在換你：請說：我想把焦點從分數轉到進步。"
+  ],
+  [
+   "pause",
+   5000
+  ],
+  [
+   "en-slow",
+   "I want to shift the focus from scores to progress."
+  ],
+  [
+   "pause",
+   1300
   ],
   [
    "zh",
@@ -216,28 +380,80 @@
    "buy at full price"
   ],
   [
-   "zh",
-   "意思是，照原價購買。"
+   "pause",
+   900
   ],
   [
-   "pause",
-   600
+   "zh",
+   "意思是，照原價購買。相反的情況，是等到特價才買。"
   ],
   [
    "en",
    "Many loyal customers would buy at full price anyway."
   ],
   [
+   "pause",
+   600
+  ],
+  [
    "zh",
    "許多忠實顧客本來就會照原價購買。"
   ],
   [
-   "en-slow",
-   "Many loyal customers would buy at full price anyway."
+   "pause",
+   400
+  ],
+  [
+   "en",
+   "I rarely buy shoes at full price."
   ],
   [
    "pause",
-   3500
+   600
+  ],
+  [
+   "zh",
+   "我很少照原價買鞋。"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "buy at full price"
+  ],
+  [
+   "pause",
+   3120
+  ],
+  [
+   "en",
+   "buy at full price"
+  ],
+  [
+   "pause",
+   3120
+  ],
+  [
+   "zh",
+   "現在換你：請說：我不想照原價買。"
+  ],
+  [
+   "pause",
+   5000
+  ],
+  [
+   "en-slow",
+   "I don't want to buy it at full price."
+  ],
+  [
+   "pause",
+   1300
   ],
   [
    "zh",
@@ -248,28 +464,80 @@
    "delay a purchase"
   ],
   [
-   "zh",
-   "意思是，延後購買。"
+   "pause",
+   900
   ],
   [
-   "pause",
-   600
+   "zh",
+   "意思是，延後購買。後面直接接名詞，也可以接動名詞。"
   ],
   [
    "en",
    "Some shoppers delay a purchase while they wait for a sale."
   ],
   [
+   "pause",
+   600
+  ],
+  [
    "zh",
    "有些消費者會延後購買，等待特價。"
   ],
   [
-   "en-slow",
-   "Some shoppers delay a purchase while they wait for a sale."
+   "pause",
+   400
+  ],
+  [
+   "en",
+   "We decided to delay the purchase until next month."
   ],
   [
    "pause",
-   3500
+   600
+  ],
+  [
+   "zh",
+   "我們決定把購買延到下個月。"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "delay a purchase"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "en",
+   "delay a purchase"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "zh",
+   "現在換你：請說：他們延後了購買。"
+  ],
+  [
+   "pause",
+   5000
+  ],
+  [
+   "en-slow",
+   "They delayed the purchase."
+  ],
+  [
+   "pause",
+   1300
   ],
   [
    "zh",
@@ -280,44 +548,324 @@
    "gain lean mass"
   ],
   [
+   "pause",
+   900
+  ],
+  [
    "zh",
-   "意思是，增加瘦體重。"
+   "意思是，增加瘦體重。瘦體重是去掉脂肪後的體重，不只肌肉，也包含水分和骨骼，所以研究結果要小心解讀。"
+  ],
+  [
+   "en",
+   "Adults can gain lean mass with regular strength training."
   ],
   [
    "pause",
    600
   ],
   [
-   "en",
-   "Adults can gain lean mass with regular strength training."
-  ],
-  [
    "zh",
    "成年人規律做肌力訓練，可以增加瘦體重。"
   ],
   [
-   "en-slow",
-   "Adults can gain lean mass with regular strength training."
+   "pause",
+   400
+  ],
+  [
+   "en",
+   "He gained lean mass over the winter."
   ],
   [
    "pause",
-   3500
+   600
   ],
   [
    "zh",
-   "第四段，今天的句型。"
+   "他整個冬天都在增加瘦體重。"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "gain lean mass"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "en",
+   "gain lean mass"
+  ],
+  [
+   "pause",
+   2690
+  ],
+  [
+   "zh",
+   "現在換你：請說：她正在增加瘦體重。"
+  ],
+  [
+   "pause",
+   5000
+  ],
+  [
+   "en-slow",
+   "She is gaining lean mass."
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "zh",
+   "第四段，回到對話。我念一句，你跟著念一句，然後我說中文意思。"
+  ],
+  [
+   "en",
+   "I read about a girlhood exhibition in Paris this week."
+  ],
+  [
+   "pause",
+   5700
+  ],
+  [
+   "zh",
+   "我這週讀到巴黎一檔談青少女的展覽。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "Oh? What made it special?"
+  ],
+  [
+   "pause",
+   3550
+  ],
+  [
+   "zh",
+   "哦？它特別在哪裡？"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "It gives voice to the girls themselves, instead of treating them as muses."
+  ],
+  [
+   "pause",
+   6990
+  ],
+  [
+   "zh",
+   "它讓女孩們自己發聲，而不是把她們當成繆思。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "I like that. It shifts the focus from the artist to the people in the pictures."
+  ],
+  [
+   "pause",
+   8280
+  ],
+  [
+   "zh",
+   "我喜歡。它把焦點從藝術家轉到畫面裡的人。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "Marketing has a similar question. One survey says many shoppers would buy at full price anyway."
+  ],
+  [
+   "pause",
+   8280
+  ],
+  [
+   "zh",
+   "行銷也有類似的問題。有一項調查說，許多消費者本來就會照原價買。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "Really? I always delay a purchase until there is a sale."
+  ],
+  [
+   "pause",
+   6130
+  ],
+  [
+   "zh",
+   "真的嗎？我總是延後購買，等到特價。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "Some people do. So the real question is, how much of the sales lift would have happened anyway?"
+  ],
+  [
+   "pause",
+   9140
+  ],
+  [
+   "zh",
+   "有些人是這樣。所以真正的問題是：業績成長裡，有多少本來就會發生？"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "Good question. Same with fitness. A small study says adults gain lean mass with creatine, but some of it may be water."
+  ],
+  [
+   "pause",
+   10860
+  ],
+  [
+   "zh",
+   "好問題。健身也一樣。一項小型研究說，成人補充肌酸會增加瘦體重，不過其中一部分可能是水。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "zh",
+   "第五段，重點回想。我說中文，停四秒，你先說英文。"
+  ],
+  [
+   "zh",
+   "讓某人發聲、讓想法被聽見"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "give voice to"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "把焦點從 A 轉到 B"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "shift the focus from A to B"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "照原價購買"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "buy at full price"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "延後購買"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "delay a purchase"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "zh",
+   "增加瘦體重"
+  ],
+  [
+   "pause",
+   4000
+  ],
+  [
+   "en-slow",
+   "gain lean mass"
+  ],
+  [
+   "pause",
+   1200
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "zh",
+   "第六段，今天的句型。"
   ],
   [
    "en",
    "How much of A would have happened anyway?"
   ],
   [
+   "pause",
+   800
+  ],
+  [
    "zh",
-   "A 裡面，有多少本來就會發生？"
+   "這個句型用來追問：A 裡面，有多少本來就會發生。評估成效的時候特別好用。"
   ],
   [
    "en",
    "How much of the sales lift would have happened anyway?"
+  ],
+  [
+   "pause",
+   600
   ],
   [
    "zh",
@@ -325,11 +873,95 @@
   ],
   [
    "pause",
-   3500
+   400
+  ],
+  [
+   "en",
+   "How much of our class progress would have happened anyway?"
+  ],
+  [
+   "pause",
+   600
   ],
   [
    "zh",
-   "第五段，輪到你。請用這個句型，在心裡說一句關於你教學的英文。停八秒。"
+   "我們班的進步裡，有多少本來就會發生？"
+  ],
+  [
+   "pause",
+   400
+  ],
+  [
+   "zh",
+   "跟我念。"
+  ],
+  [
+   "en-slow",
+   "How much of A would have happened anyway?"
+  ],
+  [
+   "pause",
+   4840
+  ],
+  [
+   "zh",
+   "接下來換你替換，我說中文，停五秒，你說英文。"
+  ],
+  [
+   "zh",
+   "這個課程的成效，有多少本來就會發生？"
+  ],
+  [
+   "pause",
+   5500
+  ],
+  [
+   "en-slow",
+   "How much of the program's success would have happened anyway?"
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "學生的進步呢？"
+  ],
+  [
+   "pause",
+   5500
+  ],
+  [
+   "en-slow",
+   "How much of the students' progress would have happened anyway?"
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "這次的人數成長呢？"
+  ],
+  [
+   "pause",
+   5500
+  ],
+  [
+   "en-slow",
+   "How much of the growth in numbers would have happened anyway?"
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "第七段，換你開口。我給你一個情境，停八秒，你用英文說。"
+  ],
+  [
+   "zh",
+   "你想跟外籍老師說：在我的體育課，我想把焦點從輸贏轉到努力。"
   ],
   [
    "pause",
@@ -337,30 +969,214 @@
   ],
   [
    "zh",
-   "我的示範是這樣。"
+   "我的示範。"
   ],
   [
    "en",
-   "How much of our class progress would have happened anyway?"
+   "In my PE class, I want to shift the focus from winning to effort."
+  ],
+  [
+   "pause",
+   700
   ],
   [
    "zh",
-   "我們班的進步裡，有多少本來就會發生？"
+   "在我的體育課，我想把焦點從輸贏轉到努力。"
+  ],
+  [
+   "zh",
+   "再念一次。"
+  ],
+  [
+   "en-slow",
+   "In my PE class, I want to shift the focus from winning to effort."
+  ],
+  [
+   "pause",
+   7420
+  ],
+  [
+   "zh",
+   "你想說：好的體育課，應該讓安靜的學生也能發聲。"
+  ],
+  [
+   "pause",
+   8000
+  ],
+  [
+   "zh",
+   "我的示範。"
+  ],
+  [
+   "en",
+   "A good PE class should give voice to the quiet students."
+  ],
+  [
+   "pause",
+   700
+  ],
+  [
+   "zh",
+   "好的體育課，應該讓安靜的學生也能發聲。"
+  ],
+  [
+   "zh",
+   "再念一次。"
+  ],
+  [
+   "en-slow",
+   "A good PE class should give voice to the quiet students."
+  ],
+  [
+   "pause",
+   6130
+  ],
+  [
+   "zh",
+   "第八段，最後再聽一次整段對話，這次是正常速度。注意，你是不是比一開始聽得懂更多。"
+  ],
+  [
+   "pause",
+   800
+  ],
+  [
+   "en",
+   "I read about a girlhood exhibition in Paris this week."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2",
+   "Oh? What made it special?"
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en",
+   "It gives voice to the girls themselves, instead of treating them as muses."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2",
+   "I like that. It shifts the focus from the artist to the people in the pictures."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en",
+   "Marketing has a similar question. One survey says many shoppers would buy at full price anyway."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2",
+   "Really? I always delay a purchase until there is a sale."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en",
+   "Some people do. So the real question is, how much of the sales lift would have happened anyway?"
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "en2",
+   "Good question. Same with fitness. A small study says adults gain lean mass with creatine, but some of it may be water."
+  ],
+  [
+   "pause",
+   450
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "收個尾。今天的詞塊，再快速過一遍。"
+  ],
+  [
+   "en",
+   "give voice to"
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "en",
+   "shift the focus from A to B"
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "en",
+   "buy at full price"
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "en",
+   "delay a purchase"
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "en",
+   "gain lean mass"
+  ],
+  [
+   "pause",
+   1300
+  ],
+  [
+   "zh",
+   "今天的小任務：下次看到「進步」兩個字，用今天的句型，在心裡問自己一次。今天的五個詞塊，明天和三天後會再回來複習。"
+  ],
+  [
+   "zh",
+   "謝謝你的收聽。祝你今天教學順利，路上平安。"
   ]
  ],
  "voices": {
   "zh": "zh-TW-YunJheNeural",
-  "en": "en-US-ChristopherNeural"
+  "en": "en-US-ChristopherNeural",
+  "en2": "en-US-JennyNeural"
  },
  "pitch": {
   "zh": "-13Hz",
-  "en": "-5Hz"
+  "en": "-5Hz",
+  "en2": "+0Hz"
  },
  "rate": {
   "zh": "+5%",
   "en": "+3%",
-  "en-slow": "-22%"
+  "en-slow": "-22%",
+  "en2": "+3%",
+  "en2-slow": "-22%"
  },
  "fx": "warm",
- "rev": 1
+ "rev": 2
 }
