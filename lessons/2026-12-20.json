@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-20",
+ "theme_zh": "表面的標準，背後都有沒說出口的假設",
+ "goal_zh": "用英文說出：每一件做得好的事，背後都有一個基礎。",
+ "gist_question_zh": "三個話題，都在問同一件事，是什麼？",
+ "gist_answer_zh": "我們看到的標準或名字，背後都有沒被說出口的假設，或是一個更根本的基礎。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Have you seen the museum show about air conditioning? It says our idea of comfort is built on the assumption that everyone lives in a mild climate.",
+   "zh": "你有看到那檔談冷氣的展覽嗎？它說，我們對舒適的想法，是建立在大家都住在溫和氣候的假設上。"
+  },
+  {
+   "spk": "B",
+   "en": "Interesting. So behind every comfortable room, there is a machine that someone has to power.",
+   "zh": "有意思。所以每一間舒服的房間背後，都有一台需要供電的機器。"
+  },
+  {
+   "spk": "A",
+   "en": "Exactly. Different topic: a researcher says lifting weights may slow the progression of damage in the brains of some older adults.",
+   "zh": "沒錯。換個話題：有研究者說，舉重也許能減緩一些長者大腦損傷的惡化。"
+  },
+  {
+   "spk": "B",
+   "en": "Does that mean we should write off walking?",
+   "zh": "那是不是表示，我們該放棄走路？"
+  },
+  {
+   "spk": "A",
+   "en": "No. She says aerobic exercise still matters.",
+   "zh": "不是。她說有氧運動依然重要。"
+  },
+  {
+   "spk": "B",
+   "en": "Good. I also read a survey. Most shoppers would switch to a cheaper alternative if the quality were the same.",
+   "zh": "那就好。我還讀到一份調查。如果品質一樣，大多數消費者會改買比較便宜的替代品。"
+  },
+  {
+   "spk": "A",
+   "en": "Really? I thought people would pay a premium for a brand they love.",
+   "zh": "真的嗎？我以為大家會為喜愛的品牌多付一點錢。"
+  },
+  {
+   "spk": "B",
+   "en": "Only up to a point. Behind every loyal customer, there is trust.",
+   "zh": "只能到某個程度。每一位忠誠的顧客背後，都有信任。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "be built on the assumption that",
+   "zh": "建立在…的假設上",
+   "note_zh": "後面接一個完整的句子，說明這個設計或制度默認了什麼。常暗示這個假設不一定對每個人都成立。",
+   "examples": [
+    {
+     "en": "Many school schedules are built on the assumption that every student learns at the same speed.",
+     "zh": "許多學校的課表，是建立在每個學生學習速度一樣的假設上。"
+    },
+    {
+     "en": "The plan was built on the assumption that prices would stay flat.",
+     "zh": "這個計畫是建立在物價不會變動的假設上。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這個遊戲規則是建立在大家都有球的假設上。",
+    "answer_en": "The game rules are built on the assumption that everyone has a ball."
+   }
+  },
+  {
+   "en": "slow the progression of",
+   "zh": "減緩…的惡化",
+   "note_zh": "常用在疾病或退化。後面接要減緩的問題，指的是慢慢加重的過程。",
+   "examples": [
+    {
+     "en": "Regular exercise may slow the progression of muscle loss.",
+     "zh": "規律運動也許能減緩肌肉流失的過程。"
+    },
+    {
+     "en": "Early treatment can slow the progression of the disease.",
+     "zh": "及早治療可以減緩疾病的惡化。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：肌力訓練可以減緩退化。",
+    "answer_en": "Strength training can slow the progression of decline."
+   }
+  },
+  {
+   "en": "write off",
+   "zh": "把…當成沒用而放棄",
+   "note_zh": "後面接人、想法或方法。常用在否定句，意思是不要太早就把它一筆勾銷。",
+   "examples": [
+    {
+     "en": "Don't write off a student after one bad game.",
+     "zh": "不要因為一場表現不好，就放棄一個學生。"
+    },
+    {
+     "en": "Many people wrote off the idea as too risky.",
+     "zh": "很多人把這個想法當成太冒險而放棄。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我們不該放棄跑步。",
+    "answer_en": "We should not write off running."
+   }
+  },
+  {
+   "en": "switch to a cheaper alternative",
+   "zh": "改用比較便宜的替代品",
+   "note_zh": "介系詞用「到」的那個字，後面接新的選擇。常用在消費、採購和預算的討論。",
+   "examples": [
+    {
+     "en": "When prices rise, many families switch to a cheaper alternative.",
+     "zh": "物價上漲時，許多家庭會改用比較便宜的替代品。"
+    },
+    {
+     "en": "I would switch to a cheaper alternative if the quality stayed the same.",
+     "zh": "如果品質不變，我會改用比較便宜的替代品。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：學校決定改用比較便宜的替代品。",
+    "answer_en": "The school decided to switch to a cheaper alternative."
+   }
+  },
+  {
+   "en": "pay a premium for",
+   "zh": "為…多付一筆溢價",
+   "note_zh": "溢價指的是比一般價格多付的那一截。常用在品質、品牌、便利和服務。",
+   "examples": [
+    {
+     "en": "Some customers will pay a premium for handmade products.",
+     "zh": "有些顧客願意為手工商品多付一些錢。"
+    },
+    {
+     "en": "Parents often pay a premium for small classes.",
+     "zh": "家長常常願意為小班制多付錢。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：學員願意為好的教學多付一點錢。",
+    "answer_en": "Students are willing to pay a premium for good teaching."
+   }
+  }
+ ],
+ "review": [
+  {
+   "zh": "是…的強力預測因子",
+   "en": "be a strong predictor of"
+  },
+  {
+   "zh": "升息一碼",
+   "en": "raise rates by a quarter point"
+  },
+  {
+   "zh": "跟上…的腳步",
+   "en": "keep pace with"
+  },
+  {
+   "zh": "讓結果更穩定、減少變異",
+   "en": "reduce variability"
+  },
+  {
+   "zh": "抓對時機",
+   "en": "get the timing right"
+  },
+  {
+   "zh": "讓某人發聲、讓想法被聽見",
+   "en": "give voice to"
+  },
+  {
+   "zh": "把焦點從 A 轉到 B",
+   "en": "shift the focus from A to B"
+  },
+  {
+   "zh": "延後購買",
+   "en": "delay a purchase"
+  }
+ ],
+ "pattern": {
+  "frame_en": "Behind every A, there is a B.",
+  "explain_zh": "這個句型用來說明，表面上看到的東西，背後總有一個支撐它的原因或基礎。想把重點從結果拉回根本的時候特別好用。",
+  "examples": [
+   {
+    "en": "Behind every smooth class, there is careful planning.",
+    "zh": "每一堂順暢的課背後，都有細心的規劃。"
+   },
+   {
+    "en": "Behind every strong brand, there is trust.",
+    "zh": "每一個強的品牌背後，都有信任。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "每一個好動作背後，都有穩定的基礎。",
+    "answer_en": "Behind every good movement, there is a stable base."
+   },
+   {
+    "cue_zh": "每一次進步背後，都有很多練習。",
+    "answer_en": "Behind every improvement, there is a lot of practice."
+   },
+   {
+    "cue_zh": "每一堂好課背後，都有清楚的準備。",
+    "answer_en": "Behind every good lesson, there is clear preparation."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "你想跟外籍老師說：我不會因為一次失敗，就放棄一個學生。",
+   "model_en": "I don't write off a student after one bad day.",
+   "model_zh": "我不會因為一天表現不好，就放棄一個學生。"
+  },
+  {
+   "situation_zh": "你想跟外國朋友說：每一個好的工作坊背後，都有安靜的準備。",
+   "model_en": "Behind every good workshop, there is quiet preparation.",
+   "model_zh": "每一個好的工作坊背後，都有安靜的準備。"
+  },
+  {
+   "situation_zh": "你想說：我設計課程的時候，不會假設每個人都一樣。",
+   "model_en": "I don't build my lessons on the assumption that everyone is the same.",
+   "model_zh": "我設計課程的時候，不會假設每個人都一樣。"
+  }
+ ],
+ "closing_zh": "今天的小任務：下次排課或設計活動時，問自己一次：這個安排，是建立在什麼假設上？今天的五個詞塊，明天和三天後會再回來複習。明天是週一，新的一週開始，加油。"
+}
