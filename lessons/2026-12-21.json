@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-21",
+ "theme_zh": "前一刻的影響，常常晚一步才看得見",
+ "goal_zh": "用英文說出：等到效果出現的時候，決定早就做完了。",
+ "gist_question_zh": "三個話題，都在提醒我們同一件事，是什麼？",
+ "gist_answer_zh": "前面發生的事，會在後面才看得出影響；而且證據很少的時候，結論要留一點空間。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you see that the Bank of Japan raised its rate to one point five percent? It says it will raise rates as conditions warrant.",
+   "zh": "你有看到日本央行把利率升到百分之一點五嗎？它說會視情況需要再升息。"
+  },
+  {
+   "spk": "B",
+   "en": "Two board members voted no. They wanted to examine the lagged effects of the earlier hikes first.",
+   "zh": "有兩位委員投了反對票。他們想先檢視之前幾次升息的落後效應。"
+  },
+  {
+   "spk": "A",
+   "en": "That makes sense. By the time the full effects show up, the bank has already made its next move.",
+   "zh": "有道理。等到完整的效果出現的時候，央行早就走下一步了。"
+  },
+  {
+   "spk": "B",
+   "en": "Right. Different topic: a rat study says the brain can be biased by prior experience. A strong vibration makes the next one feel weaker.",
+   "zh": "沒錯。換個話題：有一項大鼠研究說，大腦會被先前的經驗帶偏。一次很強的震動，會讓下一次感覺比較弱。"
+  },
+  {
+   "spk": "A",
+   "en": "Interesting, but the study is based on a small sample, right? Only a few rats.",
+   "zh": "有意思，不過這個研究是建立在小樣本上，對吧？只有幾隻大鼠。"
+  },
+  {
+   "spk": "B",
+   "en": "Yes, so be careful. One more: stone tools found in Poland may push back the date of the earliest human presence in Central Europe.",
+   "zh": "對，所以要小心。還有一則：波蘭找到的一批石器，可能把中歐最早有人類的年代往前推。"
+  },
+  {
+   "spk": "A",
+   "en": "How old are they?",
+   "zh": "它們有多老？"
+  },
+  {
+   "spk": "B",
+   "en": "Maybe four to five hundred thousand years. But what the tools were used for is still unclear.",
+   "zh": "也許有四十到五十萬年。不過這些工具是做什麼用的，目前還不清楚。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "raise rates as conditions warrant",
+   "zh": "視情況需要再升息",
+   "note_zh": "最後那個動詞的意思是「有需要、有理由」。整句放在句尾，表示「看情況需要才做」，語氣正式，常見在央行和公司的聲明。",
+   "examples": [
+    {
+     "en": "The school will add extra practice sessions as conditions warrant.",
+     "zh": "學校會視情況需要，增加額外的練習時間。"
+    },
+    {
+     "en": "The central bank said it would keep raising rates as conditions warrant.",
+     "zh": "央行表示，會視情況需要，繼續升息。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我們會視情況需要，調整課程。",
+    "answer_en": "We will adjust the course as conditions warrant."
+   }
+  },
+  {
+   "en": "examine the lagged effects of",
+   "zh": "檢視…的落後效應",
+   "note_zh": "落後的意思是有時間差。後面接過去做的決定或政策。常用在經濟、醫學和教育，討論現在看不到、之後才會出現的影響。",
+   "examples": [
+    {
+     "en": "Some board members wanted to examine the lagged effects of past rate hikes.",
+     "zh": "有些委員想先檢視過去升息的落後效應。"
+    },
+    {
+     "en": "Teachers should examine the lagged effects of a new method before changing it again.",
+     "zh": "老師在再次更換之前，應該先檢視新方法的落後效應。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我們想先檢視這個課程的落後效應。",
+    "answer_en": "We want to examine the lagged effects of this program first."
+   }
+  },
+  {
+   "en": "push back the date of",
+   "zh": "把…的年代往前推",
+   "note_zh": "注意：講行程的時候，這個說法是「延後」。但講年代和歷史，它是把年代往更早推。要看上下文來判斷。",
+   "examples": [
+    {
+     "en": "The new tools may push back the date of the earliest human presence in Poland.",
+     "zh": "這些新的石器，可能把波蘭最早有人類的年代往前推。"
+    },
+    {
+     "en": "A new find could push back the date of the first village by a few hundred years.",
+     "zh": "一項新的發現，可能把第一個村落的年代往前推幾百年。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這個發現可能把這座城市的建城年代往前推。",
+    "answer_en": "This find could push back the date of the city's founding."
+   }
+  },
+  {
+   "en": "be biased by prior experience",
+   "zh": "被先前的經驗帶偏",
+   "note_zh": "帶偏的意思是判斷被影響了，後面用介系詞接原因。這裡的偏，不一定是壞事，只是說判斷被前面的事影響了。",
+   "examples": [
+    {
+     "en": "Students can be biased by prior experience when they try a new sport.",
+     "zh": "學生嘗試新運動的時候，可能被先前的經驗帶偏。"
+    },
+    {
+     "en": "Our first impression may be biased by prior experience.",
+     "zh": "我們的第一印象，可能被先前的經驗帶偏。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：他的判斷，被先前的經驗帶偏了。",
+    "answer_en": "His judgment was biased by prior experience."
+   }
+  },
+  {
+   "en": "be based on a small sample",
+   "zh": "建立在小樣本上",
+   "note_zh": "樣本指的是被拿來研究的那一小部分。這個說法常用來提醒，結論可能還不夠穩。也可以說樣本數很少。",
+   "examples": [
+    {
+     "en": "The finding is based on a small sample, so we should be careful.",
+     "zh": "這個發現是建立在小樣本上，所以要小心。"
+    },
+    {
+     "en": "Her conclusion was based on a small sample of five classes.",
+     "zh": "她的結論，是建立在五個班級的小樣本上。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這份調查是建立在小樣本上。",
+    "answer_en": "This survey is based on a small sample."
+   }
+  }
+ ],
+ "review": [
+  {
+   "zh": "揭露使用了人工智慧",
+   "en": "disclose AI use"
+  },
+  {
+   "zh": "侵蝕信任",
+   "en": "erode trust"
+  },
+  {
+   "zh": "助長通膨",
+   "en": "fuel inflation"
+  },
+  {
+   "zh": "加深對通膨的擔憂",
+   "en": "stoke inflation fears"
+  },
+  {
+   "zh": "給具體的回饋",
+   "en": "give specific feedback"
+  }
+ ],
+ "pattern": {
+  "frame_en": "By the time A, B had already C.",
+  "explain_zh": "這個句型用來說，等到某件事發生的時候，另一件事早就完成了。前半句用過去式說時間點，後半句用過去完成式。很適合描述時間差。",
+  "examples": [
+   {
+    "en": "By the time the results appeared, the team had already changed the plan.",
+    "zh": "等到結果出現的時候，團隊早就改了計畫。"
+   },
+   {
+    "en": "By the time we reached the field, the class had already started.",
+    "zh": "等我們到操場的時候，課早就開始了。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "等學生發現問題的時候，比賽早就結束了。",
+    "answer_en": "By the time the students noticed the problem, the game had already ended."
+   },
+   {
+    "cue_zh": "等我回到家的時候，工作坊早就額滿了。",
+    "answer_en": "By the time I got home, the workshop had already filled up."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "你想跟外籍老師說：學生對下一個活動的感覺，會被先前的經驗帶偏。",
+   "model_en": "How students feel about the next activity can be biased by prior experience.",
+   "model_zh": "學生對下一個活動的感覺，可能被先前的經驗帶偏。"
+  },
+  {
+   "situation_zh": "工作坊開始前，你想跟外國朋友說：我會視情況需要，調整課程。",
+   "model_en": "I will adjust the course as conditions warrant.",
+   "model_zh": "我會視情況需要，調整課程。"
+  }
+ ],
+ "closing_zh": "今天的小任務：在課堂換活動的時候，留意一下，上一個活動的餘溫，有沒有影響下一個活動？今天的五個詞塊，明天和三天後會再回來複習。明天是週二，加油。"
+}
