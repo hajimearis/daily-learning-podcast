@@ -19,40 +19,7 @@ skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
 building 2026-12-21-knowledge
-retry 1/6: zh-TW-YunJheNeural '這是 PsyPost 十二月二日報導的研': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '結果在額葉裡處理鬍鬚觸覺的區域，出現一種': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '研究只記錄了神經活動，沒有刺激或關閉它們': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '有做腦部記錄的只有五隻公鼠，額葉的資料只': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '像剛吃完一塊很甜的蛋糕，再喝一口普通的奶': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '像剛吃完一塊很甜的蛋糕，再喝一口普通的奶': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '像剛吃完一塊很甜的蛋糕，再喝一口普通的奶': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 4/6: zh-TW-YunJheNeural '像剛吃完一塊很甜的蛋糕，再喝一口普通的奶': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '不是奶茶變淡了，是你的舌頭拿剛才的甜當了': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '體育課常常一節裡換好幾個活動。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '體育課常常一節裡換好幾個活動。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '體育課常常一節裡換好幾個活動。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 4/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 5/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 6/6: zh-TW-YunJheNeural '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-FAILED 2026-12-21-knowledge '前一個活動，變成下一個活動的尺。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-building 2026-12-21-english
-retry 1/6: zh-TW-YunJheNeural '你抓到了嗎？答案是：前面發生的事，會在後': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '你抓到了嗎？答案是：前面發生的事，會在後': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '現在換你：請說：我們會視情況需要，調整課': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '有些委員想先檢視過去升息的落後效應。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '老師在再次更換之前，應該先檢視新方法的落': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '老師在再次更換之前，應該先檢視新方法的落': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '現在換你：請說：我們想先檢視這個課程的落': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '現在換你：請說：我們想先檢視這個課程的落': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '這些新的石器，可能把波蘭最早有人類的年代': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '這些新的石器，可能把波蘭最早有人類的年代': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '這個發現是建立在小樣本上，所以要小心。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '這個發現是建立在小樣本上，所以要小心。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '現在換你：請說：這份調查是建立在小樣本上': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-episodes: 9 dropped: 0
+episodes: 10 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -73,4 +40,4 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 1  failed: ['2026-12-21-knowledge']  still pending: 1  
+episodes built: 1  failed: []  still pending: 0  
