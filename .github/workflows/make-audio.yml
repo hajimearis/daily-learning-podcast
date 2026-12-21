@@ -7,7 +7,7 @@ on:
   schedule:
     # Safety net: between 06:35 and 11:35 Taipei, every 30 minutes, finish any episode whose audio is
     # still missing (the voice service is sometimes flaky). Runs with nothing pending end in seconds.
-    - cron: "5,35 22,23,0,1,2,3 * * *"
+    - cron: "5,20,35,50 22,23,0,1,2,3,4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -55,7 +55,14 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p "$RUNNER_TEMP/ttscache"
-          TTS_CACHE_DIR="$RUNNER_TEMP/ttscache" python -u tools/make_audio.py 2>&1 | tee build.log
+          # the voice service sometimes refuses a runner for a while: keep trying inside this job
+          # (the segment cache keeps finished sentences), instead of waiting for the next schedule
+          : > build.log
+          for i in 1 2 3 4; do
+            TTS_CACHE_DIR="$RUNNER_TEMP/ttscache" MAX_MINUTES=8 python -u tools/make_audio.py 2>&1 | tee -a build.log || true
+            if python3 tools/make_audio.py --pending | grep -q "^pending 0$"; then break; fi
+            sleep 150
+          done
 
       - name: Save segment cache
         if: always() && steps.chk.outputs.pending != '0'
