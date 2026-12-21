@@ -18,7 +18,41 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-building 2026-12-21-english
+building 2026-12-22-knowledge
+retry 1/6: zh-TW-YunJheNeural '提醒高齡女性多運動，活動量多了一點，心臟': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '史丹佛的 WHISH 試驗發現，用郵寄和': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '史丹佛的 WHISH 試驗發現，用郵寄和': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '這是史丹佛醫學院的新聞稿，研究發表在十二': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '這是史丹佛醫學院的新聞稿，研究發表在十二': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '一半的人收到郵寄的通訊、居家運動指南、彈': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '結果：實驗組自己回報，走路比對照組多百分': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '白話說：提醒有用，大家多動了一點；但動的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '活動量的增加很小，而且主要是自己回報的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '活動量的增加很小，而且主要是自己回報的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/6: zh-TW-YunJheNeural '活動量的增加很小，而且主要是自己回報的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '對身體開始衰退的高齡者來說，改變習慣本來': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '對身體開始衰退的高齡者來說，改變習慣本來': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '新聞稿的標題寫將近五萬名，內文只寫數萬名': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '新聞稿的標題寫將近五萬名，內文只寫數萬名': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/6: zh-TW-YunJheNeural '新聞稿的標題寫將近五萬名，內文只寫數萬名': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '你可能真的多走了幾步，但幾步的差，不夠讓': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '你可能真的多走了幾步，但幾步的差，不夠讓': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/6: zh-TW-YunJheNeural '你可能真的多走了幾步，但幾步的差，不夠讓': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 4/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 5/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 6/6: zh-TW-YunJheNeural '跨領域連結。提醒不等於改變，改變不等於結': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+FAILED 2026-12-22-knowledge '跨領域連結。提醒不等於改變，改變不等於結果': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+building 2026-12-22-english
+retry 1/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 4/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 5/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 6/6: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+FAILED 2026-12-22-english '早安，陳老師。這裡是通勤英文課，今天是十二月二十二日。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
 episodes: 10 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
@@ -40,4 +74,4 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 1  failed: []  still pending: 0  
+episodes built: 0  failed: ['2026-12-22-knowledge', '2026-12-22-english']  still pending: 2  the voice service keeps refusing; the next scheduled run will try again
