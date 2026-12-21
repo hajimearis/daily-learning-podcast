@@ -39,7 +39,7 @@ NUM = "一二三四五六七八九十"
 VOICE = {"voices": {"zh": "zh-TW-YunJheNeural", "en": "en-US-ChristopherNeural", "en2": "en-US-JennyNeural"},
          "pitch": {"zh": "-13Hz", "en": "-5Hz", "en2": "+0Hz"},
          "rate": {"zh": "+5%", "en": "+3%", "en-slow": "-22%", "en2": "+3%", "en2-slow": "-22%"},
-         "fx": "warm", "rev": 2}
+         "fx": "warm", "rev": 3}
 
 
 def zh_num(n):
@@ -96,6 +96,13 @@ def build_queue(L):
     Z = lambda t: q.append(["zh", t])
     P = lambda ms: q.append(["pause", ms])
     E = lambda t, kind="en": q.append([kind, t])
+    def tri(text, kind="en"):
+        """Say a sentence normal -> slow -> normal, then pause so the learner can repeat it."""
+        slow = kind + "-slow" if not kind.endswith("-slow") else kind
+        base = kind[:-5] if kind.endswith("-slow") else kind
+        q.append([base, text]); q.append(["pause", 500])
+        q.append([base + "-slow", text]); q.append(["pause", 500])
+        q.append([base, text]); q.append(["pause", shadow(text)])
     voice_of = lambda spk, slow=False: ("en2" if spk == "B" else "en") + ("-slow" if slow else "")
 
     # 0. opening: goal and map of the lesson
@@ -120,7 +127,7 @@ def build_queue(L):
     Z("帶著這個問題聽：" + L["gist_question_zh"])
     P(800)
     for line in L["passage"]:
-        E(line["en"], voice_of(line["spk"], slow=True))
+        E(line["en"], voice_of(line["spk"]))
         P(450)
     P(1200)
     Z("你抓到了嗎？答案是：" + L["gist_answer_zh"] + "沒聽懂的地方不要緊，等一下一句一句拆開。")
@@ -133,26 +140,22 @@ def build_queue(L):
         E(c["en"])
         P(900)
         Z(f"意思是，{c['zh']}。{c['note_zh']}")
-        for ex in c["examples"]:
+        for ex in c["examples"][:1]:  # audio keeps one example (the page shows both) to leave room for normal-slow-normal repeats
             E(ex["en"])
             P(600)
             Z(ex["zh"])
             P(400)
-        Z("跟我念。")
-        E(c["en"], "en-slow")
-        P(shadow(c["en"]))
-        E(c["en"])
-        P(shadow(c["en"]))
+        Z("跟我念，正常、慢速、再正常。")
+        tri(c["en"])
         Z("現在換你：" + c["drill"]["cue_zh"])
         P(5000)
         E(c["drill"]["answer_en"], "en-slow")
         P(1300)
 
     # 4. back to the dialogue: line-by-line shadowing with meaning
-    Z("第四段，回到對話。我念一句，你跟著念一句，然後我說中文意思。")
+    Z("第四段，回到對話。每一句我念三次：正常速度、慢速、再一次正常速度。念完停一下，你跟著念，然後我說中文意思。")
     for line in L["passage"]:
-        E(line["en"], voice_of(line["spk"]))
-        P(shadow(line["en"]))
+        tri(line["en"], voice_of(line["spk"]))
         Z(line["zh"])
         P(500)
 
@@ -176,9 +179,8 @@ def build_queue(L):
         P(600)
         Z(ex["zh"])
         P(400)
-    Z("跟我念。")
-    E(pat["frame_en"], "en-slow")
-    P(shadow(pat["frame_en"]))
+    Z("跟我念，正常、慢速、再正常。")
+    tri(pat["frame_en"])
     Z("接下來換你替換，我說中文，停五秒，你說英文。")
     for d in pat["drills"]:
         Z(d["cue_zh"])
@@ -195,9 +197,8 @@ def build_queue(L):
         E(s["model_en"])
         P(700)
         Z(s["model_zh"])
-        Z("再念一次。")
-        E(s["model_en"], "en-slow")
-        P(shadow(s["model_en"]))
+        Z("跟我念，正常、慢速、再正常。")
+        tri(s["model_en"])
 
     # 8. payoff: the same dialogue at natural speed
     Z("第八段，最後再聽一次整段對話，這次是正常速度。注意，你是不是比一開始聽得懂更多。")
@@ -208,10 +209,7 @@ def build_queue(L):
     P(1500)
 
     # 9. close: quick recap, today's micro-task
-    Z("收個尾。今天的詞塊，再快速過一遍。")
-    for c in L["chunks"]:
-        E(c["en"])
-        P(1300)
+    Z("收個尾。")
     Z(L["closing_zh"])
     Z("謝謝你的收聽。祝你今天教學順利，路上平安。")
     return q
