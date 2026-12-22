@@ -1,6 +1,6 @@
 {
  "title": "2026-12-22 英文課：有動靜，不等於有結果",
- "description": "通勤英文課。用英文說出：指數漲了不少，但還是低於高點。 今日詞塊：nudge people to move more、fail to reach statistical significance、say one thing and do another、rebound from a sell-off、remain below the peak。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。英文為美式發音，聽到停頓請出聲練習。",
+ "description": "通勤英文課。用英文說出：指數漲了不少，但還是低於高點。 今日詞塊：say one thing and do another、rebound from a sell-off、remain below the peak。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。英文為美式發音，聽到停頓請出聲練習。",
  "pub": "2026-12-22T07:00:00+08:00",
  "queue": [
   [
@@ -13,11 +13,11 @@
   ],
   [
    "zh",
-   "這堂課結束的時候，你會說：用英文說出：指數漲了不少，但還是低於高點。"
+   "今天的目標：用英文說出：指數漲了不少，但還是低於高點。"
   ],
   [
    "zh",
-   "流程每天一樣：先暖身複習，聽一遍對話，拆解詞塊，跟著念，最後換你開口。聽到停頓，就出聲說，不用看任何東西。"
+   "今天只學三個詞塊和一個句型，但每一個都會聽很多次。開車不用看、不用記，專心聽，聽到停頓就出聲說。"
   ],
   [
    "pause",
@@ -25,7 +25,7 @@
   ],
   [
    "zh",
-   "第一段，暖身複習。我說中文，停四秒，你先試著說英文，然後聽答案。"
+   "第一段，暖身。我說中文，停六秒，你先試著說英文，再聽答案。想不起來也沒關係，聽答案就是學習。"
   ],
   [
    "zh",
@@ -33,7 +33,15 @@
   ],
   [
    "pause",
-   4000
+   6000
+  ],
+  [
+   "en",
+   "price in a rate hike"
+  ],
+  [
+   "pause",
+   3500
   ],
   [
    "en-slow",
@@ -41,7 +49,7 @@
   ],
   [
    "pause",
-   1200
+   2500
   ],
   [
    "zh",
@@ -49,7 +57,15 @@
   ],
   [
    "pause",
-   4000
+   6000
+  ],
+  [
+   "en",
+   "overshoot the target"
+  ],
+  [
+   "pause",
+   3500
   ],
   [
    "en-slow",
@@ -57,7 +73,7 @@
   ],
   [
    "pause",
-   1200
+   2500
   ],
   [
    "zh",
@@ -65,7 +81,15 @@
   ],
   [
    "pause",
-   4000
+   6000
+  ],
+  [
+   "en",
+   "close the gap"
+  ],
+  [
+   "pause",
+   3500
   ],
   [
    "en-slow",
@@ -73,39 +97,7 @@
   ],
   [
    "pause",
-   1200
-  ],
-  [
-   "zh",
-   "維持偏向緊縮"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "keep a tightening bias"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "zh",
-   "走心理捷徑"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "take a mental shortcut"
-  ],
-  [
-   "pause",
-   1200
+   2500
   ],
   [
    "pause",
@@ -113,7 +105,7 @@
   ],
   [
    "zh",
-   "第二段，先聽一遍對話，不用全懂。"
+   "第二段，先聽一遍短對話，只要抓大意，不用全懂。"
   ],
   [
    "zh",
@@ -125,75 +117,51 @@
   ],
   [
    "en",
-   "Did you read about the study on older women? The program was meant to nudge people to move more."
+   "Did you read about the study on older women? It tried to get people to move more."
   ],
   [
    "pause",
-   450
+   500
   ],
   [
    "en2",
-   "And did it work?"
+   "Did it work?"
   ],
   [
    "pause",
-   450
+   500
   ],
   [
    "en",
-   "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance."
+   "Partly. They walked more, but the heart results did not change much."
   ],
   [
    "pause",
-   450
+   500
   ],
   [
    "en2",
-   "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another."
+   "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one."
   ],
   [
    "pause",
-   450
+   500
   ],
   [
    "en",
-   "How so?"
+   "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak."
   ],
   [
    "pause",
-   450
+   500
   ],
   [
    "en2",
-   "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality."
+   "So it will remain below the peak for now."
   ],
   [
    "pause",
-   450
-  ],
-  [
-   "en",
-   "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en2",
-   "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en",
-   "So it will remain below the peak for now, and the story isn't over."
-  ],
-  [
-   "pause",
-   450
+   500
   ],
   [
    "pause",
@@ -201,7 +169,7 @@
   ],
   [
    "zh",
-   "你抓到了嗎？答案是：做了和有結果之間、說和做之間、漲了和回到原位之間，都有一道差距。沒聽懂的地方不要緊，等一下一句一句拆開。"
+   "答案是：做了和有結果之間、說和做之間、漲了和回到原位之間，都有一道差距。沒聽懂的地方不要緊，等一下會一句一句慢慢拆開。"
   ],
   [
    "pause",
@@ -209,163 +177,63 @@
   ],
   [
    "zh",
-   "第三段，拆解五個詞塊。每個我會說意思、用法、兩個例句，然後請你跟著念。"
+   "第三段，認識三個詞塊。每個我先說中文意思，再讓你聽三遍，慢速那一遍會特別慢。"
   ],
   [
    "zh",
-   "第一個詞塊。"
-  ],
-  [
-   "en",
-   "nudge people to move more"
-  ],
-  [
-   "pause",
-   900
-  ],
-  [
-   "zh",
-   "意思是，推動大家多動一點。推一把的意思：不是強迫，是用小提醒讓人往某個方向走。後面接動作，也可以換成學生或顧客。"
-  ],
-  [
-   "en",
-   "A simple reminder can nudge people to move more."
-  ],
-  [
-   "pause",
-   600
-  ],
-  [
-   "zh",
-   "一個簡單的提醒，就能推動大家多動一點。"
-  ],
-  [
-   "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "nudge people to move more"
+   "第一個詞塊。意思是，說一套，做一套。"
   ],
   [
    "pause",
    500
   ],
   [
-   "en-slow",
-   "nudge people to move more"
+   "zh",
+   "日常說法，用來描述言行不一致。可以說人，也可以說調查顯示人們說的和做的不同。語氣不一定是責備。"
   ],
   [
    "pause",
    500
   ],
   [
-   "en",
-   "nudge people to move more"
-  ],
-  [
-   "pause",
-   3550
-  ],
-  [
    "zh",
-   "現在換你：請說：小小的提醒，可以推動學生多動一點。"
-  ],
-  [
-   "pause",
-   5000
-  ],
-  [
-   "en-slow",
-   "A small reminder can nudge students to move more."
-  ],
-  [
-   "pause",
-   1300
-  ],
-  [
-   "zh",
-   "第二個詞塊。"
+   "這個詞塊比較長，我們從尾巴開始，一段一段加長。"
   ],
   [
    "en",
-   "fail to reach statistical significance"
+   "do another"
   ],
   [
    "pause",
-   900
-  ],
-  [
-   "zh",
-   "意思是，沒有達到統計上的顯著。統計上顯著，是說差異大到不太可能只是巧合。沒達到，不代表一定沒有效果，只是這份資料看不出來。常見在研究報告。"
+   2600
   ],
   [
    "en",
-   "The difference failed to reach statistical significance."
+   "and do another"
   ],
   [
    "pause",
-   600
-  ],
-  [
-   "zh",
-   "這個差異沒有達到統計上的顯著。"
-  ],
-  [
-   "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
+   2600
   ],
   [
    "en",
-   "fail to reach statistical significance"
+   "thing and do another"
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "fail to reach statistical significance"
-  ],
-  [
-   "pause",
-   500
+   2600
   ],
   [
    "en",
-   "fail to reach statistical significance"
+   "one thing and do another"
   ],
   [
    "pause",
-   3550
+   2600
   ],
   [
    "zh",
-   "現在換你：請說：這個結果沒有達到統計上的顯著。"
-  ],
-  [
-   "pause",
-   5000
-  ],
-  [
-   "en-slow",
-   "This result failed to reach statistical significance."
-  ],
-  [
-   "pause",
-   1300
-  ],
-  [
-   "zh",
-   "第三個詞塊。"
+   "現在聽整個詞塊，正常、很慢、再正常，每一次中間都有停頓，聽完就跟著念。"
   ],
   [
    "en",
@@ -373,11 +241,27 @@
   ],
   [
    "pause",
-   900
+   3500
+  ],
+  [
+   "en-slow",
+   "say one thing and do another"
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "say one thing and do another"
+  ],
+  [
+   "pause",
+   5120
   ],
   [
    "zh",
-   "意思是，說一套，做一套。日常說法，用來描述言行不一致。可以說人，也可以說調查顯示人們說的和做的不同。語氣不一定是責備。"
+   "來看它怎麼用。"
   ],
   [
    "en",
@@ -385,7 +269,7 @@
   ],
   [
    "pause",
-   600
+   1500
   ],
   [
    "zh",
@@ -393,55 +277,71 @@
   ],
   [
    "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "say one thing and do another"
-  ],
-  [
-   "pause",
-   500
+   600
   ],
   [
    "en-slow",
-   "say one thing and do another"
+   "Many shoppers say one thing and do another when prices rise."
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en",
-   "say one thing and do another"
-  ],
-  [
-   "pause",
-   3980
+   7720
   ],
   [
    "zh",
-   "現在換你：請說：很多人說一套，做一套。"
+   "換你說。請說：很多人說一套，做一套。"
   ],
   [
    "pause",
-   5000
+   7000
   ],
   [
-   "en-slow",
+   "en",
    "Many people say one thing and do another."
   ],
   [
    "pause",
-   1300
+   3500
   ],
   [
    "zh",
-   "第四個詞塊。"
+   "第二個詞塊。意思是，從一波賣壓中反彈。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "zh",
+   "賣壓指大家集中賣出，價格往下掉。反彈是跌完後回升，介系詞用 from。也可以用在財經以外，例如從低潮中反彈。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "zh",
+   "這個詞塊比較長，我們從尾巴開始，一段一段加長。"
+  ],
+  [
+   "en",
+   "a sell-off"
+  ],
+  [
+   "pause",
+   2600
+  ],
+  [
+   "en",
+   "from a sell-off"
+  ],
+  [
+   "pause",
+   2600
+  ],
+  [
+   "zh",
+   "現在聽整個詞塊，正常、很慢、再正常，每一次中間都有停頓，聽完就跟著念。"
   ],
   [
    "en",
@@ -449,11 +349,27 @@
   ],
   [
    "pause",
-   900
+   3500
+  ],
+  [
+   "en-slow",
+   "rebound from a sell-off"
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "rebound from a sell-off"
+  ],
+  [
+   "pause",
+   4080
   ],
   [
    "zh",
-   "意思是，從一波賣壓中反彈。賣壓指大家集中賣出，價格往下掉。反彈是跌完後回升，介系詞用 from。也可以用在財經以外，例如從低潮中反彈。"
+   "來看它怎麼用。"
   ],
   [
    "en",
@@ -461,7 +377,7 @@
   ],
   [
    "pause",
-   600
+   1500
   ],
   [
    "zh",
@@ -469,55 +385,71 @@
   ],
   [
    "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "rebound from a sell-off"
-  ],
-  [
-   "pause",
-   500
+   600
   ],
   [
    "en-slow",
-   "rebound from a sell-off"
+   "Tech stocks rebounded from a sell-off on Friday."
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en",
-   "rebound from a sell-off"
-  ],
-  [
-   "pause",
-   3120
+   6160
   ],
   [
    "zh",
-   "現在換你：請說：市場從一波賣壓中反彈了。"
+   "換你說。請說：市場從一波賣壓中反彈了。"
   ],
   [
    "pause",
-   5000
+   7000
   ],
   [
-   "en-slow",
+   "en",
    "The market rebounded from a sell-off."
   ],
   [
    "pause",
-   1300
+   3500
   ],
   [
    "zh",
-   "第五個詞塊。"
+   "第三個詞塊。意思是，仍低於高點。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "zh",
+   "維持、仍然的意思，後面接狀態。below 是低於，換成 above 就是仍高於。比 still be 稍微正式，常見在新聞和報告。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "zh",
+   "這個詞塊比較長，我們從尾巴開始，一段一段加長。"
+  ],
+  [
+   "en",
+   "the peak"
+  ],
+  [
+   "pause",
+   2600
+  ],
+  [
+   "en",
+   "below the peak"
+  ],
+  [
+   "pause",
+   2600
+  ],
+  [
+   "zh",
+   "現在聽整個詞塊，正常、很慢、再正常，每一次中間都有停頓，聽完就跟著念。"
   ],
   [
    "en",
@@ -525,11 +457,27 @@
   ],
   [
    "pause",
-   900
+   3500
+  ],
+  [
+   "en-slow",
+   "remain below the peak"
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "remain below the peak"
+  ],
+  [
+   "pause",
+   4080
   ],
   [
    "zh",
-   "意思是，仍低於高點。維持、仍然的意思，後面接狀態。below 是低於，換成 above 就是仍高於。比 still be 稍微正式，常見在新聞和報告。"
+   "來看它怎麼用。"
   ],
   [
    "en",
@@ -537,7 +485,7 @@
   ],
   [
    "pause",
-   600
+   1500
   ],
   [
    "zh",
@@ -545,111 +493,123 @@
   ],
   [
    "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "remain below the peak"
-  ],
-  [
-   "pause",
-   500
+   600
   ],
   [
    "en-slow",
-   "remain below the peak"
+   "Prices remain below the peak they reached in October."
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en",
-   "remain below the peak"
-  ],
-  [
-   "pause",
-   3120
+   6680
   ],
   [
    "zh",
-   "現在換你：請說：報名人數仍低於高點。"
+   "換你說。請說：報名人數仍低於高點。"
   ],
   [
    "pause",
-   5000
+   7000
   ],
   [
-   "en-slow",
+   "en",
    "Registration remains below the peak."
   ],
   [
    "pause",
-   1300
+   3500
   ],
   [
    "zh",
-   "第四段，回到對話。每一句我念三次：正常速度、慢速、再一次正常速度。念完停一下，你跟著念，然後我說中文意思。"
+   "第四段，第一次回想。我說中文，停六秒，你先說英文。"
+  ],
+  [
+   "zh",
+   "仍低於高點"
+  ],
+  [
+   "pause",
+   6000
   ],
   [
    "en",
-   "Did you read about the study on older women? The program was meant to nudge people to move more."
+   "remain below the peak"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "從一波賣壓中反彈"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "rebound from a sell-off"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "說一套，做一套"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "say one thing and do another"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "zh",
+   "第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。"
+  ],
+  [
+   "zh",
+   "你有看到那個高齡女性的研究嗎？它想讓大家多動一點。"
   ],
   [
    "pause",
    500
+  ],
+  [
+   "en",
+   "Did you read about the study on older women? It tried to get people to move more."
+  ],
+  [
+   "pause",
+   3500
   ],
   [
    "en-slow",
-   "Did you read about the study on older women? The program was meant to nudge people to move more."
+   "Did you read about the study on older women? It tried to get people to move more."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en",
-   "Did you read about the study on older women? The program was meant to nudge people to move more."
+   "Did you read about the study on older women? It tried to get people to move more."
   ],
   [
    "pause",
-   9570
-  ],
-  [
-   "zh",
-   "你有看到那個高齡女性的研究嗎？那個計畫的目的，是推動大家多動一點。"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2",
-   "And did it work?"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2-slow",
-   "And did it work?"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2",
-   "And did it work?"
-  ],
-  [
-   "pause",
-   3120
+   10840
   ],
   [
    "zh",
@@ -660,32 +620,48 @@
    500
   ],
   [
-   "en",
-   "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance."
+   "en2",
+   "Did it work?"
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance."
-  ],
-  [
-   "pause",
-   8710
+   3560
   ],
   [
    "zh",
-   "一部分有效。她們多走了一點，但心臟問題的減少，沒有達到統計上的顯著。"
+   "一部分有效。她們多走了一點，但心臟的結果沒有太大改變。"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "Partly. They walked more, but the heart results did not change much."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en-slow",
+   "Partly. They walked more, but the heart results did not change much."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "Partly. They walked more, but the heart results did not change much."
+  ],
+  [
+   "pause",
+   8240
+  ],
+  [
+   "zh",
+   "人常常說一套，做一套。有一份調查說，百分之七十二的人會想念愛用的品牌，但有百分之八十的人願意換便宜的。"
   ],
   [
    "pause",
@@ -693,31 +669,31 @@
   ],
   [
    "en2",
-   "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another."
+   "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en2-slow",
-   "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another."
+   "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en2",
-   "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another."
+   "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one."
   ],
   [
    "pause",
-   10430
+   15520
   ],
   [
    "zh",
-   "所以習慣改了一點，結果卻沒有。有一份品牌調查也類似。人常常說一套，做一套。"
+   "股市從一波賣壓中反彈了。指數三天漲了百分之六，但還是比高點低了百分之六。"
   ],
   [
    "pause",
@@ -725,31 +701,31 @@
   ],
   [
    "en",
-   "How so?"
+   "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en-slow",
-   "How so?"
+   "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en",
-   "How so?"
+   "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak."
   ],
   [
    "pause",
-   2260
+   13960
   ],
   [
    "zh",
-   "怎麼說？"
+   "所以目前還是低於高點。"
   ],
   [
    "pause",
@@ -757,231 +733,31 @@
   ],
   [
    "en2",
-   "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality."
+   "So it will remain below the peak for now."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en2-slow",
-   "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality."
+   "So it will remain below the peak for now."
   ],
   [
    "pause",
-   500
+   3500
   ],
   [
    "en2",
-   "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality."
+   "So it will remain below the peak for now."
   ],
   [
    "pause",
-   10000
-  ],
-  [
-   "zh",
-   "百分之七十二的人會想念愛用的品牌，但有百分之八十的人，願意換成品質一樣的便宜品牌。"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week."
-  ],
-  [
-   "pause",
-   8710
-  ],
-  [
-   "zh",
-   "這就是嘴巴和荷包之間的差距。說到數字，上週股市從一波賣壓中反彈了。"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2",
-   "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2-slow",
-   "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en2",
-   "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak."
-  ],
-  [
-   "pause",
-   11720
-  ],
-  [
-   "zh",
-   "沒錯。標普五百三天漲了將近百分之六，但還是比十月的高點低了超過百分之六。"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "So it will remain below the peak for now, and the story isn't over."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "So it will remain below the peak for now, and the story isn't over."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "So it will remain below the peak for now, and the story isn't over."
-  ],
-  [
-   "pause",
-   7420
-  ],
-  [
-   "zh",
-   "所以目前還是低於高點，故事還沒結束。"
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "zh",
-   "第五段，重點回想。我說中文，停四秒，你先說英文。"
-  ],
-  [
-   "zh",
-   "推動大家多動一點"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "nudge people to move more"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "zh",
-   "沒有達到統計上的顯著"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "fail to reach statistical significance"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "zh",
-   "說一套，做一套"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "say one thing and do another"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "zh",
-   "從一波賣壓中反彈"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "rebound from a sell-off"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "zh",
-   "仍低於高點"
-  ],
-  [
-   "pause",
-   4000
-  ],
-  [
-   "en-slow",
-   "remain below the peak"
-  ],
-  [
-   "pause",
-   1200
-  ],
-  [
-   "pause",
-   600
+   6680
   ],
   [
    "zh",
    "第六段，今天的句型。"
-  ],
-  [
-   "en",
-   "A has gained X, but it is still Y below Z."
-  ],
-  [
-   "pause",
-   800
   ],
   [
    "zh",
@@ -989,11 +765,35 @@
   ],
   [
    "en",
+   "A has gained X, but it is still Y below Z."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en-slow",
+   "A has gained X, but it is still Y below Z."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "A has gained X, but it is still Y below Z."
+  ],
+  [
+   "pause",
+   7720
+  ],
+  [
+   "en",
    "Sales have grown by eight percent, but they are still three points below the peak."
   ],
   [
    "pause",
-   600
+   1500
   ],
   [
    "zh",
@@ -1001,55 +801,19 @@
   ],
   [
    "pause",
-   400
-  ],
-  [
-   "en",
-   "Registration has risen by twenty people, but it is still thirty people below our goal."
-  ],
-  [
-   "pause",
-   600
-  ],
-  [
-   "zh",
-   "報名人數增加了二十人，但還是比目標少三十人。"
-  ],
-  [
-   "pause",
-   400
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "A has gained X, but it is still Y below Z."
-  ],
-  [
-   "pause",
    500
   ],
   [
    "en-slow",
-   "A has gained X, but it is still Y below Z."
+   "Sales have grown by eight percent, but they are still three points below the peak."
   ],
   [
    "pause",
-   500
-  ],
-  [
-   "en",
-   "A has gained X, but it is still Y below Z."
-  ],
-  [
-   "pause",
-   6130
+   9800
   ],
   [
    "zh",
-   "接下來換你替換，我說中文，停五秒，你說英文。"
+   "接下來換你替換，我說中文，停八秒，你說英文。"
   ],
   [
    "zh",
@@ -1057,15 +821,15 @@
   ],
   [
    "pause",
-   5500
+   8000
   ],
   [
-   "en-slow",
+   "en",
    "Our students have improved by ten percent, but they are still five points below the target."
   ],
   [
    "pause",
-   1500
+   3500
   ],
   [
    "zh",
@@ -1073,19 +837,75 @@
   ],
   [
    "pause",
-   5500
+   8000
   ],
   [
-   "en-slow",
+   "en",
    "Workshop sign-ups have risen by twenty, but they are still ten below the goal."
   ],
   [
    "pause",
-   1500
+   3500
   ],
   [
    "zh",
-   "第七段，換你開口。我給你一個情境，停八秒，你用英文說。"
+   "第七段，第二次回想，順序換一下。"
+  ],
+  [
+   "zh",
+   "仍低於高點"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "remain below the peak"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "說一套，做一套"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "say one thing and do another"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "從一波賣壓中反彈"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "rebound from a sell-off"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "pause",
+   600
+  ],
+  [
+   "zh",
+   "第八段，換你開口。我給你一個情境，停十秒，你用英文說一說，說得不完整也沒關係。"
   ],
   [
    "zh",
@@ -1093,7 +913,7 @@
   ],
   [
    "pause",
-   8000
+   10000
   ],
   [
    "zh",
@@ -1101,175 +921,7 @@
   ],
   [
    "en",
-   "A small reminder can nudge students to move more, but the results may take time."
-  ],
-  [
-   "pause",
-   700
-  ],
-  [
-   "zh",
-   "一個小小的提醒，可以推動學生多動一點，但成果可能要等一陣子。"
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "A small reminder can nudge students to move more, but the results may take time."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "A small reminder can nudge students to move more, but the results may take time."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "A small reminder can nudge students to move more, but the results may take time."
-  ],
-  [
-   "pause",
-   7850
-  ],
-  [
-   "zh",
-   "工作坊結束後，你想跟外國朋友說：學員說很有收穫，但報名人數還是比目標少十人。"
-  ],
-  [
-   "pause",
-   8000
-  ],
-  [
-   "zh",
-   "我的示範。"
-  ],
-  [
-   "en",
-   "Participants say they learned a lot, but sign-ups are still ten below our goal."
-  ],
-  [
-   "pause",
-   700
-  ],
-  [
-   "zh",
-   "學員說學到很多，但報名人數還是比目標少十人。"
-  ],
-  [
-   "zh",
-   "跟我念，正常、慢速、再正常。"
-  ],
-  [
-   "en",
-   "Participants say they learned a lot, but sign-ups are still ten below our goal."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en-slow",
-   "Participants say they learned a lot, but sign-ups are still ten below our goal."
-  ],
-  [
-   "pause",
-   500
-  ],
-  [
-   "en",
-   "Participants say they learned a lot, but sign-ups are still ten below our goal."
-  ],
-  [
-   "pause",
-   7420
-  ],
-  [
-   "zh",
-   "第八段，最後再聽一次整段對話，這次是正常速度。注意，你是不是比一開始聽得懂更多。"
-  ],
-  [
-   "pause",
-   800
-  ],
-  [
-   "en",
-   "Did you read about the study on older women? The program was meant to nudge people to move more."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en2",
-   "And did it work?"
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en",
-   "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en2",
-   "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en",
-   "How so?"
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en2",
-   "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en",
-   "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en2",
-   "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak."
-  ],
-  [
-   "pause",
-   450
-  ],
-  [
-   "en",
-   "So it will remain below the peak for now, and the story isn't over."
-  ],
-  [
-   "pause",
-   450
+   "A small reminder can get students to move more, but the results may take time."
   ],
   [
    "pause",
@@ -1277,11 +929,191 @@
   ],
   [
    "zh",
-   "收個尾。"
+   "一個小小的提醒，可以推動學生多動一點，但成果可能要等一陣子。"
+  ],
+  [
+   "en-slow",
+   "A small reminder can get students to move more, but the results may take time."
+  ],
+  [
+   "pause",
+   9800
   ],
   [
    "zh",
-   "今天的小任務：在課堂或工作坊裡，找一個「有動靜，但還沒有結果」的例子，用今天的句型，對自己說一遍。今天的五個詞塊，明天和三天後會再回來複習。明天是週三，加油。"
+   "工作坊結束後，你想跟外國朋友說：學員說很有收穫，但報名人數還是比目標少十人。"
+  ],
+  [
+   "pause",
+   10000
+  ],
+  [
+   "zh",
+   "我的示範。"
+  ],
+  [
+   "en",
+   "Participants say they learned a lot, but sign-ups are still ten below our goal."
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "學員說學到很多，但報名人數還是比目標少十人。"
+  ],
+  [
+   "en-slow",
+   "Participants say they learned a lot, but sign-ups are still ten below our goal."
+  ],
+  [
+   "pause",
+   9280
+  ],
+  [
+   "zh",
+   "第九段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。"
+  ],
+  [
+   "pause",
+   800
+  ],
+  [
+   "en",
+   "Did you read about the study on older women? It tried to get people to move more."
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "Did it work?"
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "Partly. They walked more, but the heart results did not change much."
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one."
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en",
+   "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak."
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "en2",
+   "So it will remain below the peak for now."
+  ],
+  [
+   "pause",
+   500
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "最後一次回想，我說中文，停六秒，你說英文。"
+  ],
+  [
+   "zh",
+   "從一波賣壓中反彈"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "rebound from a sell-off"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "仍低於高點"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "remain below the peak"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "說一套，做一套"
+  ],
+  [
+   "pause",
+   6000
+  ],
+  [
+   "en",
+   "say one thing and do another"
+  ],
+  [
+   "pause",
+   3200
+  ],
+  [
+   "zh",
+   "今天帶走這一句。今天任何時候，走路、等紅燈，大聲說三次。"
+  ],
+  [
+   "en",
+   "Sales have grown by eight percent, but they are still three points below the peak."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en-slow",
+   "Sales have grown by eight percent, but they are still three points below the peak."
+  ],
+  [
+   "pause",
+   3500
+  ],
+  [
+   "en",
+   "Sales have grown by eight percent, but they are still three points below the peak."
+  ],
+  [
+   "pause",
+   9800
+  ],
+  [
+   "zh",
+   "今天的小任務：在課堂或工作坊裡，找一個「有動靜，但還沒有結果」的例子，用今天的句型，對自己說一遍。今天的三個詞塊，明天和三天後會再回來複習。明天是週三，加油。"
   ],
   [
    "zh",
@@ -1301,10 +1133,10 @@
  "rate": {
   "zh": "+5%",
   "en": "+3%",
-  "en-slow": "-22%",
+  "en-slow": "-40%",
   "en2": "+3%",
-  "en2-slow": "-22%"
+  "en2-slow": "-40%"
  },
  "fx": "warm",
- "rev": 3
+ "rev": 4
 }

@@ -7,89 +7,36 @@
  "passage": [
   {
    "spk": "A",
-   "en": "Did you read about the study on older women? The program was meant to nudge people to move more.",
-   "zh": "你有看到那個高齡女性的研究嗎？那個計畫的目的，是推動大家多動一點。"
+   "en": "Did you read about the study on older women? It tried to get people to move more.",
+   "zh": "你有看到那個高齡女性的研究嗎？它想讓大家多動一點。"
   },
   {
    "spk": "B",
-   "en": "And did it work?",
+   "en": "Did it work?",
    "zh": "有效嗎？"
   },
   {
    "spk": "A",
-   "en": "Partly. They walked a little more, but the drop in heart problems failed to reach statistical significance.",
-   "zh": "一部分有效。她們多走了一點，但心臟問題的減少，沒有達到統計上的顯著。"
+   "en": "Partly. They walked more, but the heart results did not change much.",
+   "zh": "一部分有效。她們多走了一點，但心臟的結果沒有太大改變。"
   },
   {
    "spk": "B",
-   "en": "So habits changed a little, and results did not. A brand survey is similar. People say one thing and do another.",
-   "zh": "所以習慣改了一點，結果卻沒有。有一份品牌調查也類似。人常常說一套，做一套。"
+   "en": "People say one thing and do another. A survey says seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one.",
+   "zh": "人常常說一套，做一套。有一份調查說，百分之七十二的人會想念愛用的品牌，但有百分之八十的人願意換便宜的。"
   },
   {
    "spk": "A",
-   "en": "How so?",
-   "zh": "怎麼說？"
+   "en": "Stocks rebounded from a sell-off. The index has gained six percent in three days, but it is still six percent below its peak.",
+   "zh": "股市從一波賣壓中反彈了。指數三天漲了百分之六，但還是比高點低了百分之六。"
   },
   {
    "spk": "B",
-   "en": "Seventy-two percent would miss their favorite brand, yet eighty percent would switch to a cheaper one of the same quality.",
-   "zh": "百分之七十二的人會想念愛用的品牌，但有百分之八十的人，願意換成品質一樣的便宜品牌。"
-  },
-  {
-   "spk": "A",
-   "en": "That's the gap between words and wallets. Speaking of numbers, stocks rebounded from a sell-off last week.",
-   "zh": "這就是嘴巴和荷包之間的差距。說到數字，上週股市從一波賣壓中反彈了。"
-  },
-  {
-   "spk": "B",
-   "en": "Right. The S&P 500 has gained almost six percent in three days, but it is still more than six percent below its October peak.",
-   "zh": "沒錯。標普五百三天漲了將近百分之六，但還是比十月的高點低了超過百分之六。"
-  },
-  {
-   "spk": "A",
-   "en": "So it will remain below the peak for now, and the story isn't over.",
-   "zh": "所以目前還是低於高點，故事還沒結束。"
+   "en": "So it will remain below the peak for now.",
+   "zh": "所以目前還是低於高點。"
   }
  ],
  "chunks": [
-  {
-   "en": "nudge people to move more",
-   "zh": "推動大家多動一點",
-   "note_zh": "推一把的意思：不是強迫，是用小提醒讓人往某個方向走。後面接動作，也可以換成學生或顧客。",
-   "examples": [
-    {
-     "en": "A simple reminder can nudge people to move more.",
-     "zh": "一個簡單的提醒，就能推動大家多動一點。"
-    },
-    {
-     "en": "Our class games are designed to nudge students to move more at recess.",
-     "zh": "我們設計的課堂遊戲，是為了讓學生在下課時多動一點。"
-    }
-   ],
-   "drill": {
-    "cue_zh": "請說：小小的提醒，可以推動學生多動一點。",
-    "answer_en": "A small reminder can nudge students to move more."
-   }
-  },
-  {
-   "en": "fail to reach statistical significance",
-   "zh": "沒有達到統計上的顯著",
-   "note_zh": "統計上顯著，是說差異大到不太可能只是巧合。沒達到，不代表一定沒有效果，只是這份資料看不出來。常見在研究報告。",
-   "examples": [
-    {
-     "en": "The difference failed to reach statistical significance.",
-     "zh": "這個差異沒有達到統計上的顯著。"
-    },
-    {
-     "en": "Several results fail to reach statistical significance in a small study.",
-     "zh": "在小型研究裡，有幾個結果會達不到統計上的顯著。"
-    }
-   ],
-   "drill": {
-    "cue_zh": "請說：這個結果沒有達到統計上的顯著。",
-    "answer_en": "This result failed to reach statistical significance."
-   }
-  },
   {
    "en": "say one thing and do another",
    "zh": "說一套，做一套",
@@ -160,14 +107,6 @@
   {
    "zh": "縮小差距",
    "en": "close the gap"
-  },
-  {
-   "zh": "維持偏向緊縮",
-   "en": "keep a tightening bias"
-  },
-  {
-   "zh": "走心理捷徑",
-   "en": "take a mental shortcut"
   }
  ],
  "pattern": {
@@ -197,7 +136,7 @@
  "speak": [
   {
    "situation_zh": "你想跟外籍老師說：一個小小的提醒，可以推動學生多動一點，但不一定馬上看到成績。",
-   "model_en": "A small reminder can nudge students to move more, but the results may take time.",
+   "model_en": "A small reminder can get students to move more, but the results may take time.",
    "model_zh": "一個小小的提醒，可以推動學生多動一點，但成果可能要等一陣子。"
   },
   {
@@ -206,5 +145,5 @@
    "model_zh": "學員說學到很多，但報名人數還是比目標少十人。"
   }
  ],
- "closing_zh": "今天的小任務：在課堂或工作坊裡，找一個「有動靜，但還沒有結果」的例子，用今天的句型，對自己說一遍。今天的五個詞塊，明天和三天後會再回來複習。明天是週三，加油。"
+ "closing_zh": "今天的小任務：在課堂或工作坊裡，找一個「有動靜，但還沒有結果」的例子，用今天的句型，對自己說一遍。今天的三個詞塊，明天和三天後會再回來複習。明天是週三，加油。"
 }

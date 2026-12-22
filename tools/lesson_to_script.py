@@ -38,8 +38,8 @@ import sys
 NUM = "一二三四五六七八九十"
 VOICE = {"voices": {"zh": "zh-TW-YunJheNeural", "en": "en-US-ChristopherNeural", "en2": "en-US-JennyNeural"},
          "pitch": {"zh": "-13Hz", "en": "-5Hz", "en2": "+0Hz"},
-         "rate": {"zh": "+5%", "en": "+3%", "en-slow": "-22%", "en2": "+3%", "en2-slow": "-22%"},
-         "fx": "warm", "rev": 3}
+         "rate": {"zh": "+5%", "en": "+3%", "en-slow": "-40%", "en2": "+3%", "en2-slow": "-40%"},
+         "fx": "warm", "rev": 4}
 
 
 def zh_num(n):
@@ -57,7 +57,7 @@ def zh_date(date):
 
 def shadow(text):
     """Pause long enough to repeat a phrase aloud."""
-    return max(2200, int(len(text.split()) * 430 + 1400))
+    return max(3000, int(len(text.split()) * 520 + 2000))
 
 
 def need(cond, msg):
@@ -72,7 +72,7 @@ def validate(L):
     need(6 <= len(L["passage"]) <= 10, "passage should have 6-10 lines")
     for line in L["passage"]:
         need(line.get("spk") in ("A", "B", "N") and line.get("en") and line.get("zh"), f"bad passage line {line}")
-    need(4 <= len(L["chunks"]) <= 6, "need 4-6 chunks")
+    need(3 <= len(L["chunks"]) <= 6, "need 3-6 chunks")
     for c in L["chunks"]:
         need(c.get("en") and c.get("zh") and c.get("note_zh") and c.get("examples") and c.get("drill"),
              f"incomplete chunk {c.get('en')}")
@@ -91,125 +91,167 @@ def validate(L):
             print(f"warning: chunk '{c['en']}' may not appear in the dialogue", file=sys.stderr)
 
 
+GAP = 3500  # silence between the normal / slow / normal readings, so the ear can reset (Chen 2026-12-22)
+
+
 def build_queue(L):
+    """Commute-listening design (eyes on the road, nothing to write or look at):
+    * few new items (3-5 chunks) but each one met many times, spaced inside the episode;
+    * meaning first in Chinese, then sound: normal -> very slow -> normal, with real gaps;
+    * long chunks are built from the end ("backward build-up") so the learner can hear and say them;
+    * recall always asks first (Chinese cue, silence), answers second (Pimsleur-style anticipation);
+    * three recall rounds (right after teaching, after the dialogue work, at the very end);
+    * the dialogue is heard whole, then line by line with meaning, then whole again;
+    * one take-away sentence to say aloud later in the day.
+    """
     q = []
     Z = lambda t: q.append(["zh", t])
     P = lambda ms: q.append(["pause", ms])
     E = lambda t, kind="en": q.append([kind, t])
-    def tri(text, kind="en"):
-        """Say a sentence normal -> slow -> normal, then pause so the learner can repeat it."""
-        slow = kind + "-slow" if not kind.endswith("-slow") else kind
-        base = kind[:-5] if kind.endswith("-slow") else kind
-        q.append([base, text]); q.append(["pause", 500])
-        q.append([base + "-slow", text]); q.append(["pause", 500])
-        q.append([base, text]); q.append(["pause", shadow(text)])
-    voice_of = lambda spk, slow=False: ("en2" if spk == "B" else "en") + ("-slow" if slow else "")
 
-    # 0. opening: goal and map of the lesson
+    def tri(text, kind="en", gap=GAP):
+        """normal -> pause -> very slow -> pause -> normal -> long pause to repeat."""
+        base = kind[:-5] if kind.endswith("-slow") else kind
+        q.append([base, text]); q.append(["pause", gap])
+        q.append([base + "-slow", text]); q.append(["pause", gap])
+        q.append([base, text]); q.append(["pause", shadow(text)])
+    voice_of = lambda spk: "en2" if spk == "B" else "en"
+    chunks = L["chunks"]
+    n = len(chunks)
+
+    def recall(order, cue_ms=6000):
+        for i in order:
+            c = chunks[i]
+            Z(c["zh"])
+            P(cue_ms)
+            E(c["en"])
+            P(3200)
+
+    # 0. opening
     Z(f"早安，陳老師。這裡是通勤英文課，今天是{zh_date(L['date'])}。")
     Z(f"今天的主題：{L['theme_zh']}。")
-    Z(f"這堂課結束的時候，你會說：{L['goal_zh']}")
-    Z("流程每天一樣：先暖身複習，聽一遍對話，拆解詞塊，跟著念，最後換你開口。聽到停頓，就出聲說，不用看任何東西。")
+    Z("今天的目標：" + L["goal_zh"])
+    Z(f"今天只學{zh_num(n)}個詞塊和一個句型，但每一個都會聽很多次。開車不用看、不用記，專心聽，聽到停頓就出聲說。")
     P(1000)
 
-    # 1. warm-up: retrieval of earlier chunks (anticipation)
-    if L.get("review"):
-        Z("第一段，暖身複習。我說中文，停四秒，你先試著說英文，然後聽答案。")
-        for r in L["review"]:
+    # 1. warm-up retrieval of earlier chunks
+    rev = L.get("review") or []
+    if rev:
+        Z("第一段，暖身。我說中文，停六秒，你先試著說英文，再聽答案。想不起來也沒關係，聽答案就是學習。")
+        for r in rev[:3]:
             Z(r["zh"])
-            P(4000)
+            P(6000)
+            E(r["en"])
+            P(3500)
             E(r["en"], "en-slow")
-            P(1200)
+            P(2500)
         P(600)
 
-    # 2. first listen, gist only
-    Z("第二段，先聽一遍對話，不用全懂。")
+    # 2. first listen
+    Z("第二段，先聽一遍短對話，只要抓大意，不用全懂。")
     Z("帶著這個問題聽：" + L["gist_question_zh"])
     P(800)
     for line in L["passage"]:
         E(line["en"], voice_of(line["spk"]))
-        P(450)
+        P(500)
     P(1200)
-    Z("你抓到了嗎？答案是：" + L["gist_answer_zh"] + "沒聽懂的地方不要緊，等一下一句一句拆開。")
+    Z("答案是：" + L["gist_answer_zh"] + "沒聽懂的地方不要緊，等一下會一句一句慢慢拆開。")
     P(800)
 
-    # 3. take-away: chunks taught, shadowed, and tried at once
-    Z(f"第三段，拆解{zh_num(len(L['chunks']))}個詞塊。每個我會說意思、用法、兩個例句，然後請你跟著念。")
-    for i, c in enumerate(L["chunks"], 1):
-        Z(f"第{zh_num(i)}個詞塊。")
-        E(c["en"])
-        P(900)
-        Z(f"意思是，{c['zh']}。{c['note_zh']}")
-        for ex in c["examples"][:1]:  # audio keeps one example (the page shows both) to leave room for normal-slow-normal repeats
-            E(ex["en"])
-            P(600)
-            Z(ex["zh"])
-            P(400)
-        Z("跟我念，正常、慢速、再正常。")
-        tri(c["en"])
-        Z("現在換你：" + c["drill"]["cue_zh"])
-        P(5000)
-        E(c["drill"]["answer_en"], "en-slow")
-        P(1300)
-
-    # 4. back to the dialogue: line-by-line shadowing with meaning
-    Z("第四段，回到對話。每一句我念三次：正常速度、慢速、再一次正常速度。念完停一下，你跟著念，然後我說中文意思。")
-    for line in L["passage"]:
-        tri(line["en"], voice_of(line["spk"]))
-        Z(line["zh"])
+    # 3. chunks: meaning, sound, backward build-up, one example, immediate recall
+    Z(f"第三段，認識{zh_num(n)}個詞塊。每個我先說中文意思，再讓你聽三遍，慢速那一遍會特別慢。")
+    for i, c in enumerate(chunks, 1):
+        Z(f"第{zh_num(i)}個詞塊。意思是，{c['zh']}。")
         P(500)
+        Z(c["note_zh"])
+        P(500)
+        words = c["en"].split()
+        if len(words) >= 4:
+            Z("這個詞塊比較長，我們從尾巴開始，一段一段加長。")
+            for k in range(2, len(words)):
+                E(" ".join(words[-k:]))
+                P(2600)
+        Z("現在聽整個詞塊，正常、很慢、再正常，每一次中間都有停頓，聽完就跟著念。")
+        tri(c["en"])
+        ex = c["examples"][0]
+        Z("來看它怎麼用。")
+        E(ex["en"])
+        P(1500)
+        Z(ex["zh"])
+        P(600)
+        E(ex["en"], "en-slow")
+        P(shadow(ex["en"]))
+        Z("換你說。" + c["drill"]["cue_zh"])
+        P(7000)
+        E(c["drill"]["answer_en"])
+        P(3500)
 
-    # 5. second retrieval round on today's chunks
-    Z("第五段，重點回想。我說中文，停四秒，你先說英文。")
-    for c in L["chunks"]:
-        Z(c["zh"])
-        P(4000)
-        E(c["en"], "en-slow")
-        P(1200)
+    # 4. recall round 1 (reverse order)
+    Z("第四段，第一次回想。我說中文，停六秒，你先說英文。")
+    recall(list(reversed(range(n))))
     P(600)
 
-    # 6. sentence pattern with substitution drills
+    # 5. dialogue shadowing, meaning first
+    Z("第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。")
+    for line in L["passage"]:
+        Z(line["zh"])
+        P(500)
+        if len(line["en"].split()) >= 7:
+            tri(line["en"], voice_of(line["spk"]))
+        else:  # very short lines: one clear reading and a pause to repeat
+            E(line["en"], voice_of(line["spk"]))
+            P(shadow(line["en"]))
+
+    # 6. pattern
     pat = L["pattern"]
     Z("第六段，今天的句型。")
-    E(pat["frame_en"])
-    P(800)
     Z(pat["explain_zh"])
-    for ex in pat["examples"]:
-        E(ex["en"])
-        P(600)
-        Z(ex["zh"])
-        P(400)
-    Z("跟我念，正常、慢速、再正常。")
     tri(pat["frame_en"])
-    Z("接下來換你替換，我說中文，停五秒，你說英文。")
+    ex = pat["examples"][0]
+    E(ex["en"])
+    P(1500)
+    Z(ex["zh"])
+    P(500)
+    E(ex["en"], "en-slow")
+    P(shadow(ex["en"]))
+    Z("接下來換你替換，我說中文，停八秒，你說英文。")
     for d in pat["drills"]:
         Z(d["cue_zh"])
-        P(5500)
-        E(d["answer_en"], "en-slow")
-        P(1500)
-
-    # 7. speaking round
-    Z("第七段，換你開口。我給你一個情境，停八秒，你用英文說。")
-    for s in L["speak"]:
-        Z(s["situation_zh"])
         P(8000)
-        Z("我的示範。")
-        E(s["model_en"])
-        P(700)
-        Z(s["model_zh"])
-        Z("跟我念，正常、慢速、再正常。")
-        tri(s["model_en"])
+        E(d["answer_en"])
+        P(3500)
 
-    # 8. payoff: the same dialogue at natural speed
-    Z("第八段，最後再聽一次整段對話，這次是正常速度。注意，你是不是比一開始聽得懂更多。")
+    # 7. recall round 2 (rotated order) before speaking
+    Z("第七段，第二次回想，順序換一下。")
+    recall([(i + 2) % n for i in range(n)], 6000)
+    P(600)
+
+    # 8. speaking
+    Z("第八段，換你開口。我給你一個情境，停十秒，你用英文說一說，說得不完整也沒關係。")
+    for sp in L["speak"][:2]:
+        Z(sp["situation_zh"])
+        P(10000)
+        Z("我的示範。")
+        E(sp["model_en"])
+        P(1500)
+        Z(sp["model_zh"])
+        E(sp["model_en"], "en-slow")
+        P(shadow(sp["model_en"]))
+
+    # 9. payoff: the dialogue once more at natural speed
+    Z("第九段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。")
     P(800)
     for line in L["passage"]:
         E(line["en"], voice_of(line["spk"]))
-        P(450)
+        P(500)
     P(1500)
 
-    # 9. close: quick recap, today's micro-task
-    Z("收個尾。")
+    # 10. final recall + take-away sentence + close
+    Z("最後一次回想，我說中文，停六秒，你說英文。")
+    recall([(i + 1) % n for i in range(n)], 6000)
+    take = pat["examples"][0]
+    Z("今天帶走這一句。今天任何時候，走路、等紅燈，大聲說三次。")
+    tri(take["en"])
     Z(L["closing_zh"])
     Z("謝謝你的收聽。祝你今天教學順利，路上平安。")
     return q
@@ -223,7 +265,7 @@ def estimate_seconds(q):
         elif kind == "zh":
             t += len(v) * 0.27
         else:
-            t += len(v.split()) * (0.55 if kind.endswith("slow") else 0.4)
+            t += len(v.split()) * (0.85 if kind.endswith("slow") else 0.4)
     return t
 
 
