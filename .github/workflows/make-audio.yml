@@ -38,7 +38,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          pip install edge-tts numpy
+          pip install edge-tts numpy gTTS
 
       - name: Restore segment cache
         if: steps.chk.outputs.pending != '0'
@@ -52,6 +52,9 @@ jobs:
         if: steps.chk.outputs.pending != '0'
         env:
           MAX_MINUTES: "30"
+          TTS_RETRIES: "3"
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: |
           set -o pipefail
           mkdir -p "$RUNNER_TEMP/ttscache"

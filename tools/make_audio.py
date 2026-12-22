@@ -172,7 +172,48 @@ async def synth(text, voice, rate, pitch):
             if os.path.exists(tmp):
                 os.unlink(tmp)
             await asyncio.sleep(min(40, 3 * 2 ** attempt) + random.random())
+    # Edge keeps refusing this sentence: fall back to other voice sources so the episode still gets built.
+    for name, fn in (("azure", _azure), ("gtts", _gtts)):
+        tmp = cp[:-4] + ".tmp.mp3"
+        try:
+            await asyncio.get_running_loop().run_in_executor(None, fn, text, voice, rate, pitch, tmp)
+            arr = decode(tmp)
+            if arr.size < SR * 0.1:
+                raise RuntimeError("empty audio")
+            os.replace(tmp, cp)
+            print(f"fallback {name} used for {text[:20]!r}", flush=True)
+            return arr
+        except Exception as e:
+            last = f"{last} | {name}: {str(e)[:80]}"
+            if os.path.exists(tmp):
+                os.unlink(tmp)
     raise SegmentFailed(f"{text[:30]!r}: {last}")
+
+
+def _azure(text, voice, rate, pitch, out):
+    """Same neural voices through the official Azure Speech API (needs AZURE_SPEECH_KEY / AZURE_SPEECH_REGION)."""
+    import urllib.request
+    from xml.sax.saxutils import escape
+    key, region = os.environ.get("AZURE_SPEECH_KEY"), os.environ.get("AZURE_SPEECH_REGION")
+    if not key or not region:
+        raise RuntimeError("no Azure key")
+    lang = "-".join(voice.split("-")[:2])
+    ssml = (f"<speak version='1.0' xml:lang='{lang}'><voice name='{voice}'>"
+            f"<prosody rate='{rate}' pitch='{pitch}'>{escape(text)}</prosody></voice></speak>")
+    req = urllib.request.Request(
+        f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml.encode("utf-8"),
+        headers={"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3", "User-Agent": "daily-learning-podcast"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        open(out, "wb").write(r.read())
+
+
+def _gtts(text, voice, rate, pitch, out):
+    """Last resort without any key: Google Translate voice (different timbre, no pitch control)."""
+    from gtts import gTTS
+    lang = "zh-TW" if voice.startswith("zh") else "en"
+    slow = rate.startswith("-") and int(re.sub(r"[^0-9]", "", rate) or 0) >= 15
+    gTTS(text=text, lang=lang, slow=slow).save(out)
 
 
 def settings(script):
