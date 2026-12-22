@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-23",
+ "theme_zh": "先別急著下結論，拿證據來檢驗",
+ "goal_zh": "用英文說出：這個東西長期被認為是甲，但結果其實是乙。",
+ "gist_question_zh": "三個話題，都在檢驗什麼？",
+ "gist_answer_zh": "都在檢驗一個長久以來的看法：那間房是不是墓室、配合學習風格有沒有用、通膨是不是快到高點。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "The room in Sahure's pyramid was long thought to be his burial chamber, but it turned out to be an antechamber.",
+   "zh": "薩胡拉金字塔裡的那間房，長期被認為是他的墓室，結果只是前室。"
+  },
+  {
+   "spk": "B",
+   "en": "So the real chamber was somewhere else?",
+   "zh": "所以真正的墓室在別的地方？"
+  },
+  {
+   "spk": "A",
+   "en": "Yes, hidden behind fallen stones for almost two hundred years.",
+   "zh": "對，被倒下的石頭擋住，快兩百年了。"
+  },
+  {
+   "spk": "B",
+   "en": "That reminds me of the learning styles idea. A new study says matching lessons to a favorite style can show no measurable benefit.",
+   "zh": "這讓我想到學習風格的說法。有一項新研究說，配合偏好的風格教學，可能沒有可測量的好處。"
+  },
+  {
+   "spk": "A",
+   "en": "And many people think inflation is near its peak. Tonight's report will put it to the test.",
+   "zh": "還有很多人認為通膨快到高點了。今晚的報告就會檢驗這個說法。"
+  },
+  {
+   "spk": "B",
+   "en": "Good. We will see which old belief holds up.",
+   "zh": "好。我們來看哪一個舊看法站得住腳。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "long thought to be",
+   "zh": "長期以來被認為是",
+   "note_zh": "意思是，很久以來大家都這樣認為。後面常接「但是」，帶出後來發現的真相。",
+   "examples": [
+    {
+     "en": "This route was long thought to be the fastest, but a new map showed otherwise.",
+     "zh": "這條路線長期被認為是最快的，但新地圖顯示並不是。"
+    },
+    {
+     "en": "The back room was long thought to be a storage space.",
+     "zh": "那間後房長期被認為是儲藏室。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這個方法長期被認為是最好的。",
+    "answer_en": "This method was long thought to be the best."
+   }
+  },
+  {
+   "en": "show no measurable benefit",
+   "zh": "沒有顯示出可測量的好處",
+   "note_zh": "主詞可以是方法、課程或藥物。可測量，是指研究真的量得出來，常見在研究報告裡。",
+   "examples": [
+    {
+     "en": "The extra homework showed no measurable benefit for the students.",
+     "zh": "額外的作業，對學生沒有顯示出可測量的好處。"
+    },
+    {
+     "en": "Early results show no measurable benefit from the new app.",
+     "zh": "早期結果顯示，這個新應用程式沒有可測量的好處。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這個新方法沒有顯示出可測量的好處。",
+    "answer_en": "The new method shows no measurable benefit."
+   }
+  },
+  {
+   "en": "put it to the test",
+   "zh": "拿它來檢驗",
+   "note_zh": "用在看法、理論或新方法。中間的「它」可以換成「理論」或「計畫」。口語和新聞都常見。",
+   "examples": [
+    {
+     "en": "I have a new warm-up, and today I will put it to the test.",
+     "zh": "我有一個新的暖身，今天我要把它拿來檢驗。"
+    },
+    {
+     "en": "Tonight's data will put the theory to the test.",
+     "zh": "今晚的數據會檢驗這個理論。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：下週我們就來檢驗這個計畫。",
+    "answer_en": "Next week we will put the plan to the test."
+   }
+  }
+ ],
+ "review": [
+  {
+   "zh": "助長通膨",
+   "en": "fuel inflation"
+  },
+  {
+   "zh": "逐漸侵蝕信任",
+   "en": "erode trust"
+  },
+  {
+   "zh": "揭露使用人工智慧",
+   "en": "disclose AI use"
+  }
+ ],
+ "pattern": {
+  "frame_en": "A was long thought to be X, but it turned out to be Y.",
+  "explain_zh": "這個句型用來說：很久以來大家都這樣認為，後來才發現不是。前半句用過去式說舊看法，後半句說後來發現的結果。",
+  "examples": [
+   {
+    "en": "The old method was long thought to be safe, but it turned out to be risky.",
+    "zh": "那個舊方法長期被認為很安全，結果其實有風險。"
+   },
+   {
+    "en": "Our small workshop was long thought to be a side project, but it turned out to be our best course.",
+    "zh": "我們的小工作坊長期被當成副業，結果其實是最好的課程。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "這個動作長期被認為很難，結果其實很簡單。",
+    "answer_en": "This move was long thought to be hard, but it turned out to be easy."
+   },
+   {
+    "cue_zh": "那間教室長期被認為是倉庫，結果其實是舞蹈教室。",
+    "answer_en": "That room was long thought to be a storage room, but it turned out to be a dance studio."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "你想跟外籍同事說：新研究說，配合學習風格教學沒有可測量的好處，所以你會用多種方式一起教。",
+   "model_en": "A new study says matching lessons to a favorite style shows no measurable benefit, so I teach with sight, sound and movement.",
+   "model_zh": "新研究說，配合偏好的風格教學沒有可測量的好處，所以我用看、聽和動作一起教。"
+  },
+  {
+   "situation_zh": "工作坊前，你想跟外國朋友說：我要用真實的回饋，來檢驗這個新課程。",
+   "model_en": "I will put the new course to the test with real feedback.",
+   "model_zh": "我會用真實的回饋來檢驗這個新課程。"
+  }
+ ],
+ "closing_zh": "今天的小任務：找一個你長期相信的教學想法，用今天的句型，對自己說一遍：它長期被認為是甲，結果其實是乙。今天的三個詞塊，明天和三天後會再回來複習。明天是週四，加油。"
+}
