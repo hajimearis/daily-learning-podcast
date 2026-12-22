@@ -19,25 +19,35 @@ skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
 building 2026-12-22-knowledge
-retry 1/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 4/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 5/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 6/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-FAILED 2026-12-22-knowledge '七成二的人會想念愛用的品牌，八成的人卻願意換便宜的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-building 2026-12-22-english
-retry 1/6: zh-TW-YunJheNeural '意思是，推動大家多動一點。推一把的意思：': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '意思是，推動大家多動一點。推一把的意思：': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '意思是，推動大家多動一點。推一把的意思：': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '一個簡單的提醒，就能推動大家多動一點。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '一個簡單的提醒，就能推動大家多動一點。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '一個簡單的提醒，就能推動大家多動一點。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 4/6: zh-TW-YunJheNeural '一個簡單的提醒，就能推動大家多動一點。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '現在換你：請說：小小的提醒，可以推動學生': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '現在換你：請說：小小的提醒，可以推動學生': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '意思是，沒有達到統計上的顯著。統計上顯著': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '這個差異沒有達到統計上的顯著。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '這是 KPMG 德國在十二月三日發布的消': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '這是 KPMG 德國在十二月三日發布的消': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '這是 KPMG 德國在十二月三日發布的消': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '這是 KPMG 德國在十二月三日發布的消'
+retry 1/3: zh-TW-YunJheNeural '頁面沒有寫樣本數、調查時間和方法，看起來': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '八成的人，願意換成品質一樣、價格比較低的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '八成的人，願意換成品質一樣、價格比較低的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '八成的人，願意換成品質一樣、價格比較低的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '八成的人，願意換成品質一樣、價格比較低的'
+retry 1/3: zh-TW-YunJheNeural '選品牌最看重的，是信任和品質，都是百分之': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '選品牌最看重的，是信任和品質，都是百分之': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '選品牌最看重的，是信任和品質，都是百分之': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '選品牌最看重的，是信任和品質，都是百分之'
+retry 1/3: zh-TW-YunJheNeural '有百分之七十的人認為自有品牌更划算；買雜': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '有百分之七十的人認為自有品牌更划算；買雜': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '有百分之七十的人認為自有品牌更划算；買雜': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '有百分之七十的人認為自有品牌更划算；買雜'
+retry 1/3: zh-TW-YunJheNeural '白話說：喜歡要靠信任和品質撐著；價格差得': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '白話說：喜歡要靠信任和品質撐著；價格差得': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '白話說：喜歡要靠信任和品質撐著；價格差得': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '白話說：喜歡要靠信任和品質撐著；價格差得'
+retry 1/3: zh-TW-YunJheNeural '限制：這是消費者自己說的，不是實際購買的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '限制：這是消費者自己說的，不是實際購買的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '限制：這是消費者自己說的，不是實際購買的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '限制：這是消費者自己說的，不是實際購買的'
+retry 1/3: zh-TW-YunJheNeural '頁面沒有寫樣本數、調查時間和方法，所以這': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '我讀的是新聞稿，沒有看完整報告。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '像朋友說「我超愛這家店」，但隔壁新開一家': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '像朋友說「我超愛這家店」，但隔壁新開一家': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
 episodes: 10 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
@@ -59,7 +69,7 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 0  failed: ['2026-12-22-knowledge']  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
+episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -81,16 +91,147 @@ skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
 building 2026-12-22-knowledge
-retry 1/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 4/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 5/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 6/6: zh-TW-YunJheNeural '七成二的人會想念愛用的品牌，八成的人卻願': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-FAILED 2026-12-22-knowledge '七成二的人會想念愛用的品牌，八成的人卻願意換便宜的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+retry 1/3: zh-TW-YunJheNeural '像朋友說「我超愛這家店」，但隔壁新開一家': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '像朋友說「我超愛這家店」，但隔壁新開一家': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '愛是真的，只是愛有價格。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '跨領域連結。說的和做的之間，有一道縫': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '覺徑逢身辦工作坊招生，學員說「很有收穫」': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '調查裡說朋友的推薦影響最大，這也提醒我們': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '調查裡說朋友的推薦影響最大，這也提醒我們': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '這是 XTB 在十二月二十一日早上的市場': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '這是 XTB 在十二月二十一日早上的市場': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '這是 XTB 在十二月二十一日早上的市場': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '這是 XTB 在十二月二十一日早上的市場'
+retry 1/3: zh-TW-YunJheNeural '過去三個交易日，標普五百漲了百分之五點九': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '過去三個交易日，標普五百漲了百分之五點九': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '個股方面，記憶體大廠美光財報後下跌約百分': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '接下來要看的是週三公布的美國 PCE 通': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '接下來要看的是週三公布的美國 PCE 通': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '白話說：指數三天漲了將近六個百分點，聽起': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+episodes: 10 dropped: 0
+skipping stale script 2026-10-30-knowledge
+skipping stale script 2026-10-30-english
+skipping stale script 2026-10-29-knowledge
+skipping stale script 2026-10-29-english
+skipping stale script 2026-10-28-knowledge
+skipping stale script 2026-10-28-english
+skipping stale script 2026-10-27-knowledge
+skipping stale script 2026-10-27-english
+skipping stale script 2026-10-26-knowledge
+skipping stale script 2026-10-26-english
+skipping stale script 2026-10-25-knowledge
+skipping stale script 2026-10-25-english
+skipping stale script 2026-10-24-knowledge
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
+skipping stale script 2026-10-30-knowledge
+skipping stale script 2026-10-30-english
+skipping stale script 2026-10-29-knowledge
+skipping stale script 2026-10-29-english
+skipping stale script 2026-10-28-knowledge
+skipping stale script 2026-10-28-english
+skipping stale script 2026-10-27-knowledge
+skipping stale script 2026-10-27-english
+skipping stale script 2026-10-26-knowledge
+skipping stale script 2026-10-26-english
+skipping stale script 2026-10-25-knowledge
+skipping stale script 2026-10-25-english
+skipping stale script 2026-10-24-knowledge
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+building 2026-12-22-knowledge
+retry 1/3: zh-TW-YunJheNeural 'XTB 說美國股市週四和週五休市，我沒有': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural 'XTB 說美國股市週四和週五休市，我沒有': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '像從樓梯上滑下去一大段，再用三步爬回一大': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '爬得很快，但還沒回到原來站的那一階。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
 building 2026-12-22-english
-retry 1/6: zh-TW-YunJheNeural '這個差異沒有達到統計上的顯著。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '這個差異沒有達到統計上的顯著。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/6: zh-TW-YunJheNeural '這個差異沒有達到統計上的顯著。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/6: zh-TW-YunJheNeural '現在換你：請說：這個結果沒有達到統計上的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/6: zh-TW-YunJheNeural '現在換你：請說：這個結果沒有達到統計上的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '現在換你：請說：很多人說一套，做一套。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '意思是，仍低於高點。維持、仍然的意思，後': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '現在換你：請說：報名人數仍低於高點。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '有效嗎？': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '一部分有效。她們多走了一點，但心臟問題的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '所以習慣改了一點，結果卻沒有。有一份品牌': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '這就是嘴巴和荷包之間的差距。說到數字，上': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+episodes: 11 dropped: 0
+skipping stale script 2026-10-30-knowledge
+skipping stale script 2026-10-30-english
+skipping stale script 2026-10-29-knowledge
+skipping stale script 2026-10-29-english
+skipping stale script 2026-10-28-knowledge
+skipping stale script 2026-10-28-english
+skipping stale script 2026-10-27-knowledge
+skipping stale script 2026-10-27-english
+skipping stale script 2026-10-26-knowledge
+skipping stale script 2026-10-26-english
+skipping stale script 2026-10-25-knowledge
+skipping stale script 2026-10-25-english
+skipping stale script 2026-10-24-knowledge
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+episodes built: 1  failed: []  still pending: 1  time budget used up; the next scheduled run resumes from the segment cache
+skipping stale script 2026-10-30-knowledge
+skipping stale script 2026-10-30-english
+skipping stale script 2026-10-29-knowledge
+skipping stale script 2026-10-29-english
+skipping stale script 2026-10-28-knowledge
+skipping stale script 2026-10-28-english
+skipping stale script 2026-10-27-knowledge
+skipping stale script 2026-10-27-english
+skipping stale script 2026-10-26-knowledge
+skipping stale script 2026-10-26-english
+skipping stale script 2026-10-25-knowledge
+skipping stale script 2026-10-25-english
+skipping stale script 2026-10-24-knowledge
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+building 2026-12-22-english
+retry 1/3: zh-TW-YunJheNeural '推動大家多動一點': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '說一套，做一套': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '這個句型用來說：雖然已經進步或上漲了，但': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '銷售成長了百分之八，但還是比高點低三個百': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '工作坊的報名人數增加了二十人，但還是比目': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '你想跟外籍老師說：一個小小的提醒，可以推': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '你想跟外籍老師說：一個小小的提醒，可以推': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+episodes: 12 dropped: 0
+skipping stale script 2026-10-30-knowledge
+skipping stale script 2026-10-30-english
+skipping stale script 2026-10-29-knowledge
+skipping stale script 2026-10-29-english
+skipping stale script 2026-10-28-knowledge
+skipping stale script 2026-10-28-english
+skipping stale script 2026-10-27-knowledge
+skipping stale script 2026-10-27-english
+skipping stale script 2026-10-26-knowledge
+skipping stale script 2026-10-26-english
+skipping stale script 2026-10-25-knowledge
+skipping stale script 2026-10-25-english
+skipping stale script 2026-10-24-knowledge
+skipping stale script 2026-10-24-english
+skipping stale script 2026-10-23-knowledge
+skipping stale script 2026-10-23-english
+skipping stale script 2026-10-22-knowledge
+skipping stale script 2026-10-22-english
+skipping stale script 2026-10-21-knowledge-mid
+skipping stale script 2026-10-21-english-mid
+episodes built: 1  failed: []  still pending: 0  
