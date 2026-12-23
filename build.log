@@ -19,39 +19,28 @@ skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
 building 2026-12-23-knowledge
-retry 1/3: zh-TW-YunJheNeural '早安，陳老師。今天是十二月二十三日，這是': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '早安，陳老師。今天是十二月二十三日，這是': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '埃及法老薩胡拉的金字塔裡，團隊找到了真正': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '埃及法老薩胡拉的金字塔裡，團隊找到了真正': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '埃及法老薩胡拉的金字塔裡，團隊找到了真正': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '埃及法老薩胡拉的金字塔裡，團隊找到了真正'
-retry 1/3: zh-TW-YunJheNeural '薩胡拉是古埃及第五王朝的國王，大約在位於': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '薩胡拉是古埃及第五王朝的國王，大約在位於': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '薩胡拉是古埃及第五王朝的國王，大約在位於': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '薩胡拉是古埃及第五王朝的國王，大約在位於'
-retry 1/3: zh-TW-YunJheNeural '金字塔大約有四千五百年歷史，位在開羅南邊': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '一八三七年，英國工程師佩林，把其中一間房': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '後來德國的博查特，在一九〇七到一九〇八年': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '後來德國的博查特，在一九〇七到一九〇八年': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '後來德國的博查特，在一九〇七到一九〇八年': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '後來德國的博查特，在一九〇七到一九〇八年'
-retry 1/3: zh-TW-YunJheNeural '但那一間其實只是前室。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '但那一間其實只是前室。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '但那一間其實只是前室。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '但那一間其實只是前室。'
-retry 1/3: zh-TW-YunJheNeural '真正的墓室在它的西邊，入口被倒下來的石頭': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '真正的墓室在它的西邊，入口被倒下來的石頭': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '真正的墓室在它的西邊，入口被倒下來的石頭': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '真正的墓室在它的西邊，入口被倒下來的石頭'
-retry 1/3: zh-TW-YunJheNeural '這間墓室長約八點八五公尺，寬約三點六五公': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '這間墓室長約八點八五公尺，寬約三點六五公': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '這間墓室長約八點八五公尺，寬約三點六五公': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '這間墓室長約八點八五公尺，寬約三點六五公'
-retry 1/3: zh-TW-YunJheNeural '研究者說，在第五和第六王朝已確認的同類王': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '研究者說，在第五和第六王朝已確認的同類王': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '研究者說，在第五和第六王朝已確認的同類王': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '研究者說，在第五和第六王朝已確認的同類王'
-episodes: 12 dropped: 0
+retry 1/3: zh-TW-YunJheNeural '好的老師會把它當成假設，下一堂課用一個小': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '好的老師會把它當成假設，下一堂課用一個小': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '好的老師會把它當成假設，下一堂課用一個小': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '好的老師會把它當成假設，下一堂課用一個小'
+retry 1/3: zh-TW-YunJheNeural '留一個問題給你，在路上慢慢想。我現在教學': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '留一個問題給你，在路上慢慢想。我現在教學': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '留一個問題給你，在路上慢慢想。我現在教學': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '留一個問題給你，在路上慢慢想。我現在教學'
+building 2026-12-23-english
+retry 1/3: zh-TW-YunJheNeural '早安，陳老師。這裡是通勤英文課，今天是十': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '今天的主題：先別急著下結論，拿證據來檢驗': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '今天的主題：先別急著下結論，拿證據來檢驗': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '今天的目標：用英文說出：這個東西長期被認': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '今天的目標：用英文說出：這個東西長期被認': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '今天的目標：用英文說出：這個東西長期被認': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '今天的目標：用英文說出：這個東西長期被認'
+retry 1/3: zh-TW-YunJheNeural '答案是：都在檢驗一個長久以來的看法：那間': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '第一個詞塊。意思是，長期以來被認為是。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '第一個詞塊。意思是，長期以來被認為是。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '第一個詞塊。意思是，長期以來被認為是。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '第一個詞塊。意思是，長期以來被認為是。'
+episodes: 13 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -72,7 +61,7 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
+episodes built: 1  failed: []  still pending: 1  time budget used up; the next scheduled run resumes from the segment cache
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -93,37 +82,21 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-building 2026-12-23-knowledge
-retry 1/3: zh-TW-YunJheNeural '裡面找到兩大塊玄武岩石棺碎片，還有一個可': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '裡面找到兩大塊玄武岩石棺碎片，還有一個可': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '有些地方的碎石超過五公尺高。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '有些地方的碎石超過五公尺高。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '有些地方的碎石超過五公尺高。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '有些地方的碎石超過五公尺高。'
-retry 1/3: zh-TW-YunJheNeural '團隊一邊清，一邊加固，用了支撐牆、鋼架，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '團隊一邊清，一邊加固，用了支撐牆、鋼架，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '團隊一邊清，一邊加固，用了支撐牆、鋼架，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '團隊一邊清，一邊加固，用了支撐牆、鋼架，'
-retry 1/3: zh-TW-YunJheNeural '白話說：前人不是粗心。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '白話說：前人不是粗心。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '白話說：前人不是粗心。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '白話說：前人不是粗心。'
-retry 1/3: zh-TW-YunJheNeural '後來的人有了新工具和更多耐心，才看見更後': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '限制：這個墓室在古代就被盜過，石棺被打破': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '限制：這個墓室在古代就被盜過，石棺被打破': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '限制：這個墓室在古代就被盜過，石棺被打破': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '限制：這個墓室在古代就被盜過，石棺被打破'
-retry 1/3: zh-TW-YunJheNeural '我讀的是歐洲新聞網和《考古》雜誌的報導，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '我讀的是歐洲新聞網和《考古》雜誌的報導，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '像整理老屋。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '你一直以為是主臥的那間房，其實只是玄關。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '你一直以為是主臥的那間房，其實只是玄關。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '真正的主臥在後面，門被倒下來的櫃子擋住，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '真正的主臥在後面，門被倒下來的櫃子擋住，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '真正的主臥在後面，門被倒下來的櫃子擋住，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '真正的主臥在後面，門被倒下來的櫃子擋住，'
-retry 1/3: zh-TW-YunJheNeural '跨領域連結。看到的，不一定是全部': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-episodes: 12 dropped: 0
+building 2026-12-23-english
+retry 1/3: zh-TW-YunJheNeural '換你說。請說：這個新方法沒有顯示出可測量': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '換你說。請說：這個新方法沒有顯示出可測量': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '對，被倒下的石頭擋住，快兩百年了。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '對，被倒下的石頭擋住，快兩百年了。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '那個舊方法長期被認為很安全，結果其實有風': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '那個舊方法長期被認為很安全，結果其實有風': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '這個動作長期被認為很難，結果其實很簡單。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '這個動作長期被認為很難，結果其實很簡單。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '那間教室長期被認為是倉庫，結果其實是舞蹈': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '那間教室長期被認為是倉庫，結果其實是舞蹈': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '你想跟外籍同事說：新研究說，配合學習風格': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '你想跟外籍同事說：新研究說，配合學習風格': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '新研究說，配合偏好的風格教學沒有可測量的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+episodes: 13 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -144,7 +117,7 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
+episodes built: 0  failed: []  still pending: 1  time budget used up; the next scheduled run resumes from the segment cache
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -165,36 +138,16 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-building 2026-12-23-knowledge
-retry 1/3: zh-TW-YunJheNeural '教動作的時候，我們常說學生「就是做不到」': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '教動作的時候，我們常說學生「就是做不到」': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '教動作的時候，我們常說學生「就是做不到」': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '教動作的時候，我們常說學生「就是做不到」'
-retry 1/3: zh-TW-YunJheNeural '也許只是我們站的位置，只看到前室。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '也許只是我們站的位置，只看到前室。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '換一個角度看，放慢速度，或給他不同的路徑': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '換一個角度看，放慢速度，或給他不同的路徑': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '換一個角度看，放慢速度，或給他不同的路徑': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '換一個角度看，放慢速度，或給他不同的路徑'
-retry 1/3: zh-TW-YunJheNeural '這是我的聯想，不是考古學家的結論。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '照「學習風格」教，成績沒有比較好。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '照「學習風格」教，成績沒有比較好。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '一項今年的研究發現，把教材配合學生自認的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '一項今年的研究發現，把教材配合學生自認的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '一項今年的研究發現，把教材配合學生自認的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '一項今年的研究發現，把教材配合學生自認的'
-retry 1/3: zh-TW-YunJheNeural '這是教育媒體 Edutopia 在十二月': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '這是教育媒體 Edutopia 在十二月': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '這是教育媒體 Edutopia 在十二月': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '這是教育媒體 Edutopia 在十二月'
-retry 1/3: zh-TW-YunJheNeural '結果：把課程配合學生自己認定的學習風格，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '結果：把課程配合學生自己認定的學習風格，': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '限制：我只讀到 Edutopia 的摘要': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '這份名單是編輯挑選的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '這份名單是編輯挑選的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '這份名單是編輯挑選的。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '這份名單是編輯挑選的。'
-episodes: 12 dropped: 0
+building 2026-12-23-english
+retry 1/3: zh-TW-YunJheNeural '新研究說，配合偏好的風格教學沒有可測量的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '工作坊前，你想跟外國朋友說：我要用真實的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '工作坊前，你想跟外國朋友說：我要用真實的': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '我會用真實的回饋來檢驗這個新課程。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 1/3: zh-TW-YunJheNeural '今天的小任務：找一個你長期相信的教學想法': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 2/3: zh-TW-YunJheNeural '今天的小任務：找一個你長期相信的教學想法': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+retry 3/3: zh-TW-YunJheNeural '今天的小任務：找一個你長期相信的教學想法': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
+fallback gtts used for '今天的小任務：找一個你長期相信的教學想法'
+episodes: 14 dropped: 0
 skipping stale script 2026-10-30-knowledge
 skipping stale script 2026-10-30-english
 skipping stale script 2026-10-29-knowledge
@@ -215,64 +168,4 @@ skipping stale script 2026-10-22-knowledge
 skipping stale script 2026-10-22-english
 skipping stale script 2026-10-21-knowledge-mid
 skipping stale script 2026-10-21-english-mid
-episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
-skipping stale script 2026-10-30-knowledge
-skipping stale script 2026-10-30-english
-skipping stale script 2026-10-29-knowledge
-skipping stale script 2026-10-29-english
-skipping stale script 2026-10-28-knowledge
-skipping stale script 2026-10-28-english
-skipping stale script 2026-10-27-knowledge
-skipping stale script 2026-10-27-english
-skipping stale script 2026-10-26-knowledge
-skipping stale script 2026-10-26-english
-skipping stale script 2026-10-25-knowledge
-skipping stale script 2026-10-25-english
-skipping stale script 2026-10-24-knowledge
-skipping stale script 2026-10-24-english
-skipping stale script 2026-10-23-knowledge
-skipping stale script 2026-10-23-english
-skipping stale script 2026-10-22-knowledge
-skipping stale script 2026-10-22-english
-skipping stale script 2026-10-21-knowledge-mid
-skipping stale script 2026-10-21-english-mid
-building 2026-12-23-knowledge
-retry 1/3: zh-TW-YunJheNeural '像去餐廳，你說「我愛吃辣」，廚師就把每道': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '像去餐廳，你說「我愛吃辣」，廚師就把每道': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '像去餐廳，你說「我愛吃辣」，廚師就把每道': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '像去餐廳，你說「我愛吃辣」，廚師就把每道'
-retry 1/3: zh-TW-YunJheNeural '跨領域連結。同一個動作，多開幾條路進身體': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '跨領域連結。同一個動作，多開幾條路進身體': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '多管道不是迎合風格，而是讓動作從好幾條路': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '今晚公布美國十一月 PCE，市場要檢驗「': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '市場的預期是：整體 PCE 年增約百分之': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '一派認為，核心通膨已經接近高點，春天前後': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '大家猜八十分，考八十二分和七十八分，感覺': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 2/3: zh-TW-YunJheNeural '大家猜八十分，考八十二分和七十八分，感覺': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 3/3: zh-TW-YunJheNeural '大家猜八十分，考八十二分和七十八分，感覺': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-fallback gtts used for '大家猜八十分，考八十二分和七十八分，感覺'
-retry 1/3: zh-TW-YunJheNeural '實際結果公布後，這一頁的說法可能就過時了': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '我沒有核對官方的公布時程。': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-retry 1/3: zh-TW-YunJheNeural '跨領域連結。先有看法，再拿證據檢驗': The service closed the connection before sending any audio (close code 1006, received: turn.start, response). 
-episodes: 12 dropped: 0
-skipping stale script 2026-10-30-knowledge
-skipping stale script 2026-10-30-english
-skipping stale script 2026-10-29-knowledge
-skipping stale script 2026-10-29-english
-skipping stale script 2026-10-28-knowledge
-skipping stale script 2026-10-28-english
-skipping stale script 2026-10-27-knowledge
-skipping stale script 2026-10-27-english
-skipping stale script 2026-10-26-knowledge
-skipping stale script 2026-10-26-english
-skipping stale script 2026-10-25-knowledge
-skipping stale script 2026-10-25-english
-skipping stale script 2026-10-24-knowledge
-skipping stale script 2026-10-24-english
-skipping stale script 2026-10-23-knowledge
-skipping stale script 2026-10-23-english
-skipping stale script 2026-10-22-knowledge
-skipping stale script 2026-10-22-english
-skipping stale script 2026-10-21-knowledge-mid
-skipping stale script 2026-10-21-english-mid
-episodes built: 0  failed: []  still pending: 2  time budget used up; the next scheduled run resumes from the segment cache
+episodes built: 1  failed: []  still pending: 0  
