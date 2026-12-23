@@ -1,6 +1,6 @@
 {
  "title": "2026-12-23 英文課：先別急著下結論，拿證據來檢驗",
- "description": "通勤英文課。用英文說出：這個東西長期被認為是甲，但結果其實是乙。 今日詞塊：long thought to be、show no measurable benefit、put it to the test。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。英文為美式發音，聽到停頓請出聲練習。",
+ "description": "通勤英文課。用英文說出：這個東西長期被認為是甲，但結果其實是乙。 今日詞塊：long thought to be、show no measurable benefit、put it to the test。流程：間隔複習、聽對話、拆解詞塊、跟讀、回想、句型替換、新情境短獨白與英文問答、開口練習、限時複述、再聽一遍、英文提示回想。英文為美式發音，聽到停頓請出聲練習。",
  "pub": "2026-12-23T07:00:00+08:00",
  "queue": [
   [
@@ -569,7 +569,7 @@
   ],
   [
    "zh",
-   "第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。"
+   "第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。跟的時候注意節奏和重音，快的地方連在一起，不要一個字一個字念。"
   ],
   [
    "zh",
@@ -856,60 +856,68 @@
    3500
   ],
   [
-   "zh",
-   "第七段，第二次回想，順序換一下。"
-  ],
-  [
-   "zh",
-   "拿它來檢驗"
-  ],
-  [
    "pause",
-   6000
-  ],
-  [
-   "en",
-   "put it to the test"
-  ],
-  [
-   "pause",
-   3200
+   600
   ],
   [
    "zh",
-   "長期以來被認為是"
-  ],
-  [
-   "pause",
-   6000
-  ],
-  [
-   "en",
-   "long thought to be"
-  ],
-  [
-   "pause",
-   3200
-  ],
-  [
-   "zh",
-   "沒有顯示出可測量的好處"
-  ],
-  [
-   "pause",
-   6000
-  ],
-  [
-   "en",
-   "show no measurable benefit"
-  ],
-  [
-   "pause",
-   3200
+   "第七段，新的情境，同樣的詞塊。這是一小段短獨白，今天的詞塊會再出現一次。只要聽大意。"
   ],
   [
    "pause",
    600
+  ],
+  [
+   "en2",
+   "Last week I visited a small gym that was long thought to be a failing business. The owner told me his old training plan could show no measurable benefit for beginners, so he decided to change it. Each week he writes down one new idea, and decides how to put it to the test with real clients. Six months later, the gym has a waiting list."
+  ],
+  [
+   "pause",
+   1500
+  ],
+  [
+   "zh",
+   "接下來我用英文問你兩三個問題，停六秒，你用英文回答，說關鍵詞就可以，再聽示範答案。"
+  ],
+  [
+   "en",
+   "What was the gym long thought to be?"
+  ],
+  [
+   "pause",
+   5500
+  ],
+  [
+   "en2",
+   "A failing business."
+  ],
+  [
+   "pause",
+   3000
+  ],
+  [
+   "en",
+   "What did the owner do with each new idea?"
+  ],
+  [
+   "pause",
+   5500
+  ],
+  [
+   "en2",
+   "He put it to the test with real clients."
+  ],
+  [
+   "pause",
+   3000
+  ],
+  [
+   "zh",
+   "中文大意是：一間小健身房長期被認為快倒了。老闆發現舊計畫沒有可測量的好處，就每週把一個新點子拿去檢驗，半年後反而大排長龍。"
+  ],
+  [
+   "pause",
+   800
   ],
   [
    "zh",
@@ -981,7 +989,43 @@
   ],
   [
    "zh",
-   "第九段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。"
+   "第九段，限時複述。把剛才那段短獨白，用英文，用自己的話說出來，同一個內容說三次，時間一次比一次短。第一次，二十秒，開始。"
+  ],
+  [
+   "pause",
+   20000
+  ],
+  [
+   "zh",
+   "第二次，十五秒，說得更順一點。"
+  ],
+  [
+   "pause",
+   15000
+  ],
+  [
+   "zh",
+   "最後一次，十秒，只說最重要的。"
+  ],
+  [
+   "pause",
+   10000
+  ],
+  [
+   "zh",
+   "聽我的示範。"
+  ],
+  [
+   "en",
+   "A gym was long thought to be failing. The owner saw that his old plan showed no measurable benefit, so he put each new idea to the test, and six months later he had a waiting list."
+  ],
+  [
+   "pause",
+   21240
+  ],
+  [
+   "zh",
+   "第十段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。"
   ],
   [
    "pause",
@@ -1041,11 +1085,11 @@
   ],
   [
    "zh",
-   "最後一次回想，我說中文，停六秒，你說英文。"
+   "最後一次回想。這次我用英文給你提示，聽懂意思，停六秒，直接說出詞塊。"
   ],
   [
-   "zh",
-   "沒有顯示出可測量的好處"
+   "en2",
+   "A study measured the results and found that nothing improved. What is the phrase?"
   ],
   [
    "pause",
@@ -1060,8 +1104,8 @@
    3200
   ],
   [
-   "zh",
-   "拿它來檢驗"
+   "en2",
+   "You have a new idea, and you try it to see whether it really works. What is the phrase?"
   ],
   [
    "pause",
@@ -1076,8 +1120,8 @@
    3200
   ],
   [
-   "zh",
-   "長期以來被認為是"
+   "en2",
+   "People believed something for a very long time. What is the phrase?"
   ],
   [
    "pause",

@@ -54,7 +54,8 @@
    "drill": {
     "cue_zh": "請說：這個方法長期被認為是最好的。",
     "answer_en": "This method was long thought to be the best."
-   }
+   },
+   "cue_en": "People believed something for a very long time. What is the phrase?"
   },
   {
    "en": "show no measurable benefit",
@@ -73,7 +74,8 @@
    "drill": {
     "cue_zh": "請說：這個新方法沒有顯示出可測量的好處。",
     "answer_en": "The new method shows no measurable benefit."
-   }
+   },
+   "cue_en": "A study measured the results and found that nothing improved. What is the phrase?"
   },
   {
    "en": "put it to the test",
@@ -92,7 +94,8 @@
    "drill": {
     "cue_zh": "請說：下週我們就來檢驗這個計畫。",
     "answer_en": "Next week we will put the plan to the test."
-   }
+   },
+   "cue_en": "You have a new idea, and you try it to see whether it really works. What is the phrase?"
   }
  ],
  "review": [
@@ -145,5 +148,20 @@
    "model_zh": "我會用真實的回饋來檢驗這個新課程。"
   }
  ],
- "closing_zh": "今天的小任務：找一個你長期相信的教學想法，用今天的句型，對自己說一遍：它長期被認為是甲，結果其實是乙。今天的三個詞塊，明天和三天後會再回來複習。明天是週四，加油。"
+ "closing_zh": "今天的小任務：找一個你長期相信的教學想法，用今天的句型，對自己說一遍：它長期被認為是甲，結果其實是乙。今天的三個詞塊，明天和三天後會再回來複習。明天是週四，加油。",
+ "story": {
+  "en": "Last week I visited a small gym that was long thought to be a failing business. The owner told me his old training plan could show no measurable benefit for beginners, so he decided to change it. Each week he writes down one new idea, and decides how to put it to the test with real clients. Six months later, the gym has a waiting list.",
+  "zh": "一間小健身房長期被認為快倒了。老闆發現舊計畫沒有可測量的好處，就每週把一個新點子拿去檢驗，半年後反而大排長龍。",
+  "questions": [
+   {
+    "q_en": "What was the gym long thought to be?",
+    "a_en": "A failing business."
+   },
+   {
+    "q_en": "What did the owner do with each new idea?",
+    "a_en": "He put it to the test with real clients."
+   }
+  ],
+  "retell_en": "A gym was long thought to be failing. The owner saw that his old plan showed no measurable benefit, so he put each new idea to the test, and six months later he had a waiting list."
+ }
 }

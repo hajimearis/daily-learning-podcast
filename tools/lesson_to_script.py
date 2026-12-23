@@ -28,7 +28,12 @@ Lesson JSON (all strings; zh = Traditional Chinese for the Taiwanese teacher voi
  "pattern": {"frame_en": "...", "explain_zh": "...", "examples": [ {"en": "...", "zh": "..."} ],
              "drills": [ {"cue_zh": "...", "answer_en": "..."} ]},                  # 2-4 drills
  "speak": [ {"situation_zh": "...", "model_en": "...", "model_zh": "..."} ],       # 2-3
- "closing_zh": "收尾：今天的小任務與預告"
+ "closing_zh": "收尾：今天的小任務與預告",
+ # design v2 (2026-12-23), write these every day:
+ "story": {"en": "60-90 word monologue that reuses ALL chunks in a new situation",
+           "zh": "一兩句中文大意", "questions": [{"q_en": "comprehension question", "a_en": "short model answer"}],   # 2 questions
+           "retell_en": "25-35 word model retelling, for the 20/15/10-second retelling rounds"},
+ # on each chunk also: "cue_en": "English paraphrase or situation that elicits the chunk" (used in the last recall round)
 }
 """
 import json
@@ -83,6 +88,16 @@ def validate(L):
     need(2 <= len(L["speak"]) <= 3, "need 2-3 speak prompts")
     for s in L["speak"]:
         need(s.get("situation_zh") and s.get("model_en") and s.get("model_zh"), f"bad speak {s}")
+    st = L.get("story")
+    if st:  # optional, but the daily routine should always write it (see PLAYBOOK, design v2)
+        need(st.get("en") and st.get("zh") and st.get("retell_en"), "story needs en, zh, retell_en")
+        need(1 <= len(st.get("questions", [])) <= 3, "story needs 1-3 questions")
+        for q_ in st["questions"]:
+            need(q_.get("q_en") and q_.get("a_en"), f"bad story question {q_}")
+        sw = st["en"].lower()
+        for c in L["chunks"]:
+            if c["en"].lower() not in sw:
+                print(f"warning: chunk '{c['en']}' not found verbatim in the story", file=sys.stderr)
     words = " ".join(line["en"] for line in L["passage"]).lower()
     for c in L["chunks"]:
         # only a warning: inflected forms ("shifts the focus") and placeholders (A, B) are fine
@@ -192,7 +207,7 @@ def build_queue(L):
     P(600)
 
     # 5. dialogue shadowing, meaning first
-    Z("第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。")
+    Z("第五段，回到對話。每一句我先說中文意思，再念：正常、很慢、再正常，中間有停頓，你跟著念。跟的時候注意節奏和重音，快的地方連在一起，不要一個字一個字念。")
     for line in L["passage"]:
         Z(line["zh"])
         P(500)
@@ -222,11 +237,27 @@ def build_queue(L):
         P(3500)
 
     # 7. recall round 2 (rotated order) before speaking
-    Z("第七段，第二次回想，順序換一下。")
-    recall([(i + 2) % n for i in range(n)], 6000)
+    if not L.get("story"):  # with a story, the story questions are the second retrieval round (keeps the episode near 25 min)
+        Z("第七段，第二次回想，順序換一下。")
+        recall([(i + 2) % n for i in range(n)], 6000)
     P(600)
 
     # 8. speaking
+    st = L.get("story")
+    if st:
+        # new context, same chunks: input + comprehension questions answered in English (meaning-focused strands)
+        Z("第七段，新的情境，同樣的詞塊。這是一小段短獨白，今天的詞塊會再出現一次。只要聽大意。")
+        P(600)
+        E(st["en"], "en2")
+        P(1500)
+        Z("接下來我用英文問你兩三個問題，停六秒，你用英文回答，說關鍵詞就可以，再聽示範答案。")
+        for qa in st["questions"]:
+            E(qa["q_en"])
+            P(5500)
+            E(qa["a_en"], "en2")
+            P(3000)
+        Z("中文大意是：" + st["zh"])
+        P(800)
     Z("第八段，換你開口。我給你一個情境，停十秒，你用英文說一說，說得不完整也沒關係。")
     for sp in L["speak"][:2]:
         Z(sp["situation_zh"])
@@ -238,8 +269,20 @@ def build_queue(L):
         E(sp["model_en"], "en-slow")
         P(shadow(sp["model_en"]))
 
+    # 8b. timed retelling, 4/3/2 style: same content, less time each round, so fluency rises
+    if st:
+        Z("第九段，限時複述。把剛才那段短獨白，用英文，用自己的話說出來，同一個內容說三次，時間一次比一次短。第一次，二十秒，開始。")
+        P(20000)
+        Z("第二次，十五秒，說得更順一點。")
+        P(15000)
+        Z("最後一次，十秒，只說最重要的。")
+        P(10000)
+        Z("聽我的示範。")
+        E(st["retell_en"])
+        P(shadow(st["retell_en"]))
+
     # 9. payoff: the dialogue once more at natural speed
-    Z("第九段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。")
+    Z(f"第{zh_num(10 if st else 9)}段，最後再聽一次整段對話，正常速度。注意，你是不是比一開始聽懂更多。")
     P(800)
     for line in L["passage"]:
         E(line["en"], voice_of(line["spk"]))
@@ -247,8 +290,17 @@ def build_queue(L):
     P(1500)
 
     # 10. final recall + take-away sentence + close
-    Z("最後一次回想，我說中文，停六秒，你說英文。")
-    recall([(i + 1) % n for i in range(n)], 6000)
+    if all(c.get("cue_en") for c in chunks):
+        # last round: English-only cues, so the learner stops translating from Chinese
+        Z("最後一次回想。這次我用英文給你提示，聽懂意思，停六秒，直接說出詞塊。")
+        for i in [(i + 1) % n for i in range(n)]:
+            E(chunks[i]["cue_en"], "en2")
+            P(6000)
+            E(chunks[i]["en"])
+            P(3200)
+    else:
+        Z("最後一次回想，我說中文，停六秒，你說英文。")
+        recall([(i + 1) % n for i in range(n)], 6000)
     take = pat["examples"][0]
     Z("今天帶走這一句。今天任何時候，走路、等紅燈，大聲說三次。")
     tri(take["en"])
@@ -275,7 +327,7 @@ def build_script(L):
     return dict(
         title=f"{L['date']} 英文課：{L['theme_zh']}",
         description=("通勤英文課。" + L["goal_zh"] + " 今日詞塊：" + "、".join(c["en"] for c in chunks)
-                     + "。流程：複習、聽對話、拆解詞塊、跟讀、回想、句型替換、開口練習、再聽一遍。"
+                     + "。流程：間隔複習、聽對話、拆解詞塊、跟讀、回想、句型替換、新情境短獨白與英文問答、開口練習、限時複述、再聽一遍、英文提示回想。"
                      "英文為美式發音，聽到停頓請出聲練習。"),
         pub=f"{L['date']}T07:00:00+08:00", queue=build_queue(L), **VOICE)
 
