@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-24",
+ "theme_zh": "別太早喊停，也別只看總數",
+ "goal_zh": "用英文說出：我們常低估它會有多好。",
+ "gist_question_zh": "三個話題，各提醒我們低估或看漏了什麼？",
+ "gist_answer_zh": "聊天比預期有趣，所以別太早結束；晶片出口管制要收緊；大盤的漲幅，其實大半來自少數幾檔大型股。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "A new report says strangers enjoy a chat more than they expect, so we should not cut it short.",
+   "zh": "一篇新報導說，陌生人聊天，比他們預期的更開心，所以不要太早結束。"
+  },
+  {
+   "spk": "B",
+   "en": "That is true. We tend to underestimate how good it will be.",
+   "zh": "沒錯。我們常低估它會有多好。"
+  },
+  {
+   "spk": "A",
+   "en": "On the news, Congress voted to tighten controls on chip exports.",
+   "zh": "新聞上說，國會投票要收緊晶片出口的管制。"
+  },
+  {
+   "spk": "B",
+   "en": "Chip stocks fell sharply on Tuesday. On Monday, six big stocks seemed to account for about three-quarters of the index's gain.",
+   "zh": "晶片股在週二大跌。週一的時候，六檔大型股，似乎佔了指數漲幅的大約四分之三。"
+  },
+  {
+   "spk": "A",
+   "en": "So a few names can move the whole market.",
+   "zh": "所以少數幾個名字，就能帶動整個市場。"
+  },
+  {
+   "spk": "B",
+   "en": "Yes, and that is why the chip news matters so much.",
+   "zh": "對，這就是晶片新聞這麼重要的原因。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "cut it short",
+   "zh": "提早結束它",
+   "note_zh": "意思是把一件事提早結束，像會議、聊天或旅行。「它」要放在中間，不能放在最後面。",
+   "examples": [
+    {
+     "en": "The meeting was boring, so the manager cut it short.",
+     "zh": "會議很無聊，所以經理提早結束了它。"
+    },
+    {
+     "en": "Rain forced us to cut the game short.",
+     "zh": "下雨讓我們不得不提早結束比賽。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：天氣太熱，所以老師提早結束了它。",
+    "answer_en": "It was too hot, so the teacher cut it short."
+   },
+   "cue_en": "You end an activity earlier than planned. What is the phrase?"
+  },
+  {
+   "en": "account for about three-quarters of",
+   "zh": "佔了大約四分之三",
+   "note_zh": "後面接比例，再接介系詞和整體。主詞是部分，整體放在最後。口語也常把四分之三，換成大部分。",
+   "examples": [
+    {
+     "en": "Rent and food account for about three-quarters of her monthly budget.",
+     "zh": "房租和伙食，佔了她每月預算的大約四分之三。"
+    },
+    {
+     "en": "Three players account for about three-quarters of our team's points.",
+     "zh": "三名球員，佔了我們球隊大約四分之三的得分。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：兩個班級佔了大約四分之三的報名人數。",
+    "answer_en": "Two classes account for about three-quarters of the sign-ups."
+   },
+   "cue_en": "One small part makes up most of the total. What is the phrase?"
+  },
+  {
+   "en": "tighten controls on",
+   "zh": "收緊對…的管制",
+   "note_zh": "管制這個字，通常用複數。後面接被管制的對象，像出口、借用或支出。相反的說法是放鬆管制。",
+   "examples": [
+    {
+     "en": "The school decided to tighten controls on equipment borrowing.",
+     "zh": "學校決定收緊對器材借用的管理。"
+    },
+    {
+     "en": "Some countries want to tighten controls on chip exports.",
+     "zh": "有些國家想收緊對晶片出口的管制。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：學校要收緊對器材借用的管理。",
+    "answer_en": "The school will tighten controls on equipment borrowing."
+   },
+   "cue_en": "You make the rules stricter for something. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "視情況需要再升息",
+   "en": "raise rates as conditions warrant",
+   "from": "2026-12-21",
+   "gap_days": 3
+  },
+  {
+   "zh": "檢視…的落後效應",
+   "en": "examine the lagged effects of",
+   "from": "2026-12-21",
+   "gap_days": 3
+  },
+  {
+   "zh": "長期以來被認為是",
+   "en": "long thought to be",
+   "from": "2026-12-23",
+   "gap_days": 1
+  },
+  {
+   "zh": "沒有顯示出可測量的好處",
+   "en": "show no measurable benefit",
+   "from": "2026-12-23",
+   "gap_days": 1
+  }
+ ],
+ "pattern": {
+  "frame_en": "We tend to underestimate how good it will be.",
+  "explain_zh": "這個句型用來說：我們常常低估某件事。中間放形容詞，後面接它會是。把好換成別的形容詞，就能說出各種想法。",
+  "examples": [
+   {
+    "en": "We tend to underestimate how tired we will be after a long trip.",
+    "zh": "我們常低估長途旅行之後會有多累。"
+   },
+   {
+    "en": "Beginners tend to underestimate how hard the balance drill will be.",
+    "zh": "初學者常低估這個平衡練習會有多難。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "我們常低估這個動作會有多難。",
+    "answer_en": "We tend to underestimate how hard this move will be."
+   },
+   {
+    "cue_zh": "我們常低估這堂課會有多有趣。",
+    "answer_en": "We tend to underestimate how fun this class will be."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課後，你想跟外籍同事說：我們常低估一場長練習會有多好玩。",
+   "model_en": "We tend to underestimate how fun a long practice will be.",
+   "model_zh": "我們常低估一場長練習會有多好玩。"
+  },
+  {
+   "situation_zh": "工作坊時，學員有點累，你想說：我不想提早結束它。另外，你要收緊器材借用的管理。",
+   "model_en": "The group is tired, but I do not want to cut it short. Next time, I will tighten controls on equipment borrowing.",
+   "model_zh": "學員有點累，但我不想提早結束它。下次，我會收緊器材借用的管理。"
+  }
+ ],
+ "closing_zh": "今天的小任務：找一件你常常想提早結束的事，多撐五分鐘，再用今天的句型對自己說：我們常低估它會有多好。今天的三個詞塊，明天和三天後會再回來複習。明天是週五，加油。",
+ "story": {
+  "en": "Last Friday, my class felt tired, so I almost decided to cut it short. But we kept going, and the students loved it. Later I checked the sign-in sheet. Three students account for about three-quarters of the extra practice time. Next term, I will tighten controls on who borrows the balls, so every group gets a fair turn. We tend to underestimate how much a few more minutes can change a class.",
+  "zh": "週五班上有點累，我差點提早結束，但繼續下去，學生反而很喜歡。我也發現，三名學生佔了大部分的額外練習時間，所以下學期要收緊器材借用的管理。",
+  "questions": [
+   {
+    "q_en": "Why did the teacher almost cut the class short?",
+    "a_en": "Because the class felt tired."
+   },
+   {
+    "q_en": "What will the teacher tighten controls on?",
+    "a_en": "Who borrows the balls."
+   }
+  ],
+  "retell_en": "My class felt tired and I almost cut it short, but we kept going. Three students account for about three-quarters of the extra time, so I will tighten controls on borrowing balls."
+ }
+}
