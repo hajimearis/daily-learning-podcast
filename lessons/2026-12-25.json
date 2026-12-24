@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-25",
+ "theme_zh": "以為到了終點，其實只是前廳",
+ "goal_zh": "用英文說出：看起來像終點的，其實只是前廳。",
+ "gist_question_zh": "三個話題，各有什麼出乎意料的地方？",
+ "gist_answer_zh": "埃及金字塔裡，以前以為是墓室的房間，其實只是前廳；品牌開始離開人工智慧廣告，借重真人；零碎的短時間運動，累積起來也可能和健康有關。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Big news from Egypt. What looked like the final room was really just the front hall of the tomb.",
+   "zh": "埃及有大新聞。看起來像最後一間的房間，其實只是墓室的前廳。"
+  },
+  {
+   "spk": "B",
+   "en": "Wow. For about one hundred ninety years, people missed the real chamber behind it.",
+   "zh": "哇。大約一百九十年來，大家都漏掉了它後面真正的墓室。"
+  },
+  {
+   "spk": "A",
+   "en": "Here is one for your class. A study says exercise in short bursts, even two minutes a day, may be linked to a lower risk of dementia.",
+   "zh": "還有一則跟你的課有關。有研究說，一小段一小段的運動，就算每天兩分鐘，可能和失智風險較低有關。"
+  },
+  {
+   "spk": "B",
+   "en": "Nice. So a little really does count.",
+   "zh": "不錯。所以一點點，真的有算。"
+  },
+  {
+   "spk": "A",
+   "en": "And in marketing, many brands now move away from AI ads and lean on real people instead.",
+   "zh": "在行銷上，很多品牌現在不再用人工智慧廣告，改成借重真人。"
+  },
+  {
+   "spk": "B",
+   "en": "That makes sense. People trust a real face, and a real coach.",
+   "zh": "有道理。人們信任真實的臉，也信任真實的教練。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "lean on",
+   "zh": "依靠、借重",
+   "note_zh": "後面接人或資源，意思是在需要的時候，借他的力。比「仰賴」更口語，也輕一點。",
+   "examples": [
+    {
+     "en": "Many new teachers lean on their mentors in the first year.",
+     "zh": "很多新老師，第一年都會依靠他們的前輩。"
+    },
+    {
+     "en": "The brand leans on real customers in its ads.",
+     "zh": "這個品牌在廣告裡，借重真實的顧客。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這間店很依靠老顧客。",
+    "answer_en": "The shop leans on its regular customers."
+   },
+   "cue_en": "You rely on someone for help and support. What is the phrase?"
+  },
+  {
+   "en": "in short bursts",
+   "zh": "一小段一小段地",
+   "note_zh": "「陣」是短短的一陣，這個詞塊裡的名詞要用複數，可以用在運動、工作、說話，意思是用很多段短時間完成，而不是一次做很久。",
+   "examples": [
+    {
+     "en": "I study in short bursts between classes.",
+     "zh": "我在兩堂課之間，一小段一小段地讀書。"
+    },
+    {
+     "en": "The kids sprinted in short bursts, then walked to recover.",
+     "zh": "孩子們一小段一小段地衝刺，再用走的恢復。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我們把練習分成一小段一小段來做。",
+    "answer_en": "We do the practice in short bursts."
+   },
+   "cue_en": "You do something in many very short, quick periods. What is the phrase?"
+  },
+  {
+   "en": "move away from",
+   "zh": "逐漸不再採用",
+   "note_zh": "後面接原本的做法或方向，可以接名詞，也可以接動詞的進行式。重點是慢慢離開，不一定是立刻停掉。",
+   "examples": [
+    {
+     "en": "Our school is moving away from long lectures.",
+     "zh": "我們學校正逐漸不再用長篇講課。"
+    },
+    {
+     "en": "The store moved away from plastic bags last year.",
+     "zh": "這間店去年開始不再用塑膠袋。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：這間店正逐漸不再用塑膠袋。",
+    "answer_en": "The store is moving away from plastic bags."
+   },
+   "cue_en": "You slowly stop using an old method. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "讓某人發聲、讓想法被聽見",
+   "en": "give voice to",
+   "from": "2026-12-18",
+   "gap_days": 7
+  },
+  {
+   "zh": "把焦點從 A 轉到 B",
+   "en": "shift the focus from A to B",
+   "from": "2026-12-18",
+   "gap_days": 7
+  },
+  {
+   "zh": "說一套，做一套",
+   "en": "say one thing and do another",
+   "from": "2026-12-22",
+   "gap_days": 3
+  },
+  {
+   "zh": "從一波賣壓中反彈",
+   "en": "rebound from a sell-off",
+   "from": "2026-12-22",
+   "gap_days": 3
+  }
+ ],
+ "pattern": {
+  "frame_en": "What looked like the final room was really just the front hall.",
+  "explain_zh": "這個句型用來說：看起來是結果的，其實只是過程。前面放你以為的，後面放真正的樣子。把房間和前廳，換成別的名詞，就能說出很多想法。",
+  "examples": [
+   {
+    "en": "What looked like laziness was really just tiredness.",
+    "zh": "看起來像偷懶的，其實只是累了。"
+   },
+   {
+    "en": "What looked like a failure was really just a warm-up.",
+    "zh": "看起來像失敗的，其實只是暖身。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "看起來像終點的，其實只是起點。",
+    "answer_en": "What looked like the end was really just the start."
+   },
+   {
+    "cue_zh": "看起來像混亂的，其實只是暖身。",
+    "answer_en": "What looked like chaos was really just a warm-up."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課上，你想跟外籍同事說：我把課分成一小段一小段，因為看起來沒精神的學生，其實只是還沒熱起來。",
+   "model_en": "I teach in short bursts, because what looked like low energy was really just a slow warm-up.",
+   "model_zh": "我把課分成一小段一小段，因為看起來沒精神，其實只是還沒熱起來。"
+  },
+  {
+   "situation_zh": "談品牌時，你想說：我們正逐漸不再用華麗的廣告，改成借重真實的學員故事。",
+   "model_en": "We are moving away from flashy ads, and we lean on real student stories.",
+   "model_zh": "我們正逐漸不再用華麗的廣告，改成借重真實的學員故事。"
+  }
+ ],
+ "closing_zh": "今天的小任務：這週最後一天，用今天的三個詞塊，自己錄三十秒英文自述，說說這週你上過的一堂課。範例在頁面上，這是自我檢查，不用給任何人聽。明天是週六，好好休息。",
+ "story": {
+  "en": "Last month, I helped a friend's small yoga studio with its holiday posts. At first, she wanted to use AI photos. I suggested she move away from them and lean on real students instead. We filmed ten-second clips in short bursts. What looked like a boring clip was really the most shared post of the month. I think people lean on faces they can trust.",
+  "zh": "上個月我幫朋友的小瑜伽教室做節慶貼文。她原本想用人工智慧的照片，我建議改成借重真實的學員，錄十秒的短片。看起來很普通的一支，反而是當月被分享最多的。",
+  "questions": [
+   {
+    "q_en": "What did the owner want to use at first?",
+    "a_en": "AI photos."
+   },
+   {
+    "q_en": "How long was each clip?",
+    "a_en": "Ten seconds."
+   }
+  ],
+  "retell_en": "I helped a studio move away from AI photos and lean on real students. We filmed short clips in short bursts, and what looked like a boring clip was really the most shared post."
+ }
+}
