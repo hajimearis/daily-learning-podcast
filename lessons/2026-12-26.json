@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-26",
+ "theme_zh": "選擇：多數人選簡單，少數人選難",
+ "goal_zh": "用英文說出：多數人選了簡單的，但有幾個人選了困難的。",
+ "gist_question_zh": "三個話題，各自在談什麼選擇？",
+ "gist_answer_zh": "狒狒實驗裡，多數選簡單的任務，少數選難的；癌症關懷中心用設計，讓人覺得自在；歐洲央行選擇升息，想把通膨控制住。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you read about the baboon study? Most of them chose the easy task, but two chose the hard one.",
+   "zh": "你看到那個狒狒的研究了嗎？大多數選了簡單的任務，但有兩隻選了困難的。"
+  },
+  {
+   "spk": "B",
+   "en": "Interesting. So some animals opt for a challenge, even when an easy reward is available.",
+   "zh": "有意思。所以有些動物會選擇挑戰，就算有簡單的獎勵可拿。"
+  },
+  {
+   "spk": "A",
+   "en": "Yes. And here is a design story. A cancer care center wants every visitor to feel at home.",
+   "zh": "對。還有一則設計的新聞。一間癌症關懷中心，希望每位訪客都覺得自在。"
+  },
+  {
+   "spk": "B",
+   "en": "That is a lovely goal. A warm welcome and a view of nature can help people feel at home.",
+   "zh": "這個目標很棒。溫暖的迎接，加上能看到自然的窗景，可以幫助人們覺得自在。"
+  },
+  {
+   "spk": "A",
+   "en": "One more. The European Central Bank raised its rates by a quarter point to keep inflation in check.",
+   "zh": "再一則。歐洲央行升息零點二五個百分點，想把通膨控制住。"
+  },
+  {
+   "spk": "B",
+   "en": "That makes sense. But higher rates can also slow growth, so it is not an easy choice.",
+   "zh": "有道理。不過利率變高，也可能拖慢成長，所以這不是一個簡單的選擇。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "opt for",
+   "zh": "選擇（某個選項）",
+   "note_zh": "後面直接接你選的那一個，比「選」稍微正式一點。點餐、選方案、選做法，都能用。",
+   "examples": [
+    {
+     "en": "Most customers opt for the cheaper plan.",
+     "zh": "大多數顧客選擇比較便宜的方案。"
+    },
+    {
+     "en": "I usually opt for walking when the weather is nice.",
+     "zh": "天氣好的時候，我通常選擇走路。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我通常選擇走路上班。",
+    "answer_en": "I usually opt for walking to work."
+   },
+   "cue_en": "You choose one option from several. What is the phrase?"
+  },
+  {
+   "en": "feel at home",
+   "zh": "覺得自在、像在家一樣",
+   "note_zh": "不是真的在家，而是在陌生的地方，也覺得放鬆、被接納。前面常加「讓某人」，意思是主人用心招待，讓客人放鬆。",
+   "examples": [
+    {
+     "en": "The new coach made me feel at home on the first day.",
+     "zh": "新教練讓我第一天就覺得自在。"
+    },
+    {
+     "en": "I want every student to feel at home in my class.",
+     "zh": "我希望每位學生，在我的課堂上都覺得自在。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：我希望每位學員都覺得自在。",
+    "answer_en": "I want every student to feel at home."
+   },
+   "cue_en": "You feel comfortable and welcome, as if you were in your own house. What is the phrase?"
+  },
+  {
+   "en": "keep inflation in check",
+   "zh": "把通膨控制住",
+   "note_zh": "這是新聞和商業英文裡的固定說法。「控制在範圍內」的意思，名詞也能換成成本、開銷，用法很廣。",
+   "examples": [
+    {
+     "en": "The central bank raised rates to keep inflation in check.",
+     "zh": "央行升息，想把通膨控制住。"
+    },
+    {
+     "en": "We need to keep costs in check this year.",
+     "zh": "我們今年需要把成本控制住。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：央行想把通膨控制住。",
+    "answer_en": "The central bank wants to keep inflation in check."
+   },
+   "cue_en": "You stop prices from rising too fast. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "是…的強力預測因子",
+   "en": "be a strong predictor of",
+   "from": "2026-12-19",
+   "gap_days": 7
+  },
+  {
+   "zh": "升息一碼",
+   "en": "raise rates by a quarter point",
+   "from": "2026-12-19",
+   "gap_days": 7
+  },
+  {
+   "zh": "長期以來被認為是",
+   "en": "long thought to be",
+   "from": "2026-12-23",
+   "gap_days": 3
+  },
+  {
+   "zh": "沒有顯示出可測量的好處",
+   "en": "show no measurable benefit",
+   "from": "2026-12-23",
+   "gap_days": 3
+  }
+ ],
+ "pattern": {
+  "frame_en": "Most of them chose the easy task, but a few chose the hard one.",
+  "explain_zh": "這個句型用來說：大多數人做了一種選擇，少數人不一樣。前面說多數人選了什麼，後面轉折，說少數人選了什麼。換掉名詞，就能描述一群人的不同選擇。",
+  "examples": [
+   {
+    "en": "Most students ran the short route, but a few ran the long one.",
+    "zh": "多數學生跑短路線，但有幾個跑長路線。"
+   },
+   {
+    "en": "Most shops raised prices, but a few kept them the same.",
+    "zh": "多數店家漲價了，但有幾家維持不變。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "大多數學員選了簡單版，但有幾個選了進階版。",
+    "answer_en": "Most students chose the easy version, but a few chose the advanced one."
+   },
+   {
+    "cue_zh": "大多數店家漲價了，但有幾家沒有。",
+    "answer_en": "Most shops raised prices, but a few did not."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課上，你想跟外籍同事說：大多數學生選簡單版，但有幾個選進階版，我讓他們自己決定。",
+   "model_en": "Most students opt for the easy version, but a few opt for the advanced one, and I let them decide.",
+   "model_zh": "大多數學生選簡單版，但有幾個選進階版，我讓他們自己決定。"
+  },
+  {
+   "situation_zh": "空間動力工作坊，你想說：我希望每位學員一走進教室，就覺得自在。",
+   "model_en": "I want every participant to feel at home the moment they walk in.",
+   "model_zh": "我希望每位學員一走進教室，就覺得自在。"
+  },
+  {
+   "situation_zh": "和外籍朋友聊物價，你想說：央行想把通膨控制住，所以貸款變貴了。",
+   "model_en": "Central banks want to keep inflation in check, so loans are getting more expensive.",
+   "model_zh": "央行想把通膨控制住，所以貸款變貴了。"
+  }
+ ],
+ "closing_zh": "今天的小任務：今天找一個機會，用英文大聲說一句，你今天選擇了什麼，例如午餐。說出來就好，不用給任何人聽。明天是週日，頁面上有本週測驗，休息時做一下。",
+ "story": {
+  "en": "Last month, I visited a small gym in my town. The owner wants every new member to feel at home, so she added plants and a big window. Most members opt for the easy class, but a few opt for the hard one, and she lets them. She told me, with a smile, that a central bank tries to keep inflation in check, and she tries to keep her classes fun and her prices steady.",
+  "zh": "上個月我去鎮上一間小健身房。老闆希望新會員覺得自在，所以放了植物和大窗。多數人選簡單的課，少數選難的，她都讓他們選。她笑說，央行控制通膨，她則讓課程有趣、價格穩定。",
+  "questions": [
+   {
+    "q_en": "What did the owner add to help members feel at home?",
+    "a_en": "Plants and a big window."
+   },
+   {
+    "q_en": "Which class do most members opt for?",
+    "a_en": "The easy class."
+   }
+  ],
+  "retell_en": "A gym owner wants every member to feel at home. Most opt for the easy class, but a few opt for the hard one. She keeps her prices steady, just like a central bank."
+ }
+}
