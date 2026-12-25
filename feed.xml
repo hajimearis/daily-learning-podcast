@@ -6,7 +6,7 @@
     <atom:link href="https://hajimearis.github.io/daily-learning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:04:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:29:25 +0000</lastBuildDate>
     <itunes:author>陳俊源</itunes:author>
     <itunes:summary>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</itunes:summary>
     <itunes:image href="https://hajimearis.github.io/daily-learning-podcast/cover.png"/>
@@ -21,6 +21,16 @@
       <pubDate>Fri, 25 Dec 2026 07:01:00 +0800</pubDate>
       <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-25-knowledge.mp3" length="6454692" type="audio/mpeg"/>
       <itunes:duration>00:08:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-25 英文課：以為到了終點，其實只是前廳</title>
+      <description>通勤英文課。用英文說出：看起來像終點的，其實只是前廳。 今日詞塊：lean on、in short bursts、move away from。流程：間隔複習、聽對話、拆解詞塊、跟讀、回想、句型替換、新情境短獨白與英文問答、開口練習、限時複述、再聽一遍、英文提示回想。英文為美式發音，聽到停頓請出聲練習。</description>
+      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
+      <guid isPermaLink="false">2026-12-25-english</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-25-english.mp3" length="17319541" type="audio/mpeg"/>
+      <itunes:duration>00:24:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
