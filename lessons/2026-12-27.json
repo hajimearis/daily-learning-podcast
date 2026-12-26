@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-27",
+ "theme_zh": "感覺輕鬆，不一定有效",
+ "goal_zh": "用英文說出：重讀感覺輕鬆，但考自己更有效。",
+ "gist_question_zh": "三個話題，各自提到什麼做法或現象？",
+ "gist_answer_zh": "第一，讀書用考自己最有效；第二，氣候變遷讓世界盃球員更可能遇到危險高溫；第三，太像人工做出來的品牌，會讓消費者失去興趣。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you read about the study on revision? The best way to study was to test yourself on the material.",
+   "zh": "你看到那個讀書方法的研究了嗎？最有效的方法，是用教材來考考自己。"
+  },
+  {
+   "spk": "B",
+   "en": "Interesting. Rereading feels easy, but testing yourself works better. I should tell my students.",
+   "zh": "有意思。重讀感覺輕鬆，但考自己更有效。我該告訴我的學生。"
+  },
+  {
+   "spk": "A",
+   "en": "Yes. And here is a weather story. Researchers say climate change made it far more likely that players faced dangerous heat at the World Cup.",
+   "zh": "對。還有一則天氣的新聞。研究者說，氣候變遷讓世界盃的球員，更可能遇到危險的高溫。"
+  },
+  {
+   "spk": "B",
+   "en": "That makes sense. I always check the heat before a long outdoor class.",
+   "zh": "有道理。上長時間的戶外課之前，我一定會先看氣溫。"
+  },
+  {
+   "spk": "A",
+   "en": "One more. A survey says many shoppers lose interest in brands that feel too AI-generated.",
+   "zh": "再一則。有一份調查說，很多消費者，會對感覺太像人工智慧做出來的品牌失去興趣。"
+  },
+  {
+   "spk": "B",
+   "en": "So being real matters. Fast content feels easy, but real stories work better.",
+   "zh": "所以真實很重要。快速做出來的內容感覺輕鬆，但真實的故事更有效。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "test yourself on",
+   "zh": "用…來考考自己",
+   "note_zh": "後面接你要考自己的內容，例如單字、規則、食譜。想說自我測驗，這個說法很自然。",
+   "examples": [
+    {
+     "en": "Before the quiz, test yourself on the key words.",
+     "zh": "小考之前，先用關鍵單字考考自己。"
+    },
+    {
+     "en": "I ask my students to test themselves on the rules.",
+     "zh": "我請學生用規則考考自己。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：考試前，先用這些單字考考自己。",
+    "answer_en": "Before the exam, test yourself on these words."
+   },
+   "cue_en": "You quiz yourself on what you are learning. What is the phrase?"
+  },
+  {
+   "en": "make it far more likely",
+   "zh": "讓…的可能性大增",
+   "note_zh": "後面常接 that 加一個句子。far 也可以換成 much。新聞和報告常用，意思是更可能發生，不是一定會發生。",
+   "examples": [
+    {
+     "en": "Staying up late can make it far more likely that you get hurt.",
+     "zh": "熬夜，會讓你更可能受傷。"
+    },
+    {
+     "en": "Clear rules make it far more likely that students will join in.",
+     "zh": "清楚的規則，讓學生更可能參與。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：熱天氣，讓人更可能覺得累。",
+    "answer_en": "Hot weather can make it far more likely that people feel tired."
+   },
+   "cue_en": "Something raises the chance that another thing happens. What is the phrase?"
+  },
+  {
+   "en": "lose interest in",
+   "zh": "對…失去興趣",
+   "note_zh": "後面接名詞。不是突然討厭，而是慢慢不再在意。學生、顧客、讀者都能當主詞。",
+   "examples": [
+    {
+     "en": "Students lose interest in a lesson that is too easy.",
+     "zh": "學生會對太簡單的課失去興趣。"
+    },
+    {
+     "en": "Customers lose interest in a brand that never changes.",
+     "zh": "顧客會對一成不變的品牌失去興趣。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：孩子很快就對這個遊戲失去興趣。",
+    "answer_en": "The kids quickly lose interest in this game."
+   },
+   "cue_en": "You slowly stop caring about something. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "提早結束它",
+   "en": "cut it short",
+   "from": "2026-12-24",
+   "gap_days": 3
+  },
+  {
+   "zh": "沒有顯示出可測量的好處",
+   "en": "show no measurable benefit",
+   "from": "2026-12-23",
+   "gap_days": 4
+  },
+  {
+   "zh": "建立在小樣本上",
+   "en": "be based on a small sample",
+   "from": "2026-12-21",
+   "gap_days": 6
+  },
+  {
+   "zh": "視情況需要再升息",
+   "en": "raise rates as conditions warrant",
+   "from": "2026-12-21",
+   "gap_days": 6
+  },
+  {
+   "zh": "檢視…的落後效應",
+   "en": "examine the lagged effects of",
+   "from": "2026-12-21",
+   "gap_days": 6
+  },
+  {
+   "zh": "說一套，做一套",
+   "en": "say one thing and do another",
+   "from": "2026-12-22",
+   "gap_days": 5
+  },
+  {
+   "zh": "從一波賣壓中反彈",
+   "en": "rebound from a sell-off",
+   "from": "2026-12-22",
+   "gap_days": 5
+  },
+  {
+   "zh": "依靠、借重",
+   "en": "lean on",
+   "from": "2026-12-25",
+   "gap_days": 2
+  }
+ ],
+ "pattern": {
+  "frame_en": "Rereading feels easy, but testing yourself works better.",
+  "explain_zh": "這個句型用來說：某個做法感覺輕鬆，但另一個做法才真的有效。前面說感覺輕鬆的，用 but 轉折，後面說更有效的。換掉動詞，就能比較兩種做法。",
+  "examples": [
+   {
+    "en": "Running alone feels easy, but running with a friend works better.",
+    "zh": "一個人跑感覺輕鬆，但和朋友一起跑更有效。"
+   },
+   {
+    "en": "Waiting feels safe, but trying works better.",
+    "zh": "等待感覺安全，但嘗試更有效。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "看影片感覺很輕鬆，但實際練習更有效。",
+    "answer_en": "Watching videos feels easy, but practicing works better."
+   },
+   {
+    "cue_zh": "背單字感覺很輕鬆，但開口說更有效。",
+    "answer_en": "Memorizing words feels easy, but speaking works better."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課前，你想對外籍同事說：我請學生用規則考考自己，感覺沒那麼輕鬆，但更有效。",
+   "model_en": "I ask my students to test themselves on the rules. It feels harder, but it works better.",
+   "model_zh": "我請學生用規則考考自己。感覺比較難，但更有效。"
+  },
+  {
+   "situation_zh": "品牌經營，你想說：如果貼文太像廣告，讀者很快就會對它失去興趣。",
+   "model_en": "If a post sounds too much like an ad, readers lose interest in it quickly.",
+   "model_zh": "如果貼文聽起來太像廣告，讀者很快就會對它失去興趣。"
+  },
+  {
+   "situation_zh": "和外籍朋友聊天氣，你想說：天氣很熱的時候，學生更可能覺得頭暈，所以我把課移到樹蔭下。",
+   "model_en": "Hot weather can make it far more likely that students feel dizzy, so I move the class to the shade.",
+   "model_zh": "天氣很熱的時候，學生更可能覺得頭暈，所以我把課移到樹蔭下。"
+  }
+ ],
+ "closing_zh": "今天的小任務：學完一個東西之後，闔上筆記，用英文大聲說一句：重讀感覺輕鬆，但考自己更有效。然後真的考自己三個詞塊。今天是週日，頁面上有本週測驗，休息時做一下。明天見。",
+ "story": {
+  "en": "My cousin teaches a small cooking class. Her rule is simple: after each lesson, test yourself on the recipe without looking at your notes. Students sometimes lose interest in a class that feels too easy, so she adds a small challenge every week. She also keeps the room cool, because a hot kitchen can make it far more likely that people get tired. Rereading feels easy, but she says testing yourself works better.",
+  "zh": "我表姊開了一間小烹飪班。她的規則：每堂課後，不看筆記，用食譜考考自己。學生對太簡單的課會失去興趣，所以她每週加小挑戰。她也讓教室涼爽，因為太熱的廚房，更容易讓人疲倦。",
+  "questions": [
+   {
+    "q_en": "What is her rule after each lesson?",
+    "a_en": "Test yourself on the recipe."
+   },
+   {
+    "q_en": "Why does she keep the room cool?",
+    "a_en": "A hot kitchen can make people tired."
+   }
+  ],
+  "retell_en": "A cooking teacher asks her students to test themselves on the recipe. She adds small challenges so they do not lose interest, and she keeps the room cool. Testing works better than rereading."
+ }
+}
