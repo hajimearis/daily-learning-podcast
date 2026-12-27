@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-28",
+ "theme_zh": "還太早下結論，但值得觀察",
+ "goal_zh": "用英文說出：現在還很難說這個方法是否有效。",
+ "gist_question_zh": "三個話題，各自提到什麼研究或消息？",
+ "gist_answer_zh": "第一，一小段運動之後，和記憶有關的腦區變得更活躍；第二，智慧的思考，可能更受情境影響，而不是文化；第三，日本央行升息零點二五個百分點。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you see the exercise study? Just twenty minutes on a bike changed brain activity.",
+   "zh": "你看到那個運動的研究了嗎？只是騎二十分鐘的車，就改變了腦部的活動。"
+  },
+  {
+   "spk": "B",
+   "en": "Wow. A short bout of exercise might help the brain? It is too early to say whether students will remember more.",
+   "zh": "哇。一小段運動，可能對大腦有幫助？現在還很難說，學生是否會記得更多。"
+  },
+  {
+   "spk": "A",
+   "en": "Right. Another study says wise thinking can be shaped more by the situation than by culture.",
+   "zh": "對。還有另一個研究說，智慧的思考，可能更受情境影響，而不是文化。"
+  },
+  {
+   "spk": "B",
+   "en": "That fits my classes. The same student acts differently in a quiet gym and on a noisy field.",
+   "zh": "這很符合我的課。同一個學生，在安靜的體育館和吵鬧的操場，表現不一樣。"
+  },
+  {
+   "spk": "A",
+   "en": "One more. Japan's central bank voted to raise rates by a quarter point, the highest level in over thirty years.",
+   "zh": "再一則。日本央行投票決定升息零點二五個百分點，利率是三十多年來的最高。"
+  },
+  {
+   "spk": "B",
+   "en": "So prices are still a worry there. I will keep watching.",
+   "zh": "所以那邊的物價還是讓人擔心。我會繼續觀察。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "a short bout of exercise",
+   "zh": "一小段運動",
+   "note_zh": "指一次時間不長的運動，常見於健康與運動的新聞。形容短短一回合的做法，很自然。",
+   "examples": [
+    {
+     "en": "A short bout of exercise can lift your mood before class.",
+     "zh": "一小段運動，能在上課前提振心情。"
+    },
+    {
+     "en": "Even a short bout of exercise is better than sitting all day.",
+     "zh": "即使只是一小段運動，也比整天坐著好。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：上課前先做一小段運動，學生會比較清醒。",
+    "answer_en": "A short bout of exercise before class keeps students more alert."
+   },
+   "cue_en": "A brief period of exercise, not a long workout. What is the phrase?"
+  },
+  {
+   "en": "be shaped more by",
+   "zh": "更受…的影響、塑造",
+   "note_zh": "後面先接一個影響因素，再用 than by 帶出另一個。常和 can 連用，表示可能，不是一定。",
+   "examples": [
+    {
+     "en": "Our habits can be shaped more by our surroundings than by willpower.",
+     "zh": "我們的習慣，可能更受環境影響，而不是意志力。"
+    },
+    {
+     "en": "A team's mood can be shaped more by the coach than by the score.",
+     "zh": "球隊的氣氛，可能更受教練影響，而不是比分。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：學生的表現，可能更受教室氣氛影響，而不是能力。",
+    "answer_en": "Student performance can be shaped more by the classroom mood than by ability."
+   },
+   "cue_en": "One factor has a bigger influence than another factor. What is the phrase?"
+  },
+  {
+   "en": "raise rates by a quarter point",
+   "zh": "升息零點二五個百分點（一碼）",
+   "note_zh": "央行新聞常用，零點二五個百分點，常說一碼。把動詞換成降息，就能說降息一碼。",
+   "examples": [
+    {
+     "en": "The bank may raise rates by a quarter point next spring.",
+     "zh": "銀行明年春天，可能升息一碼。"
+    },
+    {
+     "en": "Some analysts expect the bank to raise rates by a quarter point again.",
+     "zh": "有些分析師預期，這家銀行會再升息一碼。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：央行決定升息一碼。",
+    "answer_en": "The central bank decided to raise rates by a quarter point."
+   },
+   "cue_en": "A central bank makes borrowing a little more expensive. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "視情況需要再升息",
+   "en": "raise rates as conditions warrant",
+   "from": "2026-12-21",
+   "gap_days": 7
+  },
+  {
+   "zh": "檢視…的落後效應",
+   "en": "examine the lagged effects of",
+   "from": "2026-12-21",
+   "gap_days": 7
+  },
+  {
+   "zh": "依靠、借重",
+   "en": "lean on",
+   "from": "2026-12-25",
+   "gap_days": 3
+  },
+  {
+   "zh": "一小段一小段地",
+   "en": "in short bursts",
+   "from": "2026-12-25",
+   "gap_days": 3
+  }
+ ],
+ "pattern": {
+  "frame_en": "It is too early to say whether the change will help.",
+  "explain_zh": "這個句型用來說：現在證據還不夠，還不能下結論。前面的部分固定不變，後面用是否帶出你還不確定的事。研究、新聞和教學討論都很常用。",
+  "examples": [
+   {
+    "en": "It is too early to say whether the new rule will work.",
+    "zh": "現在還很難說，新規則是否有效。"
+   },
+   {
+    "en": "It is too early to say whether prices will keep rising.",
+    "zh": "現在還很難說，物價是否會繼續上漲。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "現在還很難說，這個方法是否適合所有學生。",
+    "answer_en": "It is too early to say whether this method suits every student."
+   },
+   {
+    "cue_zh": "現在還很難說，天氣是否會改變我們的計畫。",
+    "answer_en": "It is too early to say whether the weather will change our plan."
+   },
+   {
+    "cue_zh": "現在還很難說，升息是否會讓物價降下來。",
+    "answer_en": "It is too early to say whether higher rates will bring prices down."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課後，你想對外籍同事說：學生在一小段運動之後，看起來更專注，但現在還很難說這是不是原因。",
+   "model_en": "Students look more focused after a short bout of exercise, but it is too early to say whether that is the reason.",
+   "model_zh": "學生在一小段運動之後，看起來更專注，但現在還很難說這是不是原因。"
+  },
+  {
+   "situation_zh": "和外籍朋友聊新聞，你想說：日本央行升息一碼，現在還很難說物價是否會降下來。",
+   "model_en": "Japan's central bank voted to raise rates by a quarter point. It is too early to say whether prices will come down.",
+   "model_zh": "日本央行投票決定升息一碼。現在還很難說，物價是否會降下來。"
+  }
+ ],
+ "closing_zh": "今天的小任務：下次想到一個新做法的時候，用英文大聲說一句：現在還很難說這個方法是否有效，但我想先觀察看看。然後真的考自己三個詞塊。明天見。",
+ "story": {
+  "en": "My neighbor coaches a small running club. Before practice, she asks everyone to do a short bout of exercise: ten minutes of easy jogging. She believes a runner's mood can be shaped more by those ten minutes than by the training plan. The club also has a small loan, and the bank decided to raise rates by a quarter point, so money is tight. It is too early to say whether her idea really helps, but the runners seem happier.",
+  "zh": "我鄰居帶一個小跑步社。每次練習前，她請大家先做十分鐘輕鬆慢跑。她認為，跑者的心情，可能更受那十分鐘影響，而不是整份訓練計畫。社團有一筆小額貸款，銀行升息一碼，這個冬天手頭有點緊。她的暖身點子是否真的有用，現在還很難說，但跑者看起來比較開心。",
+  "questions": [
+   {
+    "q_en": "What does she ask everyone to do before practice?",
+    "a_en": "A short bout of exercise: ten minutes of easy jogging."
+   },
+   {
+    "q_en": "Why is money tight this winter?",
+    "a_en": "The bank decided to raise rates by a quarter point."
+   }
+  ],
+  "retell_en": "A coach asks her runners to do a short bout of exercise first. She thinks mood can be shaped more by that warm-up than by the plan. It is too early to say if it works."
+ }
+}
