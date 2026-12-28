@@ -6,7 +6,7 @@
     <atom:link href="https://hajimearis.github.io/daily-learning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:41:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:07:08 +0000</lastBuildDate>
     <itunes:author>陳俊源</itunes:author>
     <itunes:summary>每天三個領域的最新訊息與跨領域思考，加上像線上課程一樣的通勤英文課：先聽對話，再拆解詞塊、跟讀、回想與開口練習。內容為學習用的資訊整理，不構成投資或其他專業建議。</itunes:summary>
     <itunes:image href="https://hajimearis.github.io/daily-learning-podcast/cover.png"/>
@@ -21,6 +21,16 @@
       <pubDate>Mon, 28 Dec 2026 07:01:00 +0800</pubDate>
       <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-28-knowledge.mp3" length="8224540" type="audio/mpeg"/>
       <itunes:duration>00:11:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-28 英文課：還太早下結論，但值得觀察</title>
+      <description>通勤英文課。用英文說出：現在還很難說這個方法是否有效。 今日詞塊：a short bout of exercise、be shaped more by、raise rates by a quarter point。流程：間隔複習、聽對話、拆解詞塊、跟讀、回想、句型替換、新情境短獨白與英文問答、開口練習、限時複述、再聽一遍、英文提示回想。英文為美式發音，聽到停頓請出聲練習。</description>
+      <link>https://hajimearis.github.io/daily-learning-podcast/</link>
+      <guid isPermaLink="false">2026-12-28-english</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://hajimearis.github.io/daily-learning-podcast/episodes/2026-12-28-english.mp3" length="19572132" type="audio/mpeg"/>
+      <itunes:duration>00:27:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
