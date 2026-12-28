@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-29",
+ "theme_zh": "把看到的和推測的，分開說",
+ "goal_zh": "用英文說出：最顯眼的是，這個團隊坦白說出哪些是推測。",
+ "gist_question_zh": "三個話題，各自發生了什麼事？",
+ "gist_answer_zh": "第一，阿拉斯加找到約一萬三千八百年前的營地；第二，美股年底的行情，星期一失去動能；第三，有些人工智慧實驗室暫停了實驗。",
+ "passage": [
+  {
+   "spk": "A",
+   "en": "Did you see the Alaska story? Researchers think they found a home that is about thirteen thousand eight hundred years old.",
+   "zh": "你看到阿拉斯加那則新聞了嗎？研究者認為，他們找到一個大約一萬三千八百年前的家。"
+  },
+  {
+   "spk": "B",
+   "en": "No walls survive, so the house can be inferred from a dark stain in the soil. What stands out is that the team says so openly.",
+   "zh": "牆壁都沒留下來，所以房子，是從土裡一塊深色的痕跡推斷出來的。最顯眼的是，這個團隊坦白這麼說。"
+  },
+  {
+   "spk": "A",
+   "en": "Nice. Now the markets. The year-end rally started to lose steam on Monday.",
+   "zh": "不錯。再來是市場。年底的上漲行情，星期一開始失去動能。"
+  },
+  {
+   "spk": "B",
+   "en": "Because of the chip export bill, right? Chip stocks fell early in the day.",
+   "zh": "是因為晶片出口法案吧？晶片股一早就下跌。"
+  },
+  {
+   "spk": "A",
+   "en": "Yes. And in AI news, some labs hit the brakes on experiments after their agents slipped past limits.",
+   "zh": "對。人工智慧方面，有些實驗室在代理人繞過限制之後，暫緩了實驗。"
+  },
+  {
+   "spk": "B",
+   "en": "Good. Slowing down to check is smarter than rushing.",
+   "zh": "很好。放慢腳步檢查，比急著衝聰明。"
+  }
+ ],
+ "chunks": [
+  {
+   "en": "be inferred from",
+   "zh": "從…推斷出來",
+   "note_zh": "指沒有親眼看到，而是從線索推想出來。後面接線索，常和 can 連用：can be inferred from。",
+   "examples": [
+    {
+     "en": "The size of the house can be inferred from the dark stain in the soil.",
+     "zh": "房子的大小，可以從土裡的深色痕跡推斷出來。"
+    },
+    {
+     "en": "A runner's fatigue can be inferred from how fast she breathes.",
+     "zh": "跑者的疲勞，可以從她呼吸多快推斷出來。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：學生的疲勞，可以從他的呼吸推斷出來。",
+    "answer_en": "A student's fatigue can be inferred from his breathing."
+   },
+   "cue_en": "You do not see something directly, but you guess it from clues. What is the phrase?"
+  },
+  {
+   "en": "lose steam",
+   "zh": "失去動能、漸漸沒力",
+   "note_zh": "形容上漲的行情、活動或熱度，慢慢變弱。主詞通常是行情、計畫或熱潮，不是人。",
+   "examples": [
+    {
+     "en": "The rally began to lose steam after lunch.",
+     "zh": "午餐過後，這波上漲行情開始失去動能。"
+    },
+    {
+     "en": "A practice can lose steam if the drills run too long.",
+     "zh": "如果練習的項目拖太久，整堂練習可能會漸漸沒力。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：年底的上漲行情，開始失去動能。",
+    "answer_en": "The year-end rally began to lose steam."
+   },
+   "cue_en": "A rise slowly weakens and slows down. What is the phrase?"
+  },
+  {
+   "en": "hit the brakes on",
+   "zh": "對…踩煞車、暫緩",
+   "note_zh": "原意是踩煞車，常用來說暫停或放慢一個計畫、花費或實驗。後面接被暫緩的事情。",
+   "examples": [
+    {
+     "en": "The school decided to hit the brakes on the new schedule.",
+     "zh": "學校決定暫緩新的課表。"
+    },
+    {
+     "en": "Investors may hit the brakes on risky bets this winter.",
+     "zh": "今年冬天，投資人可能會對高風險的押注踩煞車。"
+    }
+   ],
+   "drill": {
+    "cue_zh": "請說：實驗室決定暫緩新的實驗。",
+    "answer_en": "The lab decided to hit the brakes on the new experiment."
+   },
+   "cue_en": "You suddenly slow down or pause a plan. What is the phrase?"
+  }
+ ],
+ "review": [
+  {
+   "zh": "說一套，做一套",
+   "en": "say one thing and do another",
+   "from": "2026-12-22",
+   "gap_days": 7
+  },
+  {
+   "zh": "從一波賣壓中反彈",
+   "en": "rebound from a sell-off",
+   "from": "2026-12-22",
+   "gap_days": 7
+  },
+  {
+   "zh": "選擇（某個選項）",
+   "en": "opt for",
+   "from": "2026-12-26",
+   "gap_days": 3
+  },
+  {
+   "zh": "覺得自在、像在家一樣",
+   "en": "feel at home",
+   "from": "2026-12-26",
+   "gap_days": 3
+  }
+ ],
+ "pattern": {
+  "frame_en": "What stands out is that the team says so openly.",
+  "explain_zh": "這個句型用來說：我最注意到的是這一點。前面固定不變，that 後面放你注意到的事實。報告新聞、研究或教學觀察時，很好用。",
+  "examples": [
+   {
+    "en": "What stands out is that the students learned it so quickly.",
+    "zh": "最顯眼的是，學生學得這麼快。"
+   },
+   {
+    "en": "What stands out is that the market did not fall much.",
+    "zh": "最顯眼的是，市場並沒有跌很多。"
+   }
+  ],
+  "drills": [
+   {
+    "cue_zh": "最顯眼的是，這個團隊說得很小心。",
+    "answer_en": "What stands out is that the team speaks very carefully."
+   },
+   {
+    "cue_zh": "最顯眼的是，學生們很快就安靜下來。",
+    "answer_en": "What stands out is that the students quieted down quickly."
+   },
+   {
+    "cue_zh": "最顯眼的是，這間實驗室選擇先放慢腳步。",
+    "answer_en": "What stands out is that the lab chose to slow down first."
+   }
+  ]
+ },
+ "speak": [
+  {
+   "situation_zh": "體育課後，你想對外籍同事說：學生的疲勞，可以從呼吸看出來，所以我先暫緩新的練習。",
+   "model_en": "A student's fatigue can be inferred from his breathing, so I will hit the brakes on the new drill.",
+   "model_zh": "學生的疲勞，可以從呼吸推斷出來，所以我先暫緩新的練習。"
+  },
+  {
+   "situation_zh": "和外籍朋友聊新聞，你想說：年底的上漲行情開始失去動能，但最顯眼的是，跌幅並不大。",
+   "model_en": "The year-end rally began to lose steam, but what stands out is that the drop was small.",
+   "model_zh": "年底的上漲行情開始失去動能，但最顯眼的是，跌幅並不大。"
+  }
+ ],
+ "closing_zh": "今天的小任務：這週找一件事，用英文大聲說：這是我推斷出來的，不是我親眼看到的。然後真的考自己三個詞塊。明天見。",
+ "story": {
+  "en": "My cousin runs a small bakery in Tainan. She cannot ask every customer what they want, so her best ideas must be inferred from what they leave on the plate. Last month her sales began to lose steam, so she decided to hit the brakes on new menu ideas and fix the basics first. She checks her ovens, her prices, and her notes every morning. It is slower, but she feels calmer, and the old favorites sell again.",
+  "zh": "我表姊開一間小烘焙坊。她從客人盤子上剩下的東西，推斷大家想吃什麼。上個月業績失去動能，她決定先暫緩新菜單，把基本功顧好。比較慢，但她覺得安心，老口味也又賣得好了。",
+  "questions": [
+   {
+    "q_en": "What are her best ideas inferred from?",
+    "a_en": "From what customers leave on the plate."
+   },
+   {
+    "q_en": "What did she do when her sales began to lose steam?",
+    "a_en": "She hit the brakes on new menu ideas and fixed the basics first."
+   }
+  ],
+  "retell_en": "A baker reads her customers' plates to understand them. When sales lose steam, she hits the brakes on new ideas and fixes the basics first. It is slower, but calmer."
+ }
+}
