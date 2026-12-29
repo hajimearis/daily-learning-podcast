@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-30",
+ "theme_zh": "別只看平均，也看個別差異",
+ "goal_zh": "用英文說出：很難說是方法有效，還是學生本來就準備好了。",
+ "gist_question_zh": "三個話題，各自發現了什麼？",
+ "gist_answer_zh": "第一，倫敦的設計展說，沒有單一標準的設計；第二，美國小型企業調查裡，用人工智慧的老闆比較樂觀；第三，大多數狒狒選簡單的任務，但有兩隻主動選比較難的。",
+ "passage": [
+  {"spk": "A", "en": "Did you see the design show in London? The curator says there is no one-size-fits-all way to be a designer.",
+   "zh": "你看到倫敦那個設計展了嗎？策展人說，要當設計師，沒有一體適用的方式。"},
+  {"spk": "B", "en": "Yes. Over a hundred objects from sixteen designers, and none of them look alike.",
+   "zh": "有。十六位設計師，超過一百件作品，沒有哪兩件長得一樣。"},
+  {"spk": "A", "en": "Now the small business survey. The index is seventy point five, which is up from sixty-eight point four a year ago.",
+   "zh": "再來是小型企業的調查。指數是七十點五，比一年前的六十八點四高。"},
+  {"spk": "B", "en": "And owners who use AI sound more upbeat. It is hard to say whether AI helps them, or whether upbeat owners simply try AI first.",
+   "zh": "而且用人工智慧的老闆聽起來比較樂觀。很難說是人工智慧幫了他們，還是樂觀的老闆比較早去試。"},
+  {"spk": "A", "en": "Good point. Last one: most baboons picked the easy task, but two of them seemed to seek out a challenge.",
+   "zh": "說得好。最後一個：大多數狒狒選簡單的任務，但有兩隻好像會主動找挑戰。"},
+  {"spk": "B", "en": "Nice. Even a small difference can teach us something.",
+   "zh": "很好。即使是很小的差異，也能教我們一些事。"}
+ ],
+ "chunks": [
+  {"en": "seek out a challenge", "zh": "主動找挑戰",
+   "note_zh": "seek out 是主動去找出來，不是等它出現。後面常接 a challenge、new ideas、help。",
+   "examples": [
+    {"en": "Some students seek out a challenge when the warm-up feels too easy.", "zh": "當暖身太簡單，有些學生會主動找挑戰。"},
+    {"en": "Good learners seek out a challenge instead of waiting for one.", "zh": "好的學習者會主動找挑戰，而不是等挑戰來。"}],
+   "drill": {"cue_zh": "請說：有些學生會主動找挑戰。", "answer_en": "Some students seek out a challenge."},
+   "cue_en": "A person does not wait for something hard. They go and look for it. What is the phrase?"},
+  {"en": "one-size-fits-all", "zh": "一體適用的、通用的",
+   "note_zh": "形容詞，常放在名詞前面，例如 a one-size-fits-all plan。多半用在否定句：沒有一體適用的答案。",
+   "examples": [
+    {"en": "A one-size-fits-all lesson plan rarely works in a big class.", "zh": "一體適用的課程計畫，在大班級裡很少行得通。"},
+    {"en": "There is no one-size-fits-all way to learn a movement.", "zh": "學一個動作，沒有一體適用的方法。"}],
+   "drill": {"cue_zh": "請說：教學沒有一體適用的方法。", "answer_en": "There is no one-size-fits-all way to teach."},
+   "cue_en": "One plan for every person, but it does not fit everyone. What is the word?"},
+  {"en": "be up from", "zh": "比…增加、比…上升",
+   "note_zh": "後面接過去的數字或時間，例如 up from last year。相反的說法是 be down from。",
+   "examples": [
+    {"en": "Our workshop sign-ups are up from last year.", "zh": "我們工作坊的報名人數，比去年增加。"},
+    {"en": "The score is up from sixty to seventy-five.", "zh": "分數從六十分升到七十五分。"}],
+   "drill": {"cue_zh": "請說：今年的報名人數比去年增加。", "answer_en": "This year's sign-ups are up from last year."},
+   "cue_en": "A number is higher now than before, and you compare it with the old number. What is the phrase?"}
+ ],
+ "review": [
+  {"zh": "長期以來被認為是", "en": "long thought to be", "from": "2026-12-23", "gap_days": 7},
+  {"zh": "沒有顯示出可測量的好處", "en": "show no measurable benefit", "from": "2026-12-23", "gap_days": 7},
+  {"zh": "用…來考考自己", "en": "test yourself on", "from": "2026-12-27", "gap_days": 3},
+  {"zh": "讓…的可能性大增", "en": "make it far more likely", "from": "2026-12-27", "gap_days": 3}
+ ],
+ "pattern": {
+  "frame_en": "It is hard to say whether AI helps them, or whether upbeat owners simply try AI first.",
+  "explain_zh": "這個句型用來說：很難判斷是 A，還是 B。前面固定不變，whether 後面放兩種可能。談研究、新聞或教學成效時，用它可以避免說得太滿。",
+  "examples": [
+   {"en": "It is hard to say whether the drill helped, or whether the students were just ready.", "zh": "很難說是練習有幫助，還是學生本來就準備好了。"},
+   {"en": "It is hard to say whether the sales rose because of the ad, or because of the season.", "zh": "很難說業績上升是因為廣告，還是因為季節。"}],
+  "drills": [
+   {"cue_zh": "很難說是課程有效，還是學生本來就準備好了。", "answer_en": "It is hard to say whether the lesson worked, or whether the students were already ready."},
+   {"cue_zh": "很難說是因為天氣，還是因為他太累了。", "answer_en": "It is hard to say whether it was the weather, or whether he was just tired."},
+   {"cue_zh": "很難說是新的暖身有效，還是大家今天心情好。", "answer_en": "It is hard to say whether the new warm-up worked, or whether everyone was in a good mood."}]
+ },
+ "speak": [
+  {"situation_zh": "體育課後，你想對外籍同事說：教學沒有一體適用的方法，所以我讓學生自己選難度。",
+   "model_en": "There is no one-size-fits-all way to teach, so I let students choose their own level.",
+   "model_zh": "教學沒有一體適用的方法，所以我讓學生自己選難度。"},
+  {"situation_zh": "空間動力工作坊後，你想對外籍朋友說：有些學員會主動找挑戰，但很難說是方法有效，還是他們本來就很有動力。",
+   "model_en": "Some participants seek out a challenge, but it is hard to say whether the method works, or whether they were already motivated.",
+   "model_zh": "有些學員會主動找挑戰，但很難說是方法有效，還是他們本來就很有動力。"},
+  {"situation_zh": "品牌經營：如果工作坊報名人數比去年增加，你想說：",
+   "model_en": "Our workshop sign-ups are up from last year.",
+   "model_zh": "我們工作坊的報名人數，比去年增加。"}
+ ],
+ "story": {
+  "en": "Coach Lin teaches a mixed class of thirty students. He learned that there is no one-size-fits-all drill, so he watches who will seek out a challenge. Some ask for harder passes, and others ask for more time. This month, the number of students who finish the drill may be up from last year. It is hard to say whether the new plan did that, but the students look happier.",
+  "zh": "林教練教一個三十人的混合班。他發現沒有一體適用的練習，所以會觀察誰會主動找挑戰。這個月完成練習的人數，可能比去年增加。很難說是新方法造成的，但學生看起來比較開心。",
+  "questions": [
+   {"q_en": "Why does Coach Lin watch his students?", "a_en": "Because there is no one-size-fits-all drill."},
+   {"q_en": "What is hard to say?", "a_en": "Whether the new plan caused the change."}],
+  "retell_en": "Coach Lin knows no drill fits everyone. He watches who seeks out a challenge, and more students finish the drill this month. It is hard to say why, but they look happier."
+ },
+ "closing_zh": "今天的小任務：這週挑一位學生或學員，觀察他有沒有主動找挑戰，然後用英文說一句：很難說是這個，還是那個。再考自己三個詞塊。明天見。"
+}
